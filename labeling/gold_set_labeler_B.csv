@@ -104,7 +104,7 @@ id,pattern,example,tool,label,note
 103,<n>. return: success (spec ready for planning),8. Return: SUCCESS (spec ready for planning),speckit,not,
 104,"<x>, etc.","`IconToggleButtonStyle`, etc.",openspec,not,
 105,│ ▼ │,│       ▼                                                              │,speckit,not,
-106,#### scenario: successful create,#### Scenario: Successful create,openspec,,template
+106,#### scenario: successful create,#### Scenario: Successful create,openspec,template,
 107,├─────────────────────────────────────────────────────────┤,├─────────────────────────────────────────────────────────┤,specs_generic,not,
 108,"""success"": true,","""success"": true,",adhoc_other,template,
 109,### purpose,### Purpose,openspec,not,

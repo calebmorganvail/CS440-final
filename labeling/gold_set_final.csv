@@ -1,0 +1,201 @@
+id,pattern,example,tool,label_A,label_B,final,how
+1,|---|---|---|---|---|,|---|---|---|---|---|,moai,not,not,not,both agreed
+2,"- **when** user clicks the ""mcp"" tab","- **WHEN** user clicks the ""MCP"" tab",openspec,not,not,not,team rule: keyword + project words = not
+3,environment,environment,openspec,template,template,template,both agreed
+4,- json schema validation,- JSON Schema validation,speckit,not,not,not,both agreed
+5,- **when** <x> is run with <x>,- **WHEN** `lango agent status` is run with `agent.multiAgent: true`,openspec,not,not,not,team rule: keyword + project words = not
+6,- **when** 用户访问 <x>,- **WHEN** 用户访问 `/play/betrayal/tutorial/:tutorialId`,openspec,not,template,not,team rule: keyword + project words = not
+7,#### scenario: later stages use explicit package paths,#### Scenario: Later stages use explicit package paths,openspec,template,template,not,team rule: keyword + project words = not
+8,if <x>; then,"if [ -n ""$SERVICE"" ]; then",specweave,not,not,not,both agreed
+9,- **when** the workflow runs,- **WHEN** the workflow runs,openspec,template,template,not,team rule: keyword + project words = not
+10,<n>. **シナリオ<n>: 複数子への並列伝播**,5. **シナリオ5: 複数子への並列伝播**,specs_generic,template,template,not,team rule: keyword + project words = not
+11,- **fr-<n>**: system must maintain backwards compatibility for command-line interface,- **FR-010**: System MUST maintain backwards compatibility for command-line interface,kitty_specs,template,template,not,team rule: keyword + project words = not
+12,### 除外事項,### 除外事項,specs_generic,template,template,template,both agreed
+13,sessions.,sessions.,speckit,template,template,template,both agreed
+14,"mut queue: local<workqueue>,","mut queue: Local<WorkQueue>,",specs_generic,not,not,not,both agreed
+15,"- <x>: when <x>, <x> is called on every skill load","- `capability_escalation_check`: when `true`, `check_capability_escalation()` is called on every skill load",speckit,not,not,not,both agreed
+16,## user flow,## User Flow,speckit,template,template,template,both agreed
+17,"**i want** the ""<n>.<n>% have flaws"" statistic displayed as a distinct callout","**I want** the ""36.82% have flaws"" statistic displayed as a distinct callout",specweave,not,not,not,both agreed
+18,- **given** a user runs <x>,- **GIVEN** a user runs `agent-gauntlet init`,openspec,not,not,not,team rule: keyword + project words = not
+19,<x>).,`repeatAll()`).,openspec,not,not,not,both agreed
+20,└── ...,└── ...,openspec,not,not,not,both agreed
+21,### content quality,### Content Quality,speckit,template,template,template,both agreed
+22,#### scenario: 覆盖率排除规则,#### Scenario: 覆盖率排除规则,openspec,template,template,not,team rule: keyword + project words = not
+23,## traceability,## Traceability,moai,template,template,template,both agreed
+24,- **when** the test runs,- **WHEN** the test runs,openspec,not,template,not,team rule: keyword + project words = not
+25,mcp/,mcp/,docs_embedded,not,template,not,adjudicated: directory name = project content
+26,## superseded,## SUPERSEDED,openspec,template,template,template,both agreed
+27,## impact,## Impact,docs_embedded,template,template,template,both agreed
+28,- **when** a saved layout has <x> and no <x>,- **WHEN** a saved layout has `shotPlanShowProfile: true` and no `shotPlanItems`,openspec,not,not,not,team rule: keyword + project words = not
+29,return;,return;,speckit,not,not,not,both agreed
+30,#### scenario: deactivateroute sends a routewriterequest,#### Scenario: deactivateRoute sends a RouteWriteRequest,openspec,template,not,not,team rule: keyword + project words = not
+31,- **when** the skill scanner evaluates that directory,- **WHEN** the skill scanner evaluates that directory,openspec,not,not,not,team rule: keyword + project words = not
+32,### <n>.<n> non-functional requirements,### 3.2 Non-Functional Requirements,moai,template,template,template,both agreed
+33,### candidate deleted,### Candidate Deleted,docs_embedded,template,template,template,both agreed
+34,### requirement: session management,### Requirement: Session Management,openspec,template,template,not,team rule: keyword + project words = not
+35,action required: define measurable success criteria.,ACTION REQUIRED: Define measurable success criteria.,speckit,template,not,template,adjudicated: rule 3: template instruction
+36,"""version"": ""<n>.<n>"",","""version"": ""1.0"",",speckit,template,template,template,both agreed
+37,tags:,tags:,speckit,template,template,template,both agreed
+38,### verification,### Verification,specs_generic,template,template,template,both agreed
+39,<n>. **given** 成員可切換顯示「花費」或「token」，**when** 切換，**then** 圖表改以對應指標呈現。,2. **Given** 成員可切換顯示「花費」或「token」，**When** 切換，**Then** 圖表改以對應指標呈現。,speckit,template,not,not,team rule: keyword + project words = not
+40,- **when** 检查 <x> 目录,- **WHEN** 检查 `tencentcloud/framework/meta/` 目录,openspec,not,template,not,team rule: keyword + project words = not
+41,"when an inspection command such as <x> fails because the resolved mailbox root is missing its shared mailbox index, the error text shall direct the operator to run <x> first.","When an inspection command such as `houmao-mgr mailbox accounts list` fails because the resolved mailbox root is missing its shared mailbox index, the error text SHALL direct the operator to run `houmao-mgr mailbox init` first.",openspec,not,not,not,both agreed
+42,## verification,## Verification,specs_generic,template,template,template,both agreed
+43,types.,types.,openspec,template,template,template,both agreed
+44,- **then** the project automation moves the item to <x>,- **THEN** the Project automation moves the item to `Done`,openspec,not,not,not,team rule: keyword + project words = not
+45,return {,return {,specweave,not,not,not,both agreed
+46,### phase <n>: search (<n> tasks),### Phase 2: Search (2 tasks),speckit,template,template,template,both agreed
+47,"<x>, <x>, and","`hover:text-indigo-400`, `hover:text-indigo-300`, and",openspec,not,not,not,both agreed
+48,or removing a favorite shall broadcast <x> to,or removing a favorite SHALL broadcast `favorite_models_updated { labels }` to,openspec,not,not,not,both agreed
+49,|------|--------|-------|,|------|--------|-------|,speckit,not,not,not,both agreed
+50,"<x>, <x>,","`BRAND_DOMAIN = ""sliderule.com""`, `BRAND_TAGLINE_ZH = ""端侧执行 · 云端调度""`,",openspec,not,not,not,both agreed
+51,- **when** a reader opens the packaged mailbox-admin skill section of <x>,- **WHEN** a reader opens the packaged mailbox-admin skill section of `docs/reference/cli/system-skills.md`,openspec,not,not,not,team rule: keyword + project words = not
+52,unavailable algorithm,unavailable algorithm,openspec,not,not,not,both agreed
+53,pnpm run check:fix # auto-fix issues,pnpm run check:fix     # Auto-fix issues,docs_embedded,not,not,not,both agreed
+54,### requirement: installation script must safely handle current directory and specified directory modes,### Requirement: Installation script must safely handle current directory and specified directory modes,openspec,template,template,not,team rule: keyword + project words = not
+55,- **given** <x>,- **GIVEN** `autoCheckin.notifyUiOnCompletion = true`,openspec,template,template,not,team rule: keyword + project words = not
+56,in scope:,In scope:,openspec,template,not,template,adjudicated: rule 3: generic label
+57,**location:** <x>,**Location:** `.local/handoff/{id}.yaml`,speckit,template,template,template,both agreed
+58,implementation details.,implementation details.,openspec,template,not,template,adjudicated: rule 3: generic label
+59,|-------|-------|-------|,|-------|-------|-------|,adhoc_other,not,not,not,both agreed
+60,- **then** the text node shall be adopted without updating <x>,- **THEN** the text node SHALL be adopted without updating `textContent`,openspec,not,not,not,team rule: keyword + project words = not
+61,### key entities _(include if feature involves data)_,### Key Entities _(include if feature involves data)_,speckit,template,template,template,both agreed
+62,contract.,contract.,docs_embedded,not,not,not,both agreed
+63,- to: <x>,- TO: `### Requirement: CNPG provides pre-computed trace summaries via maintained table`,openspec,template,template,template,both agreed
+64,| id | requirement |,| ID | Requirement |,speckit,not,not,not,both agreed
+65,## technical design,## Technical Design,specweave,template,template,template,both agreed
+66,### provider section with non-claude provider,### Provider section with non-Claude provider,speckit,template,template,template,both agreed
+67,- **when** <x> is run on a clean checkout,- **WHEN** `go test ./scripts/changelog/...` is run on a clean checkout,openspec,not,not,not,team rule: keyword + project words = not
+68,│ ┌─────────────────────────────────────────────────────────────┐ │,│  ┌─────────────────────────────────────────────────────────────┐   │,speckit,not,not,not,both agreed
+69,|---|---|,|---|---|,moai,not,not,not,both agreed
+70,- **when** a <x> event is received,- **WHEN** a `turn/completed` event is received,openspec,not,not,not,team rule: keyword + project words = not
+71,temporary.,temporary.,speckit,not,template,not,adjudicated: project word
+72,- **when** <x> is rendered with <x>,"- **WHEN** `FieldLabel` is rendered with `mb=""0""`",openspec,not,not,not,team rule: keyword + project words = not
+73,"**so that** i can read along with the narration — currently the <x> element exists in <x> but no <x> sidecar has ever been generated, so captions silently fail","**So that** I can read along with the narration — currently the `<track>` element exists in `VideoPlayer.tsx` but no `.vtt` sidecar has ever been generated, so captions silently fail",specweave,not,not,not,both agreed
+74,### design principles,### Design Principles,speckit,template,template,template,both agreed
+75,"cloudflare supports webhook-based notifications through its notifications system. professional and higher plans can use webhooks. webhooks are configured as destinations, and notification policies define which alert types trigger delivery to those destinations.","Cloudflare supports webhook-based notifications through its Notifications system. Professional and higher plans can use webhooks. Webhooks are configured as destinations, and notification policies define which alert types trigger delivery to those destinations.",docs_embedded,not,not,not,both agreed
+76,- **and** the user runs <x>,- **AND** the user runs `easy-db-lab myworkload restore my-snapshot`,openspec,not,not,not,team rule: keyword + project words = not
+77,- **then** the system returns http <n>,- **THEN** the system returns HTTP 401,openspec,not,not,not,team rule: keyword + project words = not
+78,@dataclass,@dataclass,openspec,not,not,not,both agreed
+79,## <n>. configuration,## 17. Configuration,speckit,not,template,template,adjudicated: rule 1: numbered generic heading
+80,**when** <x> file is created after build (deploy stage simulation),**When** `.env` file is created AFTER build (deploy stage simulation),openspec,not,not,not,team rule: keyword + project words = not
+81,*last updated: <n>-<n>-<n>*,*Last updated: 2026-02-26*,specs_generic,template,template,template,both agreed
+82,"elasticsearch provides ingest pipelines that allow you to pre-process documents before indexing. pipelines consist of processors that can transform, enrich, and filter data during ingestion.","Elasticsearch provides ingest pipelines that allow you to pre-process documents before indexing. Pipelines consist of processors that can transform, enrich, and filter data during ingestion.",docs_embedded,not,not,not,both agreed
+83,"""test:coverage"": ""vitest run --coverage"",","""test:coverage"": ""vitest run --coverage"",",adhoc_other,not,not,not,both agreed
+84,|--------|------|-------------|,|--------|------|-------------|,root_bare,not,not,not,both agreed
+85,### requirements,### Requirements,moai,template,template,template,both agreed
+86,main(),main(),specs_generic,not,not,not,both agreed
+87,│ │ │,│       │                                                              │,speckit,not,not,not,both agreed
+88,"create and manage segments of users for targeting purposes. the identities rest api lets you identify your keys in split, making them available when writing targeting rules and enriching autocomplete functionality throughout the ui. segments support bulk key upload via csv or json. split supports standard segments, large segments (for high-cardinality use cases), and rule-based segments (dynamic membership based on attribute conditions).","Create and manage segments of users for targeting purposes. The Identities REST API lets you identify your keys in Split, making them available when writing targeting rules and enriching autocomplete functionality throughout the UI. Segments support bulk key upload via CSV or JSON. Split supports standard segments, large segments (for high-cardinality use cases), and rule-based segments (dynamic membership based on attribute conditions).",docs_embedded,not,not,not,both agreed
+89,## error handling,## Error Handling,openspec,template,template,template,both agreed
+90,**configuration**,**Configuration**,speckit,template,template,template,both agreed
+91,packages.,packages.,moai,template,template,template,both agreed
+92,"budget, pollutes victim's <x> stream with impersonated","budget, pollutes victim's `product_events` stream with impersonated",moai,not,not,not,both agreed
+93,- **when** <x> is read after this change,- **WHEN** `CLAUDE.md` is read after this change,openspec,not,not,not,team rule: keyword + project words = not
+94,const (,const (,moai,not,not,not,both agreed
+95,- **then** the stored transcript fields used for display shall already be stripped and normalized rather than preserving raw control-sequence text,- **THEN** the stored transcript fields used for display SHALL already be stripped and normalized rather than preserving raw control-sequence text,openspec,not,not,not,team rule: keyword + project words = not
+96,- **then** <x> is <x>,- **THEN** `bootstrapState.compatibility.upgradeRecommended` is `true`,openspec,not,not,not,team rule: keyword + project words = not
+97,## risk assessment,## Risk Assessment,codex,template,template,template,both agreed
+98,<n>. the tcs must have a **bounded timeout** controlled by a named constant:,1. The TCS MUST have a **bounded timeout** controlled by a named constant:,speckit,not,not,not,both agreed
+99,### limitations,### Limitations,docs_embedded,template,template,template,both agreed
+100,"- **sc-<n>**: <x> by <n>%""]","- **SC-004**: [Business metric, e.g., ""Reduce support tickets related to [X] by 50%""]",speckit,not,not,not,team rule: keyword + project words = not
+101,- **when** the response is rendered to the user,- **WHEN** the response is rendered to the user,openspec,not,not,not,team rule: keyword + project words = not
+102,"""parts"": [","""parts"": [",openspec,not,not,not,both agreed
+103,<n>. return: success (spec ready for planning),8. Return: SUCCESS (spec ready for planning),speckit,not,not,not,both agreed
+104,"<x>, etc.","`IconToggleButtonStyle`, etc.",openspec,not,not,not,both agreed
+105,│ ▼ │,│       ▼                                                              │,speckit,not,not,not,both agreed
+106,#### scenario: successful create,#### Scenario: Successful create,openspec,template,,not,team rule: keyword + project words = not
+107,├─────────────────────────────────────────────────────────┤,├─────────────────────────────────────────────────────────┤,specs_generic,not,not,not,both agreed
+108,"""success"": true,","""success"": true,",adhoc_other,not,template,not,adjudicated: rule 10: code
+109,### purpose,### Purpose,openspec,template,not,template,adjudicated: rule 1: generic heading
+110,| column | type | description |,| Column | Type | Description |,adhoc_other,not,template,template,adjudicated: rule 3: generic table header
+111,- **and** shall distinguish between conditional type imports and runtime imports,- **AND** SHALL distinguish between conditional type imports and runtime imports,openspec,not,not,not,team rule: keyword + project words = not
+112,## <n>. requirements,## 5. Requirements,moai,template,template,template,both agreed
+113,) {},) {},openspec,not,not,not,both agreed
+114,"query: string,","query: String,",kitty_specs,not,not,not,both agreed
+115,- **and** pushes the user back to the source view patch with a success flash,- **AND** pushes the user back to the source view patch with a success flash,openspec,not,not,not,team rule: keyword + project words = not
+116,## implementation details,## Implementation Details,openspec,template,template,template,both agreed
+117,states,states,openspec,not,not,not,both agreed
+118,"as an org admin, i can see seat usage and upgrade my plan from the org settings page.","As an org admin, I can see seat usage and upgrade my plan from the org settings page.",specweave,not,not,not,both agreed
+119,<x>`json,```json,openspec,not,not,not,both agreed
+120,- com apiラッパー拡張:,- COM APIラッパー拡張:,specs_generic,not,not,not,both agreed
+121,|-----------|-----------|,|-----------|-----------|,speckit,not,not,not,both agreed
+122,- **when** migrations are applied,- **WHEN** migrations are applied,openspec,not,not,not,team rule: keyword + project words = not
+123,"- **when** player b clicks ""accept""","- **When** Player B clicks ""Accept""",openspec,not,not,not,team rule: keyword + project words = not
+124,// ... validation ...,// ... validation ...,adhoc_other,not,template,not,adjudicated: rule 10: code
+125,"- **fr-<n>**: the system must output a ranked list of feature identifiers, ordered from most to least important according to the mrmr criteria.","- **FR-004**: The system MUST output a ranked list of feature identifiers, ordered from most to least important according to the mRMR criteria.",openspec,not,not,not,team rule: keyword + project words = not
+126,## v<n>.<n>.<n> follow-up findings,## v1.0.0 follow-up findings,moai,template,template,template,both agreed
+127,- developed independently,- Developed independently,speckit,not,template,template,adjudicated: Spec Kit template text
+128,- **behavior**:,- **Behavior**:,adhoc_other,template,template,template,both agreed
+129,## problem,## Problem,specweave,template,template,template,both agreed
+130,- file: <x>,- File: `.codex/skills/harness-book-best-practice/SKILL.md`,specs_generic,not,not,not,both agreed
+131,|-------|--------|--------|,|-------|--------|--------|,openspec,not,not,not,both agreed
+132,### nfr-<n>: performance,### NFR-001: Performance,specweave,template,template,not,team rule: keyword + project words = not
+133,metadata:,metadata:,speckit,template,template,template,both agreed
+134,required.,required.,speckit,template,template,template,both agreed
+135,## implementation plan,## Implementation Plan,speckit,template,template,template,both agreed
+136,|---|---|---:|,|---|---|---:|,adhoc_other,not,template,not,adjudicated: rule 9: formatting
+137,|----------|----------|,|----------|----------|,openspec,not,template,not,adjudicated: rule 9: formatting
+138,- <x>リレーションを使った親子関係,- `ChildOf`リレーションを使った親子関係,specs_generic,not,not,not,both agreed
+139,constraints:,Constraints:,moai,template,template,template,both agreed
+140,"- **and** calls <x> which generates a new salt, derives a new kek, and re-wraps the mk","- **AND** calls `envelope.ChangePassphraseSlot(mk, newPassphrase)` which generates a new salt, derives a new KEK, and re-wraps the MK",openspec,not,not,not,team rule: keyword + project words = not
+141,explicitly.,explicitly.,openspec,template,template,template,both agreed
+142,- **then** it shall call <x> instead of <x>,- **THEN** it SHALL call `inject(FETCH_PORT_KEY).fetch(...)` instead of `browser.pyscript.fetch(...)`,openspec,not,not,not,team rule: keyword + project words = not
+143,derived from <x> and is separate from <x>.,derived from `Session.projectDir` and is separate from `Settings > Environments`.,docs_embedded,not,not,not,both agreed
+144,- **<x>(https://github.com/toon-format/spec/tree/main/tests)** - language-agnostic test fixtures for implementations,- **[Conformance Tests](https://github.com/toon-format/spec/tree/main/tests)** - Language-agnostic test fixtures for implementations,adhoc_other,not,not,not,both agreed
+145,## event flow,## Event Flow,openspec,template,template,template,both agreed
+146,**file**: <x>,**File**: `utils/a2a_common/base_langgraph_agent.py`,specweave,template,template,template,both agreed
+147,| deploymentstrategyspec | json | 전략별 상세 설정 (rolling 또는 blue-green) |,| deploymentStrategySpec | JSON | 전략별 상세 설정 (rolling 또는 blue-green) |,dot_specs,not,not,not,both agreed
+148,"externe-call-keten (docs-app deprovision, ingest delete, portal-db","externe-call-keten (docs-app deprovision, ingest delete, portal-DB",moai,not,not,not,both agreed
+149,- **when** the background check finds an available update,- **WHEN** the background check finds an available update,openspec,,not,not,team rule: keyword + project words = not
+150,when creating this spec from a user prompt:,When creating this spec from a user prompt:,speckit,not,not,not,both agreed
+151,## business value,## Business Value,specweave,template,template,template,both agreed
+152,- **and** <x> shall equal <x>,"- **AND** `DetectorResults.grindCoverage` SHALL equal `""verified""`",openspec,not,not,not,team rule: keyword + project words = not
+153,shall apply unchanged in v<n>. the detector's return value semantics are,SHALL apply unchanged in v2. The detector's return value semantics are,moai,not,not,not,both agreed
+154,"- categories: app-building, automation, data-processing, communication, custom","- Categories: app-building, automation, data-processing, communication, custom",speckit,not,not,not,both agreed
+155,"- **then** every existing flow (profile selection, bag write-through, global steam settings) is byte-for-byte unchanged","- **THEN** every existing flow (profile selection, bag write-through, global steam settings) is byte-for-byte unchanged",openspec,not,not,not,team rule: keyword + project words = not
+156,## location,## Location,specs_generic,template,template,template,both agreed
+157,- <x> **ac-us<n>-<n>**: troubleshooting guide for when auto-loading doesn't work,- [x] **AC-US10-03**: Troubleshooting guide for when auto-loading doesn't work,specweave,not,not,not,both agreed
+158,"- <x>: id, workspaceid, pisessionid, pisessionfile, cwd, source (tui|zed|tmux|unknown), displayname, status (active|idle|streaming|ended), model info, thinking level, token stats, cost, currenttool, timestamps","- `DashboardSession`: id, workspaceId, piSessionId, piSessionFile, cwd, source (tui|zed|tmux|unknown), displayName, status (active|idle|streaming|ended), model info, thinking level, token stats, cost, currentTool, timestamps",openspec,not,not,not,both agreed
+159,| field | type | description |,| Field | Type | Description |,speckit,not,not,not,both agreed
+160,worktree.,worktree.,speckit,not,not,not,both agreed
+161,<n>. ✅ <x>,"1. ✅ `sync_simple_transforms<L, G, M>`",specs_generic,not,not,not,both agreed
+162,### implementation,### Implementation,specs_generic,template,template,template,both agreed
+163,### manual testing checklist,### Manual Testing Checklist,agent_os,template,template,template,both agreed
+164,#### scenario: unmatched resource defaults to enabled,#### Scenario: Unmatched resource defaults to enabled,openspec,template,template,not,team rule: keyword + project words = not
+165,- **and** <x> already exists,- **AND** `$HOME/.codex-lb` already exists,openspec,not,not,not,team rule: keyword + project words = not
+166,"<x>, which is **kept and hardened, never deleted**. exact acp wiring depends on","`MessageBlockPlan.vue`, which is **kept and hardened, never deleted**. Exact ACP wiring depends on",docs_embedded,not,not,not,both agreed
+167,## api contract,## API Contract,moai,template,template,template,both agreed
+168,#### scenario: disabling notifier through the direct gateway route is visible through the server route,#### Scenario: Disabling notifier through the direct gateway route is visible through the server route,openspec,template,not,not,team rule: keyword + project words = not
+169,none.,None.,docs_embedded,not,template,template,adjudicated: rule 3: listed example
+170,## ➡️ next steps,## ➡️ Next Steps,specs_generic,template,template,template,both agreed
+171,### requirement: api response details avoid narrow-column wrapping artifacts,### Requirement: API response details avoid narrow-column wrapping artifacts,openspec,template,not,not,team rule: keyword + project words = not
+172,│ <x> <x> │,│ [region]   [☰]   │,specs_generic,not,not,not,both agreed
+173,- **when** <x> is configured,- **WHEN** `metrics_addr` is configured,openspec,not,not,not,team rule: keyword + project words = not
+174,"- <x> **ac-us<n>-<n>**: given a comparison of model outputs for a prompt, when displayed side-by-side, then each output shows the first <n> characters with a ""show full output"" toggle that expands to the complete text","- [x] **AC-US6-02**: Given a comparison of model outputs for a prompt, when displayed side-by-side, then each output shows the first 500 characters with a ""Show full output"" toggle that expands to the complete text",specweave,not,not,not,both agreed
+175,<x>`http,```http,specs_generic,not,not,not,both agreed
+176,## out of scope (explicit non-goals),## Out of scope (explicit non-goals),moai,template,template,template,both agreed
+177,@abstractmethod,@abstractmethod,docs_embedded,not,not,not,both agreed
+178,"version: ""<n>.<n>""","version: ""1.0""",moai,not,not,not,both agreed
+179,## architecture overview,## Architecture Overview,speckit,template,template,template,both agreed
+180,#### scenario: default tab on open,#### Scenario: Default tab on open,openspec,template,not,not,team rule: keyword + project words = not
+181,#### scenario: openspec files use semantic icons in the raw tree,#### Scenario: OpenSpec files use semantic icons in the raw tree,openspec,template,not,not,team rule: keyword + project words = not
+182,"<n>. **given** unchanged artifacts, **when** the script is run twice with <x>, **then** both json outputs are byte-identical.","1. **Given** unchanged artifacts, **When** the script is run twice with `--template risk-funnel`, **Then** both JSON outputs are byte-identical.",speckit,not,not,not,team rule: keyword + project words = not
+183,- ✅ フォント・サイズ・色が指定できる,- ✅ フォント・サイズ・色が指定できる,specs_generic,not,not,not,both agreed
+184,- macos: <x>,- macOS: `-exported_symbols_list`,speckit,not,not,not,both agreed
+185,"<n>. **given** a repository with a docstring that mentions ""postgresql"" but no database client code, **when** the remediation handler generates a threat model draft, **then** no database data-store finding references that file","1. **Given** a repository with a docstring that mentions ""postgresql"" but no database client code, **When** the remediation handler generates a threat model draft, **Then** no database data-store finding references that file",speckit,not,not,not,team rule: keyword + project words = not
+186,d --> e<x>,"D --> E[""@AppStorage toggles (9 keys)""]",specs_generic,not,not,not,both agreed
+187,- **when** a user navigates to <x>,- **WHEN** a user navigates to `/signup`,openspec,not,not,not,team rule: keyword + project words = not
+188,### data flow,### Data Flow,speckit,template,template,template,both agreed
+189,| file | purpose |,| File | Purpose |,moai,not,template,template,adjudicated: rule 3: generic table header
+190,lifecycle: spec-anchored,lifecycle: spec-anchored,moai,not,not,not,both agreed
+191,- notifications indicate that a change occurred but don't include document content,- Notifications indicate that a change occurred but don't include document content,docs_embedded,not,not,not,both agreed
+192,- **and** <x> fails for one candidate,- **AND** `openspec archive -y <change>` fails for one candidate,openspec,not,not,not,team rule: keyword + project words = not
+193,### requirement: serve supports optional port and open flags,### Requirement: serve supports optional port and open flags,openspec,template,not,not,team rule: keyword + project words = not
+194,|------|------------|,|------|------------|,specweave,not,not,not,both agreed
+195,- **and** <x> shall be set to the current time,- **AND** `last_seen_time` SHALL be set to the current time,openspec,not,not,not,team rule: keyword + project words = not
+196,- app uninstall,- app uninstall,adhoc_other,not,not,not,both agreed
+197,| method | path | auth | description |,| Method | Path | Auth | Description |,moai,not,not,not,both agreed
+198,is run,is run,openspec,not,not,not,both agreed
+199,error.,error.,speckit,not,not,not,both agreed
+200,"- **sc-<n>**: per-user credential isolation is absolute — no pathway exists for one user to read another user's stored upstream credentials, verified by security testing.","- **SC-004**: Per-user credential isolation is absolute — no pathway exists for one user to read another user's stored upstream credentials, verified by security testing.",speckit,not,not,not,team rule: keyword + project words = not
