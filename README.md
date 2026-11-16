@@ -61,4 +61,3 @@ Every method is added the same way: write its predictions for the 200 lines to `
 4. Apply the best method to every line, measure the boilerplate ratio per spec, and compare tools and authors.
 5. Write the paper in Overleaf (ground-truth section drafted).
 
-Deadlines: abstract Dec 18, paper Dec 23.
