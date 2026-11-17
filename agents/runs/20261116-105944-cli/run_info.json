@@ -1,0 +1,7 @@
+{
+  "backend": "cli",
+  "model": "cli",
+  "batch_size": 25,
+  "lines": 200,
+  "started": "2026-11-16T10:59:44.095564"
+}

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "101",
+  "pattern": "- **when** the response is rendered to the user",
+  "example": "- **WHEN** the response is rendered to the user",
+  "tool": "openspec"
+ },
+ {
+  "id": "102",
+  "pattern": "\"parts\": [",
+  "example": "\"parts\": [",
+  "tool": "openspec"
+ },
+ {
+  "id": "103",
+  "pattern": "<n>. return: success (spec ready for planning)",
+  "example": "8. Return: SUCCESS (spec ready for planning)",
+  "tool": "speckit"
+ },
+ {
+  "id": "104",
+  "pattern": "<x>, etc.",
+  "example": "`IconToggleButtonStyle`, etc.",
+  "tool": "openspec"
+ },
+ {
+  "id": "105",
+  "pattern": "│ ▼ │",
+  "example": "│       ▼                                                              │",
+  "tool": "speckit"
+ },
+ {
+  "id": "106",
+  "pattern": "#### scenario: successful create",
+  "example": "#### Scenario: Successful create",
+  "tool": "openspec"
+ },
+ {
+  "id": "107",
+  "pattern": "├─────────────────────────────────────────────────────────┤",
+  "example": "├─────────────────────────────────────────────────────────┤",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "108",
+  "pattern": "\"success\": true,",
+  "example": "\"success\": true,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "109",
+  "pattern": "### purpose",
+  "example": "### Purpose",
+  "tool": "openspec"
+ },
+ {
+  "id": "110",
+  "pattern": "| column | type | description |",
+  "example": "| Column | Type | Description |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "111",
+  "pattern": "- **and** shall distinguish between conditional type imports and runtime imports",
+  "example": "- **AND** SHALL distinguish between conditional type imports and runtime imports",
+  "tool": "openspec"
+ },
+ {
+  "id": "112",
+  "pattern": "## <n>. requirements",
+  "example": "## 5. Requirements",
+  "tool": "moai"
+ },
+ {
+  "id": "113",
+  "pattern": ") {}",
+  "example": ") {}",
+  "tool": "openspec"
+ },
+ {
+  "id": "114",
+  "pattern": "query: string,",
+  "example": "query: String,",
+  "tool": "kitty_specs"
+ },
+ {
+  "id": "115",
+  "pattern": "- **and** pushes the user back to the source view patch with a success flash",
+  "example": "- **AND** pushes the user back to the source view patch with a success flash",
+  "tool": "openspec"
+ },
+ {
+  "id": "116",
+  "pattern": "## implementation details",
+  "example": "## Implementation Details",
+  "tool": "openspec"
+ },
+ {
+  "id": "117",
+  "pattern": "states",
+  "example": "states",
+  "tool": "openspec"
+ },
+ {
+  "id": "118",
+  "pattern": "as an org admin, i can see seat usage and upgrade my plan from the org settings page.",
+  "example": "As an org admin, I can see seat usage and upgrade my plan from the org settings page.",
+  "tool": "specweave"
+ },
+ {
+  "id": "119",
+  "pattern": "<x>`json",
+  "example": "```json",
+  "tool": "openspec"
+ },
+ {
+  "id": "120",
+  "pattern": "- com apiラッパー拡張:",
+  "example": "- COM APIラッパー拡張:",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "121",
+  "pattern": "|-----------|-----------|",
+  "example": "|-----------|-----------|",
+  "tool": "speckit"
+ },
+ {
+  "id": "122",
+  "pattern": "- **when** migrations are applied",
+  "example": "- **WHEN** migrations are applied",
+  "tool": "openspec"
+ },
+ {
+  "id": "123",
+  "pattern": "- **when** player b clicks \"accept\"",
+  "example": "- **When** Player B clicks \"Accept\"",
+  "tool": "openspec"
+ },
+ {
+  "id": "124",
+  "pattern": "// ... validation ...",
+  "example": "// ... validation ...",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "125",
+  "pattern": "- **fr-<n>**: the system must output a ranked list of feature identifiers, ordered from most to least important according to the mrmr criteria.",
+  "example": "- **FR-004**: The system MUST output a ranked list of feature identifiers, ordered from most to least important according to the mRMR criteria.",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"101","label":"not","reason":"scenario line with project-specific content"},
+{"id":"102","label":"not","reason":"code/JSON"},
+{"id":"103","label":"template","reason":"generic spec tool workflow step"},
+{"id":"104","label":"not","reason":"mostly hidden content, project-specific"},
+{"id":"105","label":"not","reason":"box-drawing formatting"},
+{"id":"106","label":"not","reason":"scenario title is project content"},
+{"id":"107","label":"not","reason":"formatting, no words"},
+{"id":"108","label":"not","reason":"code/JSON"},
+{"id":"109","label":"template","reason":"generic section heading"},
+{"id":"110","label":"template","reason":"generic table header columns"},
+{"id":"111","label":"not","reason":"scenario line with project content"},
+{"id":"112","label":"template","reason":"generic numbered section heading"},
+{"id":"113","label":"not","reason":"code"},
+{"id":"114","label":"not","reason":"code"},
+{"id":"115","label":"not","reason":"scenario line with project content"},
+{"id":"116","label":"template","reason":"generic section heading"},
+{"id":"117","label":"template","reason":"generic section name"},
+{"id":"118","label":"not","reason":"project-specific user story sentence"},
+{"id":"119","label":"not","reason":"code fence opener"},
+{"id":"120","label":"not","reason":"project-specific technology content"},
+{"id":"121","label":"not","reason":"table formatting"},
+{"id":"122","label":"not","reason":"scenario line"},
+{"id":"123","label":"not","reason":"scenario line"},
+{"id":"124","label":"not","reason":"code comment"},
+{"id":"125","label":"not","reason":"numbered requirement item"}]

@@ -1,0 +1,201 @@
+id,label_A,reason_A,label_B,reason_B,team,adjudicated
+1,not,"table separator formatting, no words",not,"table separator formatting, no words",not,False
+2,not,"scenario line, only keyword from tool",not,scenario line; only WHEN keyword from tool,not,False
+3,not,"lone word fragment, not a heading",template,"generic section name, fits any spec",template,True
+4,not,names specific technology,not,project-specific technology item,not,False
+5,not,"scenario line, only keyword from tool",not,scenario line with project content,not,False
+6,not,"scenario line, only keyword from tool",not,scenario line with project content,not,False
+7,not,project-specific scenario title,not,"titled scenario heading, project-specific",not,False
+8,not,shell code,not,shell code,not,False
+9,not,"scenario line, only keyword from tool",not,scenario line; only keyword from tool,not,False
+10,not,numbered project-specific scenario title,not,numbered scenario title with project content,not,False
+11,not,ID'd requirement item,not,ID'd functional requirement item,not,False
+12,template,generic heading: exclusions/out of scope,template,"Japanese 'exclusions' heading, generic section",template,False
+13,not,sentence fragment of project content,not,sentence fragment of project prose,not,False
+14,not,code,not,code,not,False
+15,not,project-specific config description,not,project-specific config description,not,False
+16,template,generic section heading,template,generic section heading,template,False
+17,not,project-specific user story content,not,project-specific user story content,not,False
+18,not,"scenario line, only keyword from tool",not,scenario line with project content,not,False
+19,not,mostly placeholder fragment,not,"mostly placeholder, content hidden",not,False
+20,not,"tree formatting, no real words",not,tree-drawing formatting,not,False
+21,template,speckit checklist template heading,template,speckit checklist section heading,template,False
+22,not,project-specific scenario title,not,"titled scenario heading, project-specific",not,False
+23,template,generic section heading,template,generic section heading,template,False
+24,not,"scenario line, only keyword from tool",not,scenario line; only keyword from tool,not,False
+25,not,"directory path, project content",not,project directory name,not,False
+26,template,generic section heading,template,generic section heading,template,False
+27,template,generic section heading,template,generic proposal section heading,template,False
+28,not,scenario line with project content,not,"scenario line, project content",not,False
+29,not,code,not,code,not,False
+30,not,specific scenario title,not,named scenario title,not,False
+31,not,scenario line with project content,not,"scenario line, project content",not,False
+32,template,generic numbered section heading,template,generic numbered section heading,template,False
+33,not,project-specific event heading,not,project-specific event heading,not,False
+34,not,requirement title,not,requirement title,not,False
+35,template,template instruction,template,template instruction,template,False
+36,not,code/JSON,not,JSON code,not,False
+37,template,generic field label,template,generic field label,template,False
+38,template,generic section heading,template,generic section heading,template,False
+39,not,scenario with project content,not,"scenario line, project content",not,False
+40,not,scenario line with project content,not,"scenario line, project content",not,False
+41,not,project-specific requirement sentence,not,project-specific requirement sentence,not,False
+42,template,generic section heading,template,generic section heading,template,False
+43,not,sentence fragment,not,sentence fragment,not,False
+44,not,scenario line with project content,not,"scenario line, project content",not,False
+45,not,code,not,code,not,False
+46,not,project-specific phase heading,not,project-specific phase name,not,False
+47,not,mostly placeholders,not,mostly placeholders,not,False
+48,not,project-specific requirement fragment,not,project-specific requirement fragment,not,False
+49,not,table formatting,not,table formatting,not,False
+50,not,mostly placeholders,not,mostly placeholders,not,False
+51,not,scenario line with project-specific content,not,scenario WHEN line with project content,not,False
+52,not,project-specific fragment,not,project-specific fragment,not,False
+53,not,code/command,not,code/command line,not,False
+54,not,requirement title,not,requirement title,not,False
+55,not,scenario keyword with hidden content,not,scenario GIVEN line,not,False
+56,template,generic section label,template,generic section label,template,False
+57,template,field label with filled value,template,field label with filled value,template,False
+58,not,sentence continuation fragment,template,common generic template phrasing fragment,template,True
+59,not,table formatting,not,table formatting only,not,False
+60,not,scenario line with project content,not,scenario THEN line,not,False
+61,template,speckit template heading with instruction,template,speckit template heading with instruction,template,False
+62,not,sentence continuation fragment,not,"wrapped sentence fragment, project prose",not,False
+63,template,delta rename field label with value,template,delta field label with filled value,template,False
+64,template,generic table header,template,generic table header,template,False
+65,template,generic section heading,template,generic section heading,template,False
+66,not,project-specific heading,not,heading names specific component,not,False
+67,not,scenario line with project content,not,scenario WHEN line,not,False
+68,not,box-drawing formatting,not,box-drawing formatting,not,False
+69,not,table formatting,not,table formatting only,not,False
+70,not,scenario line with project content,not,scenario WHEN line,not,False
+71,not,sentence continuation fragment,not,"wrapped sentence fragment, project prose",not,False
+72,not,scenario line with project content,not,scenario WHEN line,not,False
+73,not,project-specific user story sentence,not,project-specific user story text,not,False
+74,template,generic section heading,template,generic section heading,template,False
+75,not,project-specific prose,not,project-specific prose about Cloudflare,not,False
+76,not,Scenario line; only the AND keyword is from the tool,not,scenario line; only AND keyword from tool,not,False
+77,not,Scenario line with project-specific content,not,scenario line with project-specific outcome,not,False
+78,not,Code decorator,not,code decorator,not,False
+79,template,Generic numbered section heading,template,generic numbered section heading,template,False
+80,not,Scenario line with project-specific content,not,scenario line with project content,not,False
+81,template,Field label with a filled-in date,template,field label with filled-in date,template,False
+82,not,Project-specific prose about Elasticsearch,not,project-specific prose about Elasticsearch,not,False
+83,not,Code: package.json script entry,not,code/config line,not,False
+84,not,Table formatting with no words,not,"table formatting, no words",not,False
+85,template,Generic section heading,template,generic section heading,template,False
+86,not,Code,not,code,not,False
+87,not,Box-drawing characters with no words,not,box-drawing formatting,not,False
+88,not,Project-specific prose about Split segments,not,project-specific prose about Split segments,not,False
+89,template,Generic section heading,template,generic section heading,template,False
+90,template,Generic bold label,template,generic bold section label,template,False
+91,not,Fragment of a project sentence,not,sentence fragment of project prose,not,False
+92,not,Fragment of a project sentence,not,project-specific prose fragment,not,False
+93,not,Scenario line; only the WHEN keyword is from the tool,not,scenario line; only WHEN keyword from tool,not,False
+94,not,Code,not,code,not,False
+95,not,Scenario line with project-specific content,not,scenario line with project-specific requirement,not,False
+96,not,Scenario line; content hidden by cleanup,not,"scenario line, mostly placeholders",not,False
+97,template,Generic section heading,template,generic section heading,template,False
+98,not,Project-specific requirement sentence,not,project-specific numbered requirement,not,False
+99,template,Generic section heading,template,generic section heading,template,False
+100,template,"Speckit placeholder text, despite rule 6's SC-ID form",not,ID'd success criterion item per rule 6,template,True
+101,not,scenario line; only WHEN keyword from tool,not,scenario line; only WHEN keyword is from the tool,not,False
+102,not,code/JSON fragment,not,JSON code,not,False
+103,template,speckit template execution-flow instruction,template,speckit template execution-flow instruction,template,False
+104,not,"mostly <x>, content hidden",not,mostly placeholder; content hidden,not,False
+105,not,"box-drawing formatting, no words",not,"box-drawing formatting, no words",not,False
+106,not,"scenario title, project-specific",not,named scenario title,not,False
+107,not,"box-drawing formatting, no words",not,box-drawing formatting,not,False
+108,not,code/JSON fragment,not,JSON code,not,False
+109,template,generic section heading,template,generic section heading,template,False
+110,template,"generic table header, reusable word for word",template,"generic table header, reusable word for word",template,False
+111,not,scenario line; only AND keyword from tool,not,scenario line; only AND keyword is from the tool,not,False
+112,template,generic numbered section heading,template,generic numbered section heading,template,False
+113,not,code,not,code,not,False
+114,not,code,not,code field declaration,not,False
+115,not,scenario line; only AND keyword from tool,not,scenario line with project content,not,False
+116,template,generic section heading,template,generic section heading,template,False
+117,not,"lone word fragment, likely project content",not,"fragment, likely diagram or project content",not,False
+118,not,project-specific user story sentence,not,project-specific user story,not,False
+119,not,code-fence opener,not,code fence opener,not,False
+120,not,names specific technology (COM API wrapper),not,names a specific technology (COM API wrapper),not,False
+121,not,table separator formatting,not,table separator formatting,not,False
+122,not,scenario line; only WHEN keyword from tool,not,scenario line; only WHEN keyword is from the tool,not,False
+123,not,scenario line; only WHEN keyword from tool,not,scenario line; only WHEN keyword is from the tool,not,False
+124,not,code comment,not,code comment,not,False
+125,not,"numbered requirement item, project content",not,numbered requirement item,not,False
+126,not,project-specific versioned findings heading,not,version-specific project findings heading,not,False
+127,template,speckit user-story boilerplate phrase,template,speckit template user-story guidance bullet,template,False
+128,template,generic field label,template,generic field label,template,False
+129,template,generic section heading,template,generic section heading,template,False
+130,template,field label with filled-in value,template,field label with filled-in value,template,False
+131,not,table formatting only,not,table formatting only,not,False
+132,not,numbered requirement ID title,not,ID'd requirement title,not,False
+133,not,likely YAML code key,not,likely YAML code key,not,False
+134,template,generic fragment from template instructions,template,fragment of generic template instruction,template,False
+135,template,generic section heading,template,generic section heading,template,False
+136,not,table formatting only,not,table formatting only,not,False
+137,not,table formatting only,not,table formatting only,not,False
+138,not,project-specific Japanese content,not,project-specific Japanese content,not,False
+139,template,generic label,template,generic label,template,False
+140,not,scenario line with project content,not,scenario line with project content,not,False
+141,not,wrapped fragment of project sentence,not,"sentence fragment, project prose",not,False
+142,not,scenario line with project content,not,scenario line with project content,not,False
+143,not,project-specific sentence,not,project-specific sentence,not,False
+144,not,project-specific link description,not,project-specific link description,not,False
+145,template,generic section heading,template,generic section heading,template,False
+146,template,field label with filled-in value,template,field label with filled-in value,template,False
+147,not,project-specific table row,not,project-specific table row,not,False
+148,not,project-specific Dutch content,not,project-specific prose,not,False
+149,not,scenario line with project content,not,scenario line with project content,not,False
+150,template,speckit template instruction,template,speckit template instruction,template,False
+151,template,generic section heading,template,generic section heading,template,False
+152,not,scenario line; only keyword from tool,not,"scenario line, only keyword from tool",not,False
+153,not,project-specific sentence fragment,not,project-specific sentence,not,False
+154,not,project-specific category list,not,project-specific category list,not,False
+155,not,scenario line with project content,not,scenario line with project content,not,False
+156,template,generic section heading,template,generic section heading,template,False
+157,not,ID'd acceptance criterion,not,ID'd acceptance criterion,not,False
+158,not,project-specific data model fields,not,project-specific field list,not,False
+159,template,generic table header reusable anywhere,template,generic table header reusable anywhere,template,False
+160,not,sentence fragment from project prose,not,sentence fragment of project content,not,False
+161,not,mostly placeholder content,not,"mostly placeholders, content hidden",not,False
+162,template,generic section heading,template,generic section heading,template,False
+163,template,generic section heading,template,generic section heading,template,False
+164,not,specific scenario title,not,scenario title,not,False
+165,not,scenario line; only keyword from tool,not,"scenario line, only keyword from tool",not,False
+166,not,project-specific prose,not,project-specific sentence,not,False
+167,template,generic section heading,template,generic section heading,template,False
+168,not,specific scenario title,not,scenario title,not,False
+169,template,generic label,template,generic label,template,False
+170,template,generic section heading,template,generic section heading,template,False
+171,not,specific requirement title,not,requirement title,not,False
+172,not,formatting with placeholders,not,formatting/diagram line,not,False
+173,not,scenario line; only keyword from tool,not,"scenario line, only keyword from tool",not,False
+174,not,ID'd acceptance criterion,not,ID'd acceptance criterion,not,False
+175,not,code fence opener,not,code-fence opener,not,False
+176,template,generic section heading,template,generic out-of-scope section heading,template,False
+177,not,code decorator,not,code decorator,not,False
+178,template,generic frontmatter field with value,template,metadata field label with filled value,template,False
+179,template,generic section heading,template,generic section heading,template,False
+180,not,project-specific scenario title,not,project-specific scenario title,not,False
+181,not,project-specific scenario title,not,project-specific scenario title,not,False
+182,not,scenario line with project content,not,scenario line with project content,not,False
+183,not,project-specific feature item,not,project-specific checklist item,not,False
+184,not,project-specific technical detail,not,"platform-specific content, value hidden",not,False
+185,not,scenario line with project content,not,scenario line with project content,not,False
+186,not,diagram code,not,diagram code,not,False
+187,not,"scenario line, only keyword from tool",not,"scenario line, only keyword templated",not,False
+188,template,generic section heading,template,generic section heading,template,False
+189,template,generic table header,template,generic table header,template,False
+190,template,tool frontmatter field with value,template,tool frontmatter field with value,template,False
+191,not,project-specific sentence,not,project-specific sentence,not,False
+192,not,"scenario line, only keyword from tool",not,"scenario line, only keyword templated",not,False
+193,not,requirement title,not,project-specific requirement title,not,False
+194,not,table formatting only,not,table formatting,not,False
+195,not,"scenario line, only keyword from tool",not,"scenario line, only keyword templated",not,False
+196,not,project-specific list item,not,project-specific list item,not,False
+197,template,generic API table header,template,generic API table header,template,False
+198,not,"sentence fragment, project content",not,sentence fragment from project text,not,False
+199,not,"sentence fragment, project content",not,sentence fragment from project text,not,False
+200,not,ID'd success criterion,not,numbered success criterion with project content,not,False

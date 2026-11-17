@@ -2,3 +2,5 @@ data/
 .venv/
 __pycache__/
 labeling/gold_set_key.csv
+agents/runs/*-mock/
+labeling/predictions/mock_*

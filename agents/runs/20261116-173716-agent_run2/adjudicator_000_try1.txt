@@ -1,0 +1,96 @@
+Label these lines:
+
+[
+ {
+  "id": "46",
+  "pattern": "### phase <n>: search (<n> tasks)",
+  "example": "### Phase 2: Search (2 tasks)",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "project-specific phase title",
+  "label_B": "template",
+  "reason_B": "generic task phase heading"
+ },
+ {
+  "id": "100",
+  "pattern": "- **sc-<n>**: <x> by <n>%\"]",
+  "example": "- **SC-004**: [Business metric, e.g., \"Reduce support tickets related to [X] by 50%\"]",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "numbered ID'd requirement item",
+  "label_B": "template",
+  "reason_B": "Spec-kit template placeholder success criterion"
+ },
+ {
+  "id": "117",
+  "pattern": "states",
+  "example": "states",
+  "tool": "openspec",
+  "label_A": "not",
+  "reason_A": "ambiguous fragment, project content",
+  "label_B": "template",
+  "reason_B": "generic section name"
+ },
+ {
+  "id": "127",
+  "pattern": "- developed independently",
+  "example": "- Developed independently",
+  "tool": "speckit",
+  "label_A": "template",
+  "reason_A": "generic speckit story phrasing",
+  "label_B": "not",
+  "reason_B": "project-specific content line"
+ },
+ {
+  "id": "130",
+  "pattern": "- file: <x>",
+  "example": "- File: `.codex/skills/harness-book-best-practice/SKILL.md`",
+  "tool": "specs_generic",
+  "label_A": "template",
+  "reason_A": "field label with filled-in value",
+  "label_B": "not",
+  "reason_B": "specific file path value"
+ },
+ {
+  "id": "133",
+  "pattern": "metadata:",
+  "example": "metadata:",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "code/frontmatter key",
+  "label_B": "template",
+  "reason_B": "generic frontmatter key label"
+ },
+ {
+  "id": "141",
+  "pattern": "explicitly.",
+  "example": "explicitly.",
+  "tool": "openspec",
+  "label_A": "not",
+  "reason_A": "sentence fragment from project prose",
+  "label_B": "template",
+  "reason_B": "generic fragment, fits any spec"
+ },
+ {
+  "id": "178",
+  "pattern": "version: \"<n>.<n>\"",
+  "example": "version: \"1.0\"",
+  "tool": "moai",
+  "label_A": "not",
+  "reason_A": "code/config line",
+  "label_B": "template",
+  "reason_B": "generic field label with value"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"46","label":"template","reason":"Speckit task phase heading structure; generic phase/tasks format, though the title is project-specific."},
+{"id":"100","label":"not","reason":"Numbered SC-ID requirement item (rule 6)"},
+{"id":"117","label":"not","reason":"Bare fragment, not a recognizable template heading"},
+{"id":"127","label":"template","reason":"Generic speckit user story phrasing fits any spec"},
+{"id":"130","label":"not","reason":"File path value is project-specific"},
+{"id":"133","label":"not","reason":"Frontmatter key, code-like formatting"},
+{"id":"141","label":"not","reason":"Sentence fragment from project prose"},
+{"id":"178","label":"not","reason":"Config/code line with version value"}
+]

@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "176",
+  "pattern": "## out of scope (explicit non-goals)",
+  "example": "## Out of scope (explicit non-goals)",
+  "tool": "moai"
+ },
+ {
+  "id": "177",
+  "pattern": "@abstractmethod",
+  "example": "@abstractmethod",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "178",
+  "pattern": "version: \"<n>.<n>\"",
+  "example": "version: \"1.0\"",
+  "tool": "moai"
+ },
+ {
+  "id": "179",
+  "pattern": "## architecture overview",
+  "example": "## Architecture Overview",
+  "tool": "speckit"
+ },
+ {
+  "id": "180",
+  "pattern": "#### scenario: default tab on open",
+  "example": "#### Scenario: Default tab on open",
+  "tool": "openspec"
+ },
+ {
+  "id": "181",
+  "pattern": "#### scenario: openspec files use semantic icons in the raw tree",
+  "example": "#### Scenario: OpenSpec files use semantic icons in the raw tree",
+  "tool": "openspec"
+ },
+ {
+  "id": "182",
+  "pattern": "<n>. **given** unchanged artifacts, **when** the script is run twice with <x>, **then** both json outputs are byte-identical.",
+  "example": "1. **Given** unchanged artifacts, **When** the script is run twice with `--template risk-funnel`, **Then** both JSON outputs are byte-identical.",
+  "tool": "speckit"
+ },
+ {
+  "id": "183",
+  "pattern": "- ✅ フォント・サイズ・色が指定できる",
+  "example": "- ✅ フォント・サイズ・色が指定できる",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "184",
+  "pattern": "- macos: <x>",
+  "example": "- macOS: `-exported_symbols_list`",
+  "tool": "speckit"
+ },
+ {
+  "id": "185",
+  "pattern": "<n>. **given** a repository with a docstring that mentions \"postgresql\" but no database client code, **when** the remediation handler generates a threat model draft, **then** no database data-store finding references that file",
+  "example": "1. **Given** a repository with a docstring that mentions \"postgresql\" but no database client code, **When** the remediation handler generates a threat model draft, **Then** no database data-store finding references that file",
+  "tool": "speckit"
+ },
+ {
+  "id": "186",
+  "pattern": "d --> e<x>",
+  "example": "D --> E[\"@AppStorage toggles (9 keys)\"]",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "187",
+  "pattern": "- **when** a user navigates to <x>",
+  "example": "- **WHEN** a user navigates to `/signup`",
+  "tool": "openspec"
+ },
+ {
+  "id": "188",
+  "pattern": "### data flow",
+  "example": "### Data Flow",
+  "tool": "speckit"
+ },
+ {
+  "id": "189",
+  "pattern": "| file | purpose |",
+  "example": "| File | Purpose |",
+  "tool": "moai"
+ },
+ {
+  "id": "190",
+  "pattern": "lifecycle: spec-anchored",
+  "example": "lifecycle: spec-anchored",
+  "tool": "moai"
+ },
+ {
+  "id": "191",
+  "pattern": "- notifications indicate that a change occurred but don't include document content",
+  "example": "- Notifications indicate that a change occurred but don't include document content",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "192",
+  "pattern": "- **and** <x> fails for one candidate",
+  "example": "- **AND** `openspec archive -y <change>` fails for one candidate",
+  "tool": "openspec"
+ },
+ {
+  "id": "193",
+  "pattern": "### requirement: serve supports optional port and open flags",
+  "example": "### Requirement: serve supports optional port and open flags",
+  "tool": "openspec"
+ },
+ {
+  "id": "194",
+  "pattern": "|------|------------|",
+  "example": "|------|------------|",
+  "tool": "specweave"
+ },
+ {
+  "id": "195",
+  "pattern": "- **and** <x> shall be set to the current time",
+  "example": "- **AND** `last_seen_time` SHALL be set to the current time",
+  "tool": "openspec"
+ },
+ {
+  "id": "196",
+  "pattern": "- app uninstall",
+  "example": "- app uninstall",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "197",
+  "pattern": "| method | path | auth | description |",
+  "example": "| Method | Path | Auth | Description |",
+  "tool": "moai"
+ },
+ {
+  "id": "198",
+  "pattern": "is run",
+  "example": "is run",
+  "tool": "openspec"
+ },
+ {
+  "id": "199",
+  "pattern": "error.",
+  "example": "error.",
+  "tool": "speckit"
+ },
+ {
+  "id": "200",
+  "pattern": "- **sc-<n>**: per-user credential isolation is absolute — no pathway exists for one user to read another user's stored upstream credentials, verified by security testing.",
+  "example": "- **SC-004**: Per-user credential isolation is absolute — no pathway exists for one user to read another user's stored upstream credentials, verified by security testing.",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"176","label":"template","reason":"generic section heading"},{"id":"177","label":"not","reason":"code decorator"},{"id":"178","label":"template","reason":"generic field label with value"},{"id":"179","label":"template","reason":"generic section heading"},{"id":"180","label":"not","reason":"scenario title, project-specific"},{"id":"181","label":"not","reason":"scenario title, project-specific"},{"id":"182","label":"not","reason":"scenario line with project content"},{"id":"183","label":"not","reason":"project-specific sentence"},{"id":"184","label":"not","reason":"mostly placeholder, project-specific content"},{"id":"185","label":"not","reason":"scenario line with project content"},{"id":"186","label":"not","reason":"diagram code"},{"id":"187","label":"not","reason":"scenario line with project content"},{"id":"188","label":"template","reason":"generic section heading"},{"id":"189","label":"template","reason":"generic table header"},{"id":"190","label":"template","reason":"field label with filled-in value"},{"id":"191","label":"not","reason":"project-specific sentence"},{"id":"192","label":"not","reason":"scenario line with project content"},{"id":"193","label":"not","reason":"requirement title, project-specific"},{"id":"194","label":"not","reason":"table formatting, no words"},{"id":"195","label":"not","reason":"scenario line with project content"},{"id":"196","label":"not","reason":"project-specific list item"},{"id":"197","label":"template","reason":"generic table header"},{"id":"198","label":"not","reason":"scenario fragment, project-specific"},{"id":"199","label":"not","reason":"scenario fragment, project-specific"},{"id":"200","label":"not","reason":"ID'd requirement item"}]

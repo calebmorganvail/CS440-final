@@ -1,0 +1,37 @@
+Label these lines:
+
+[
+ {
+  "id": "37",
+  "pattern": "tags:",
+  "example": "tags:",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "YAML code key",
+  "label_B": "template",
+  "reason_B": "generic field label"
+ },
+ {
+  "id": "79",
+  "pattern": "## <n>. configuration",
+  "example": "## 17. Configuration",
+  "tool": "speckit",
+  "label_A": "template",
+  "reason_A": "generic numbered section heading",
+  "label_B": "not",
+  "reason_B": "Numbered heading naming a specific section; rule 1 variant, but project-specific"
+ },
+ {
+  "id": "199",
+  "pattern": "error.",
+  "example": "error.",
+  "tool": "speckit",
+  "label_A": "template",
+  "reason_A": "generic short label",
+  "label_B": "not",
+  "reason_B": "fragment of project content"
+ }
+]
+
+=== ANSWER ===
+[{"id": "37", "label": "not", "reason": "YAML key in code/frontmatter; formatting, not spec prose"}, {"id": "79", "label": "template", "reason": "Generic numbered section name 'configuration'; rule 1, no specific technology"}, {"id": "199", "label": "not", "reason": "Sentence fragment of project content, not a generic label"}]

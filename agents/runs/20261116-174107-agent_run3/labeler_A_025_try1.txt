@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "26",
+  "pattern": "## superseded",
+  "example": "## SUPERSEDED",
+  "tool": "openspec"
+ },
+ {
+  "id": "27",
+  "pattern": "## impact",
+  "example": "## Impact",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "28",
+  "pattern": "- **when** a saved layout has <x> and no <x>",
+  "example": "- **WHEN** a saved layout has `shotPlanShowProfile: true` and no `shotPlanItems`",
+  "tool": "openspec"
+ },
+ {
+  "id": "29",
+  "pattern": "return;",
+  "example": "return;",
+  "tool": "speckit"
+ },
+ {
+  "id": "30",
+  "pattern": "#### scenario: deactivateroute sends a routewriterequest",
+  "example": "#### Scenario: deactivateRoute sends a RouteWriteRequest",
+  "tool": "openspec"
+ },
+ {
+  "id": "31",
+  "pattern": "- **when** the skill scanner evaluates that directory",
+  "example": "- **WHEN** the skill scanner evaluates that directory",
+  "tool": "openspec"
+ },
+ {
+  "id": "32",
+  "pattern": "### <n>.<n> non-functional requirements",
+  "example": "### 3.2 Non-Functional Requirements",
+  "tool": "moai"
+ },
+ {
+  "id": "33",
+  "pattern": "### candidate deleted",
+  "example": "### Candidate Deleted",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "34",
+  "pattern": "### requirement: session management",
+  "example": "### Requirement: Session Management",
+  "tool": "openspec"
+ },
+ {
+  "id": "35",
+  "pattern": "action required: define measurable success criteria.",
+  "example": "ACTION REQUIRED: Define measurable success criteria.",
+  "tool": "speckit"
+ },
+ {
+  "id": "36",
+  "pattern": "\"version\": \"<n>.<n>\",",
+  "example": "\"version\": \"1.0\",",
+  "tool": "speckit"
+ },
+ {
+  "id": "37",
+  "pattern": "tags:",
+  "example": "tags:",
+  "tool": "speckit"
+ },
+ {
+  "id": "38",
+  "pattern": "### verification",
+  "example": "### Verification",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "39",
+  "pattern": "<n>. **given** 成員可切換顯示「花費」或「token」，**when** 切換，**then** 圖表改以對應指標呈現。",
+  "example": "2. **Given** 成員可切換顯示「花費」或「token」，**When** 切換，**Then** 圖表改以對應指標呈現。",
+  "tool": "speckit"
+ },
+ {
+  "id": "40",
+  "pattern": "- **when** 检查 <x> 目录",
+  "example": "- **WHEN** 检查 `tencentcloud/framework/meta/` 目录",
+  "tool": "openspec"
+ },
+ {
+  "id": "41",
+  "pattern": "when an inspection command such as <x> fails because the resolved mailbox root is missing its shared mailbox index, the error text shall direct the operator to run <x> first.",
+  "example": "When an inspection command such as `houmao-mgr mailbox accounts list` fails because the resolved mailbox root is missing its shared mailbox index, the error text SHALL direct the operator to run `houmao-mgr mailbox init` first.",
+  "tool": "openspec"
+ },
+ {
+  "id": "42",
+  "pattern": "## verification",
+  "example": "## Verification",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "43",
+  "pattern": "types.",
+  "example": "types.",
+  "tool": "openspec"
+ },
+ {
+  "id": "44",
+  "pattern": "- **then** the project automation moves the item to <x>",
+  "example": "- **THEN** the Project automation moves the item to `Done`",
+  "tool": "openspec"
+ },
+ {
+  "id": "45",
+  "pattern": "return {",
+  "example": "return {",
+  "tool": "specweave"
+ },
+ {
+  "id": "46",
+  "pattern": "### phase <n>: search (<n> tasks)",
+  "example": "### Phase 2: Search (2 tasks)",
+  "tool": "speckit"
+ },
+ {
+  "id": "47",
+  "pattern": "<x>, <x>, and",
+  "example": "`hover:text-indigo-400`, `hover:text-indigo-300`, and",
+  "tool": "openspec"
+ },
+ {
+  "id": "48",
+  "pattern": "or removing a favorite shall broadcast <x> to",
+  "example": "or removing a favorite SHALL broadcast `favorite_models_updated { labels }` to",
+  "tool": "openspec"
+ },
+ {
+  "id": "49",
+  "pattern": "|------|--------|-------|",
+  "example": "|------|--------|-------|",
+  "tool": "speckit"
+ },
+ {
+  "id": "50",
+  "pattern": "<x>, <x>,",
+  "example": "`BRAND_DOMAIN = \"sliderule.com\"`, `BRAND_TAGLINE_ZH = \"端侧执行 · 云端调度\"`,",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"26","label":"template","reason":"generic section heading"},
+{"id":"27","label":"template","reason":"generic section heading"},
+{"id":"28","label":"not","reason":"scenario line with project content"},
+{"id":"29","label":"not","reason":"code"},
+{"id":"30","label":"not","reason":"scenario title with specific content"},
+{"id":"31","label":"not","reason":"scenario line with project content"},
+{"id":"32","label":"template","reason":"generic numbered section heading"},
+{"id":"33","label":"not","reason":"project-specific heading"},
+{"id":"34","label":"not","reason":"requirement title, project-specific"},
+{"id":"35","label":"template","reason":"spec-kit template instruction"},
+{"id":"36","label":"not","reason":"code/JSON"},
+{"id":"37","label":"not","reason":"formatting/code key"},
+{"id":"38","label":"template","reason":"generic section heading"},
+{"id":"39","label":"not","reason":"scenario with project content"},
+{"id":"40","label":"not","reason":"scenario line with project content"},
+{"id":"41","label":"not","reason":"project-specific requirement sentence"},
+{"id":"42","label":"template","reason":"generic section heading"},
+{"id":"43","label":"not","reason":"sentence fragment, project content"},
+{"id":"44","label":"not","reason":"scenario line with project content"},
+{"id":"45","label":"not","reason":"code"},
+{"id":"46","label":"not","reason":"project-specific phase title"},
+{"id":"47","label":"not","reason":"mostly placeholders, fragment"},
+{"id":"48","label":"not","reason":"project-specific requirement fragment"},
+{"id":"49","label":"not","reason":"table formatting"},
+{"id":"50","label":"not","reason":"mostly placeholders, code"}]

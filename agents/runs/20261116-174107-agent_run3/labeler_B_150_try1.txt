@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "151",
+  "pattern": "## business value",
+  "example": "## Business Value",
+  "tool": "specweave"
+ },
+ {
+  "id": "152",
+  "pattern": "- **and** <x> shall equal <x>",
+  "example": "- **AND** `DetectorResults.grindCoverage` SHALL equal `\"verified\"`",
+  "tool": "openspec"
+ },
+ {
+  "id": "153",
+  "pattern": "shall apply unchanged in v<n>. the detector's return value semantics are",
+  "example": "SHALL apply unchanged in v2. The detector's return value semantics are",
+  "tool": "moai"
+ },
+ {
+  "id": "154",
+  "pattern": "- categories: app-building, automation, data-processing, communication, custom",
+  "example": "- Categories: app-building, automation, data-processing, communication, custom",
+  "tool": "speckit"
+ },
+ {
+  "id": "155",
+  "pattern": "- **then** every existing flow (profile selection, bag write-through, global steam settings) is byte-for-byte unchanged",
+  "example": "- **THEN** every existing flow (profile selection, bag write-through, global steam settings) is byte-for-byte unchanged",
+  "tool": "openspec"
+ },
+ {
+  "id": "156",
+  "pattern": "## location",
+  "example": "## Location",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "157",
+  "pattern": "- <x> **ac-us<n>-<n>**: troubleshooting guide for when auto-loading doesn't work",
+  "example": "- [x] **AC-US10-03**: Troubleshooting guide for when auto-loading doesn't work",
+  "tool": "specweave"
+ },
+ {
+  "id": "158",
+  "pattern": "- <x>: id, workspaceid, pisessionid, pisessionfile, cwd, source (tui|zed|tmux|unknown), displayname, status (active|idle|streaming|ended), model info, thinking level, token stats, cost, currenttool, timestamps",
+  "example": "- `DashboardSession`: id, workspaceId, piSessionId, piSessionFile, cwd, source (tui|zed|tmux|unknown), displayName, status (active|idle|streaming|ended), model info, thinking level, token stats, cost, currentTool, timestamps",
+  "tool": "openspec"
+ },
+ {
+  "id": "159",
+  "pattern": "| field | type | description |",
+  "example": "| Field | Type | Description |",
+  "tool": "speckit"
+ },
+ {
+  "id": "160",
+  "pattern": "worktree.",
+  "example": "worktree.",
+  "tool": "speckit"
+ },
+ {
+  "id": "161",
+  "pattern": "<n>. ✅ <x>",
+  "example": "1. ✅ `sync_simple_transforms<L, G, M>`",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "162",
+  "pattern": "### implementation",
+  "example": "### Implementation",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "163",
+  "pattern": "### manual testing checklist",
+  "example": "### Manual Testing Checklist",
+  "tool": "agent_os"
+ },
+ {
+  "id": "164",
+  "pattern": "#### scenario: unmatched resource defaults to enabled",
+  "example": "#### Scenario: Unmatched resource defaults to enabled",
+  "tool": "openspec"
+ },
+ {
+  "id": "165",
+  "pattern": "- **and** <x> already exists",
+  "example": "- **AND** `$HOME/.codex-lb` already exists",
+  "tool": "openspec"
+ },
+ {
+  "id": "166",
+  "pattern": "<x>, which is **kept and hardened, never deleted**. exact acp wiring depends on",
+  "example": "`MessageBlockPlan.vue`, which is **kept and hardened, never deleted**. Exact ACP wiring depends on",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "167",
+  "pattern": "## api contract",
+  "example": "## API Contract",
+  "tool": "moai"
+ },
+ {
+  "id": "168",
+  "pattern": "#### scenario: disabling notifier through the direct gateway route is visible through the server route",
+  "example": "#### Scenario: Disabling notifier through the direct gateway route is visible through the server route",
+  "tool": "openspec"
+ },
+ {
+  "id": "169",
+  "pattern": "none.",
+  "example": "None.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "170",
+  "pattern": "## ➡️ next steps",
+  "example": "## ➡️ Next Steps",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "171",
+  "pattern": "### requirement: api response details avoid narrow-column wrapping artifacts",
+  "example": "### Requirement: API response details avoid narrow-column wrapping artifacts",
+  "tool": "openspec"
+ },
+ {
+  "id": "172",
+  "pattern": "│ <x> <x> │",
+  "example": "│ [region]   [☰]   │",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "173",
+  "pattern": "- **when** <x> is configured",
+  "example": "- **WHEN** `metrics_addr` is configured",
+  "tool": "openspec"
+ },
+ {
+  "id": "174",
+  "pattern": "- <x> **ac-us<n>-<n>**: given a comparison of model outputs for a prompt, when displayed side-by-side, then each output shows the first <n> characters with a \"show full output\" toggle that expands to the complete text",
+  "example": "- [x] **AC-US6-02**: Given a comparison of model outputs for a prompt, when displayed side-by-side, then each output shows the first 500 characters with a \"Show full output\" toggle that expands to the complete text",
+  "tool": "specweave"
+ },
+ {
+  "id": "175",
+  "pattern": "<x>`http",
+  "example": "```http",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[{"id":"151","label":"template","reason":"generic section heading"},
+{"id":"152","label":"not","reason":"scenario line with project-specific content"},
+{"id":"153","label":"not","reason":"project-specific sentence fragment"},
+{"id":"154","label":"not","reason":"project-specific list of categories"},
+{"id":"155","label":"not","reason":"scenario line with project-specific content"},
+{"id":"156","label":"template","reason":"generic section heading"},
+{"id":"157","label":"not","reason":"ID'd acceptance criterion item"},
+{"id":"158","label":"not","reason":"project-specific data model description"},
+{"id":"159","label":"template","reason":"generic table header"},
+{"id":"160","label":"not","reason":"sentence fragment, project content"},
+{"id":"161","label":"not","reason":"numbered item with code"},
+{"id":"162","label":"template","reason":"generic section heading"},
+{"id":"163","label":"template","reason":"generic section heading"},
+{"id":"164","label":"not","reason":"scenario title, project-specific"},
+{"id":"165","label":"not","reason":"scenario line with project-specific content"},
+{"id":"166","label":"not","reason":"project-specific sentence"},
+{"id":"167","label":"template","reason":"generic section heading"},
+{"id":"168","label":"not","reason":"scenario title, project-specific"},
+{"id":"169","label":"template","reason":"generic label 'none.'"},
+{"id":"170","label":"template","reason":"generic section heading"},
+{"id":"171","label":"not","reason":"requirement title, project-specific"},
+{"id":"172","label":"not","reason":"box-drawing formatting with placeholder"},
+{"id":"173","label":"not","reason":"scenario line with project-specific content"},
+{"id":"174","label":"not","reason":"ID'd acceptance criterion item"},
+{"id":"175","label":"not","reason":"code fence opener"}]

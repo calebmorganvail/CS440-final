@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "51",
+  "pattern": "- **when** a reader opens the packaged mailbox-admin skill section of <x>",
+  "example": "- **WHEN** a reader opens the packaged mailbox-admin skill section of `docs/reference/cli/system-skills.md`",
+  "tool": "openspec"
+ },
+ {
+  "id": "52",
+  "pattern": "unavailable algorithm",
+  "example": "unavailable algorithm",
+  "tool": "openspec"
+ },
+ {
+  "id": "53",
+  "pattern": "pnpm run check:fix # auto-fix issues",
+  "example": "pnpm run check:fix     # Auto-fix issues",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "54",
+  "pattern": "### requirement: installation script must safely handle current directory and specified directory modes",
+  "example": "### Requirement: Installation script must safely handle current directory and specified directory modes",
+  "tool": "openspec"
+ },
+ {
+  "id": "55",
+  "pattern": "- **given** <x>",
+  "example": "- **GIVEN** `autoCheckin.notifyUiOnCompletion = true`",
+  "tool": "openspec"
+ },
+ {
+  "id": "56",
+  "pattern": "in scope:",
+  "example": "In scope:",
+  "tool": "openspec"
+ },
+ {
+  "id": "57",
+  "pattern": "**location:** <x>",
+  "example": "**Location:** `.local/handoff/{id}.yaml`",
+  "tool": "speckit"
+ },
+ {
+  "id": "58",
+  "pattern": "implementation details.",
+  "example": "implementation details.",
+  "tool": "openspec"
+ },
+ {
+  "id": "59",
+  "pattern": "|-------|-------|-------|",
+  "example": "|-------|-------|-------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "60",
+  "pattern": "- **then** the text node shall be adopted without updating <x>",
+  "example": "- **THEN** the text node SHALL be adopted without updating `textContent`",
+  "tool": "openspec"
+ },
+ {
+  "id": "61",
+  "pattern": "### key entities _(include if feature involves data)_",
+  "example": "### Key Entities _(include if feature involves data)_",
+  "tool": "speckit"
+ },
+ {
+  "id": "62",
+  "pattern": "contract.",
+  "example": "contract.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "63",
+  "pattern": "- to: <x>",
+  "example": "- TO: `### Requirement: CNPG provides pre-computed trace summaries via maintained table`",
+  "tool": "openspec"
+ },
+ {
+  "id": "64",
+  "pattern": "| id | requirement |",
+  "example": "| ID | Requirement |",
+  "tool": "speckit"
+ },
+ {
+  "id": "65",
+  "pattern": "## technical design",
+  "example": "## Technical Design",
+  "tool": "specweave"
+ },
+ {
+  "id": "66",
+  "pattern": "### provider section with non-claude provider",
+  "example": "### Provider section with non-Claude provider",
+  "tool": "speckit"
+ },
+ {
+  "id": "67",
+  "pattern": "- **when** <x> is run on a clean checkout",
+  "example": "- **WHEN** `go test ./scripts/changelog/...` is run on a clean checkout",
+  "tool": "openspec"
+ },
+ {
+  "id": "68",
+  "pattern": "│ ┌─────────────────────────────────────────────────────────────┐ │",
+  "example": "│  ┌─────────────────────────────────────────────────────────────┐   │",
+  "tool": "speckit"
+ },
+ {
+  "id": "69",
+  "pattern": "|---|---|",
+  "example": "|---|---|",
+  "tool": "moai"
+ },
+ {
+  "id": "70",
+  "pattern": "- **when** a <x> event is received",
+  "example": "- **WHEN** a `turn/completed` event is received",
+  "tool": "openspec"
+ },
+ {
+  "id": "71",
+  "pattern": "temporary.",
+  "example": "temporary.",
+  "tool": "speckit"
+ },
+ {
+  "id": "72",
+  "pattern": "- **when** <x> is rendered with <x>",
+  "example": "- **WHEN** `FieldLabel` is rendered with `mb=\"0\"`",
+  "tool": "openspec"
+ },
+ {
+  "id": "73",
+  "pattern": "**so that** i can read along with the narration — currently the <x> element exists in <x> but no <x> sidecar has ever been generated, so captions silently fail",
+  "example": "**So that** I can read along with the narration — currently the `<track>` element exists in `VideoPlayer.tsx` but no `.vtt` sidecar has ever been generated, so captions silently fail",
+  "tool": "specweave"
+ },
+ {
+  "id": "74",
+  "pattern": "### design principles",
+  "example": "### Design Principles",
+  "tool": "speckit"
+ },
+ {
+  "id": "75",
+  "pattern": "cloudflare supports webhook-based notifications through its notifications system. professional and higher plans can use webhooks. webhooks are configured as destinations, and notification policies define which alert types trigger delivery to those destinations.",
+  "example": "Cloudflare supports webhook-based notifications through its Notifications system. Professional and higher plans can use webhooks. Webhooks are configured as destinations, and notification policies define which alert types trigger delivery to those destinations.",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"51","label":"not","reason":"scenario line with project-specific content"},
+{"id":"52","label":"not","reason":"project-specific scenario title"},
+{"id":"53","label":"not","reason":"code/command specific to project"},
+{"id":"54","label":"not","reason":"specific requirement title"},
+{"id":"55","label":"not","reason":"scenario line, keyword only from tool"},
+{"id":"56","label":"template","reason":"generic scope label"},
+{"id":"57","label":"template","reason":"field label with filled value"},
+{"id":"58","label":"not","reason":"sentence fragment, project content"},
+{"id":"59","label":"not","reason":"table formatting"},
+{"id":"60","label":"not","reason":"scenario line with project content"},
+{"id":"61","label":"template","reason":"speckit template heading"},
+{"id":"62","label":"not","reason":"sentence fragment, project content"},
+{"id":"63","label":"not","reason":"mostly placeholder, project content"},
+{"id":"64","label":"template","reason":"generic table header"},
+{"id":"65","label":"template","reason":"generic section heading"},
+{"id":"66","label":"not","reason":"heading naming specific component"},
+{"id":"67","label":"not","reason":"scenario line with project content"},
+{"id":"68","label":"not","reason":"box-drawing formatting"},
+{"id":"69","label":"not","reason":"table formatting"},
+{"id":"70","label":"not","reason":"scenario line with project content"},
+{"id":"71","label":"not","reason":"sentence fragment, project content"},
+{"id":"72","label":"not","reason":"scenario line with project content"},
+{"id":"73","label":"not","reason":"project-specific user story text"},
+{"id":"74","label":"template","reason":"generic section heading"},
+{"id":"75","label":"not","reason":"project-specific prose about Cloudflare"}]

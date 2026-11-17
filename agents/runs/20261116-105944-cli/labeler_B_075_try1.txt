@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "76",
+  "pattern": "- **and** the user runs <x>",
+  "example": "- **AND** the user runs `easy-db-lab myworkload restore my-snapshot`",
+  "tool": "openspec"
+ },
+ {
+  "id": "77",
+  "pattern": "- **then** the system returns http <n>",
+  "example": "- **THEN** the system returns HTTP 401",
+  "tool": "openspec"
+ },
+ {
+  "id": "78",
+  "pattern": "@dataclass",
+  "example": "@dataclass",
+  "tool": "openspec"
+ },
+ {
+  "id": "79",
+  "pattern": "## <n>. configuration",
+  "example": "## 17. Configuration",
+  "tool": "speckit"
+ },
+ {
+  "id": "80",
+  "pattern": "**when** <x> file is created after build (deploy stage simulation)",
+  "example": "**When** `.env` file is created AFTER build (deploy stage simulation)",
+  "tool": "openspec"
+ },
+ {
+  "id": "81",
+  "pattern": "*last updated: <n>-<n>-<n>*",
+  "example": "*Last updated: 2026-02-26*",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "82",
+  "pattern": "elasticsearch provides ingest pipelines that allow you to pre-process documents before indexing. pipelines consist of processors that can transform, enrich, and filter data during ingestion.",
+  "example": "Elasticsearch provides ingest pipelines that allow you to pre-process documents before indexing. Pipelines consist of processors that can transform, enrich, and filter data during ingestion.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "83",
+  "pattern": "\"test:coverage\": \"vitest run --coverage\",",
+  "example": "\"test:coverage\": \"vitest run --coverage\",",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "84",
+  "pattern": "|--------|------|-------------|",
+  "example": "|--------|------|-------------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "85",
+  "pattern": "### requirements",
+  "example": "### Requirements",
+  "tool": "moai"
+ },
+ {
+  "id": "86",
+  "pattern": "main()",
+  "example": "main()",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "87",
+  "pattern": "│ │ │",
+  "example": "│       │                                                              │",
+  "tool": "speckit"
+ },
+ {
+  "id": "88",
+  "pattern": "create and manage segments of users for targeting purposes. the identities rest api lets you identify your keys in split, making them available when writing targeting rules and enriching autocomplete functionality throughout the ui. segments support bulk key upload via csv or json. split supports standard segments, large segments (for high-cardinality use cases), and rule-based segments (dynamic membership based on attribute conditions).",
+  "example": "Create and manage segments of users for targeting purposes. The Identities REST API lets you identify your keys in Split, making them available when writing targeting rules and enriching autocomplete functionality throughout the UI. Segments support bulk key upload via CSV or JSON. Split supports standard segments, large segments (for high-cardinality use cases), and rule-based segments (dynamic membership based on attribute conditions).",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "89",
+  "pattern": "## error handling",
+  "example": "## Error Handling",
+  "tool": "openspec"
+ },
+ {
+  "id": "90",
+  "pattern": "**configuration**",
+  "example": "**Configuration**",
+  "tool": "speckit"
+ },
+ {
+  "id": "91",
+  "pattern": "packages.",
+  "example": "packages.",
+  "tool": "moai"
+ },
+ {
+  "id": "92",
+  "pattern": "budget, pollutes victim's <x> stream with impersonated",
+  "example": "budget, pollutes victim's `product_events` stream with impersonated",
+  "tool": "moai"
+ },
+ {
+  "id": "93",
+  "pattern": "- **when** <x> is read after this change",
+  "example": "- **WHEN** `CLAUDE.md` is read after this change",
+  "tool": "openspec"
+ },
+ {
+  "id": "94",
+  "pattern": "const (",
+  "example": "const (",
+  "tool": "moai"
+ },
+ {
+  "id": "95",
+  "pattern": "- **then** the stored transcript fields used for display shall already be stripped and normalized rather than preserving raw control-sequence text",
+  "example": "- **THEN** the stored transcript fields used for display SHALL already be stripped and normalized rather than preserving raw control-sequence text",
+  "tool": "openspec"
+ },
+ {
+  "id": "96",
+  "pattern": "- **then** <x> is <x>",
+  "example": "- **THEN** `bootstrapState.compatibility.upgradeRecommended` is `true`",
+  "tool": "openspec"
+ },
+ {
+  "id": "97",
+  "pattern": "## risk assessment",
+  "example": "## Risk Assessment",
+  "tool": "codex"
+ },
+ {
+  "id": "98",
+  "pattern": "<n>. the tcs must have a **bounded timeout** controlled by a named constant:",
+  "example": "1. The TCS MUST have a **bounded timeout** controlled by a named constant:",
+  "tool": "speckit"
+ },
+ {
+  "id": "99",
+  "pattern": "### limitations",
+  "example": "### Limitations",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "100",
+  "pattern": "- **sc-<n>**: <x> by <n>%\"]",
+  "example": "- **SC-004**: [Business metric, e.g., \"Reduce support tickets related to [X] by 50%\"]",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id": "76", "label": "not", "reason": "scenario line; only AND keyword from tool"},
+{"id": "77", "label": "not", "reason": "scenario line with project-specific outcome"},
+{"id": "78", "label": "not", "reason": "code decorator"},
+{"id": "79", "label": "template", "reason": "generic numbered section heading"},
+{"id": "80", "label": "not", "reason": "scenario line with project content"},
+{"id": "81", "label": "template", "reason": "field label with filled-in date"},
+{"id": "82", "label": "not", "reason": "project-specific prose about Elasticsearch"},
+{"id": "83", "label": "not", "reason": "code/config line"},
+{"id": "84", "label": "not", "reason": "table formatting, no words"},
+{"id": "85", "label": "template", "reason": "generic section heading"},
+{"id": "86", "label": "not", "reason": "code"},
+{"id": "87", "label": "not", "reason": "box-drawing formatting"},
+{"id": "88", "label": "not", "reason": "project-specific prose about Split segments"},
+{"id": "89", "label": "template", "reason": "generic section heading"},
+{"id": "90", "label": "template", "reason": "generic bold section label"},
+{"id": "91", "label": "not", "reason": "sentence fragment of project prose"},
+{"id": "92", "label": "not", "reason": "project-specific prose fragment"},
+{"id": "93", "label": "not", "reason": "scenario line; only WHEN keyword from tool"},
+{"id": "94", "label": "not", "reason": "code"},
+{"id": "95", "label": "not", "reason": "scenario line with project-specific requirement"},
+{"id": "96", "label": "not", "reason": "scenario line, mostly placeholders"},
+{"id": "97", "label": "template", "reason": "generic section heading"},
+{"id": "98", "label": "not", "reason": "project-specific numbered requirement"},
+{"id": "99", "label": "template", "reason": "generic section heading"},
+{"id": "100", "label": "not", "reason": "ID'd success criterion item per rule 6"}]

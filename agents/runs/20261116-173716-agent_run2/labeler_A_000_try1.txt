@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "1",
+  "pattern": "|---|---|---|---|---|",
+  "example": "|---|---|---|---|---|",
+  "tool": "moai"
+ },
+ {
+  "id": "2",
+  "pattern": "- **when** user clicks the \"mcp\" tab",
+  "example": "- **WHEN** user clicks the \"MCP\" tab",
+  "tool": "openspec"
+ },
+ {
+  "id": "3",
+  "pattern": "environment",
+  "example": "environment",
+  "tool": "openspec"
+ },
+ {
+  "id": "4",
+  "pattern": "- json schema validation",
+  "example": "- JSON Schema validation",
+  "tool": "speckit"
+ },
+ {
+  "id": "5",
+  "pattern": "- **when** <x> is run with <x>",
+  "example": "- **WHEN** `lango agent status` is run with `agent.multiAgent: true`",
+  "tool": "openspec"
+ },
+ {
+  "id": "6",
+  "pattern": "- **when** 用户访问 <x>",
+  "example": "- **WHEN** 用户访问 `/play/betrayal/tutorial/:tutorialId`",
+  "tool": "openspec"
+ },
+ {
+  "id": "7",
+  "pattern": "#### scenario: later stages use explicit package paths",
+  "example": "#### Scenario: Later stages use explicit package paths",
+  "tool": "openspec"
+ },
+ {
+  "id": "8",
+  "pattern": "if <x>; then",
+  "example": "if [ -n \"$SERVICE\" ]; then",
+  "tool": "specweave"
+ },
+ {
+  "id": "9",
+  "pattern": "- **when** the workflow runs",
+  "example": "- **WHEN** the workflow runs",
+  "tool": "openspec"
+ },
+ {
+  "id": "10",
+  "pattern": "<n>. **シナリオ<n>: 複数子への並列伝播**",
+  "example": "5. **シナリオ5: 複数子への並列伝播**",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "11",
+  "pattern": "- **fr-<n>**: system must maintain backwards compatibility for command-line interface",
+  "example": "- **FR-010**: System MUST maintain backwards compatibility for command-line interface",
+  "tool": "kitty_specs"
+ },
+ {
+  "id": "12",
+  "pattern": "### 除外事項",
+  "example": "### 除外事項",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "13",
+  "pattern": "sessions.",
+  "example": "sessions.",
+  "tool": "speckit"
+ },
+ {
+  "id": "14",
+  "pattern": "mut queue: local<workqueue>,",
+  "example": "mut queue: Local<WorkQueue>,",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "15",
+  "pattern": "- <x>: when <x>, <x> is called on every skill load",
+  "example": "- `capability_escalation_check`: when `true`, `check_capability_escalation()` is called on every skill load",
+  "tool": "speckit"
+ },
+ {
+  "id": "16",
+  "pattern": "## user flow",
+  "example": "## User Flow",
+  "tool": "speckit"
+ },
+ {
+  "id": "17",
+  "pattern": "**i want** the \"<n>.<n>% have flaws\" statistic displayed as a distinct callout",
+  "example": "**I want** the \"36.82% have flaws\" statistic displayed as a distinct callout",
+  "tool": "specweave"
+ },
+ {
+  "id": "18",
+  "pattern": "- **given** a user runs <x>",
+  "example": "- **GIVEN** a user runs `agent-gauntlet init`",
+  "tool": "openspec"
+ },
+ {
+  "id": "19",
+  "pattern": "<x>).",
+  "example": "`repeatAll()`).",
+  "tool": "openspec"
+ },
+ {
+  "id": "20",
+  "pattern": "└── ...",
+  "example": "└── ...",
+  "tool": "openspec"
+ },
+ {
+  "id": "21",
+  "pattern": "### content quality",
+  "example": "### Content Quality",
+  "tool": "speckit"
+ },
+ {
+  "id": "22",
+  "pattern": "#### scenario: 覆盖率排除规则",
+  "example": "#### Scenario: 覆盖率排除规则",
+  "tool": "openspec"
+ },
+ {
+  "id": "23",
+  "pattern": "## traceability",
+  "example": "## Traceability",
+  "tool": "moai"
+ },
+ {
+  "id": "24",
+  "pattern": "- **when** the test runs",
+  "example": "- **WHEN** the test runs",
+  "tool": "openspec"
+ },
+ {
+  "id": "25",
+  "pattern": "mcp/",
+  "example": "mcp/",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"1","label":"not","reason":"table formatting, no words"},
+{"id":"2","label":"not","reason":"scenario line with project-specific content"},
+{"id":"3","label":"template","reason":"generic section name"},
+{"id":"4","label":"not","reason":"project-specific bullet content"},
+{"id":"5","label":"not","reason":"scenario line with project-specific command"},
+{"id":"6","label":"not","reason":"scenario line with project-specific route"},
+{"id":"7","label":"not","reason":"scenario title, project-specific"},
+{"id":"8","label":"not","reason":"shell code"},
+{"id":"9","label":"not","reason":"scenario line, project-specific"},
+{"id":"10","label":"not","reason":"numbered scenario title, project content"},
+{"id":"11","label":"not","reason":"ID'd requirement item"},
+{"id":"12","label":"template","reason":"generic heading 'out of scope' in Japanese"},
+{"id":"13","label":"not","reason":"sentence fragment, project content"},
+{"id":"14","label":"not","reason":"code"},
+{"id":"15","label":"not","reason":"project-specific config description"},
+{"id":"16","label":"template","reason":"generic section heading"},
+{"id":"17","label":"not","reason":"project-specific user story content"},
+{"id":"18","label":"not","reason":"scenario line with project-specific command"},
+{"id":"19","label":"not","reason":"mostly hidden code fragment"},
+{"id":"20","label":"not","reason":"tree formatting, no real words"},
+{"id":"21","label":"template","reason":"generic checklist heading"},
+{"id":"22","label":"not","reason":"scenario title, project-specific"},
+{"id":"23","label":"template","reason":"generic section heading"},
+{"id":"24","label":"not","reason":"scenario line, project-specific"},
+{"id":"25","label":"not","reason":"directory path, project-specific"}]

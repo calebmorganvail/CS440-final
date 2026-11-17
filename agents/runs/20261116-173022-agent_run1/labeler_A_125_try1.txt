@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "126",
+  "pattern": "## v<n>.<n>.<n> follow-up findings",
+  "example": "## v1.0.0 follow-up findings",
+  "tool": "moai"
+ },
+ {
+  "id": "127",
+  "pattern": "- developed independently",
+  "example": "- Developed independently",
+  "tool": "speckit"
+ },
+ {
+  "id": "128",
+  "pattern": "- **behavior**:",
+  "example": "- **Behavior**:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "129",
+  "pattern": "## problem",
+  "example": "## Problem",
+  "tool": "specweave"
+ },
+ {
+  "id": "130",
+  "pattern": "- file: <x>",
+  "example": "- File: `.codex/skills/harness-book-best-practice/SKILL.md`",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "131",
+  "pattern": "|-------|--------|--------|",
+  "example": "|-------|--------|--------|",
+  "tool": "openspec"
+ },
+ {
+  "id": "132",
+  "pattern": "### nfr-<n>: performance",
+  "example": "### NFR-001: Performance",
+  "tool": "specweave"
+ },
+ {
+  "id": "133",
+  "pattern": "metadata:",
+  "example": "metadata:",
+  "tool": "speckit"
+ },
+ {
+  "id": "134",
+  "pattern": "required.",
+  "example": "required.",
+  "tool": "speckit"
+ },
+ {
+  "id": "135",
+  "pattern": "## implementation plan",
+  "example": "## Implementation Plan",
+  "tool": "speckit"
+ },
+ {
+  "id": "136",
+  "pattern": "|---|---|---:|",
+  "example": "|---|---|---:|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "137",
+  "pattern": "|----------|----------|",
+  "example": "|----------|----------|",
+  "tool": "openspec"
+ },
+ {
+  "id": "138",
+  "pattern": "- <x>リレーションを使った親子関係",
+  "example": "- `ChildOf`リレーションを使った親子関係",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "139",
+  "pattern": "constraints:",
+  "example": "Constraints:",
+  "tool": "moai"
+ },
+ {
+  "id": "140",
+  "pattern": "- **and** calls <x> which generates a new salt, derives a new kek, and re-wraps the mk",
+  "example": "- **AND** calls `envelope.ChangePassphraseSlot(mk, newPassphrase)` which generates a new salt, derives a new KEK, and re-wraps the MK",
+  "tool": "openspec"
+ },
+ {
+  "id": "141",
+  "pattern": "explicitly.",
+  "example": "explicitly.",
+  "tool": "openspec"
+ },
+ {
+  "id": "142",
+  "pattern": "- **then** it shall call <x> instead of <x>",
+  "example": "- **THEN** it SHALL call `inject(FETCH_PORT_KEY).fetch(...)` instead of `browser.pyscript.fetch(...)`",
+  "tool": "openspec"
+ },
+ {
+  "id": "143",
+  "pattern": "derived from <x> and is separate from <x>.",
+  "example": "derived from `Session.projectDir` and is separate from `Settings > Environments`.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "144",
+  "pattern": "- **<x>(https://github.com/toon-format/spec/tree/main/tests)** - language-agnostic test fixtures for implementations",
+  "example": "- **[Conformance Tests](https://github.com/toon-format/spec/tree/main/tests)** - Language-agnostic test fixtures for implementations",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "145",
+  "pattern": "## event flow",
+  "example": "## Event Flow",
+  "tool": "openspec"
+ },
+ {
+  "id": "146",
+  "pattern": "**file**: <x>",
+  "example": "**File**: `utils/a2a_common/base_langgraph_agent.py`",
+  "tool": "specweave"
+ },
+ {
+  "id": "147",
+  "pattern": "| deploymentstrategyspec | json | 전략별 상세 설정 (rolling 또는 blue-green) |",
+  "example": "| deploymentStrategySpec | JSON | 전략별 상세 설정 (rolling 또는 blue-green) |",
+  "tool": "dot_specs"
+ },
+ {
+  "id": "148",
+  "pattern": "externe-call-keten (docs-app deprovision, ingest delete, portal-db",
+  "example": "externe-call-keten (docs-app deprovision, ingest delete, portal-DB",
+  "tool": "moai"
+ },
+ {
+  "id": "149",
+  "pattern": "- **when** the background check finds an available update",
+  "example": "- **WHEN** the background check finds an available update",
+  "tool": "openspec"
+ },
+ {
+  "id": "150",
+  "pattern": "when creating this spec from a user prompt:",
+  "example": "When creating this spec from a user prompt:",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"126","label":"not","reason":"project-specific version findings heading"},{"id":"127","label":"not","reason":"project-specific content bullet"},{"id":"128","label":"template","reason":"generic field label"},{"id":"129","label":"template","reason":"generic section heading"},{"id":"130","label":"not","reason":"specific file path value"},{"id":"131","label":"not","reason":"table separator formatting"},{"id":"132","label":"not","reason":"numbered ID'd requirement title"},{"id":"133","label":"template","reason":"generic metadata label"},{"id":"134","label":"template","reason":"generic fragment, fits any spec"},{"id":"135","label":"template","reason":"generic section heading"},{"id":"136","label":"not","reason":"table separator formatting"},{"id":"137","label":"not","reason":"table separator formatting"},{"id":"138","label":"not","reason":"project-specific Japanese content"},{"id":"139","label":"template","reason":"generic label"},{"id":"140","label":"not","reason":"scenario line with specific content"},{"id":"141","label":"template","reason":"generic fragment, fits any spec"},{"id":"142","label":"not","reason":"scenario line with specific content"},{"id":"143","label":"not","reason":"project-specific sentence"},{"id":"144","label":"not","reason":"specific link to project resource"},{"id":"145","label":"template","reason":"generic section heading"},{"id":"146","label":"template","reason":"field label with filled-in value"},{"id":"147","label":"not","reason":"project-specific table row"},{"id":"148","label":"not","reason":"project-specific content"},{"id":"149","label":"not","reason":"scenario line with specific content"},{"id":"150","label":"template","reason":"generic spec-tool instruction"}]

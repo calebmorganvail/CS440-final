@@ -1,0 +1,12 @@
+{
+  "name": "agent_run2",
+  "backend": "cli",
+  "model": "claude-sonnet-5-5",
+  "batch_size": 25,
+  "lines": 200,
+  "started": "2026-11-16T17:37:16.696988",
+  "finished": "2026-11-16T17:38:45.353318",
+  "calls": 17,
+  "adjudicated": 8,
+  "total_cost_usd": 0.9569
+}
