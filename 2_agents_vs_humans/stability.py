@@ -1,15 +1,15 @@
 """
 How stable are the agents across repeated runs?
 
-Compares the final (team) labels of every real agent run in labeling/predictions/
+Compares the final (team) labels of every real agent run in 2_agents_vs_humans/predictions/
 (files named <name>_team.csv, mock runs excluded) and prints, for each pair of runs,
 how often they agree and Cohen's kappa, plus how many lines changed label in any run.
-It does not look at the gold labels; use labeling/evaluate.py for accuracy.
+It does not look at the gold labels; use 2_agents_vs_humans/evaluate.py for accuracy.
 
 Run from the repo folder, after two or more runs:
   python agents/run_agents.py --backend cli --name agent_run2
   python agents/run_agents.py --backend cli --name agent_run3
-  python agents/stability.py
+  python 2_agents_vs_humans/stability.py
 """
 
 from itertools import combinations
@@ -17,7 +17,7 @@ from pathlib import Path
 
 import pandas as pd
 
-PREDICTIONS = Path("labeling/predictions")
+PREDICTIONS = Path("2_agents_vs_humans/predictions")
 
 
 def kappa(a, b):

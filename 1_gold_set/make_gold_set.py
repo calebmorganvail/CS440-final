@@ -7,7 +7,7 @@ do NOT show how many repos a line appears in, so the labeling is blind.
 
 Already run, kept as a record of how the 200 lines were drawn. Do NOT run it again:
 it overwrites the labeled sheets. The 60 lines from the "1 repo" group are no longer
-used (our template definition needs 2+ repos); labeling/update_gold_set.py removes them.
+used (our template definition needs 2+ repos); 1_gold_set/update_gold_set.py removes them.
 """
 
 import gzip
@@ -17,8 +17,8 @@ from pathlib import Path
 
 import pandas as pd
 
-DATA = Path("data/specmine")
-OUT = Path("labeling")
+DATA = Path("data/specmine_500")
+OUT = Path("1_gold_set")
 SEED = 2027
 MIN_LINE_LENGTH = 4
 
@@ -27,7 +27,7 @@ GROUPS = {"1 repo": (1, 1, 60), "2-4 repos": (2, 4, 60), "5+ repos": (5, 10**9, 
 
 
 def masked(line):
-    """Same normalization as main.py: lowercase, squash spaces, hide filled-in values."""
+    """Same normalization as common.py: lowercase, squash spaces, hide filled-in values."""
     line = re.sub(r"\s+", " ", line.strip().lower())
     line = re.sub(r"\[[^\]]*\]", "<x>", line)
     line = re.sub(r"`[^`]*`", "<x>", line)

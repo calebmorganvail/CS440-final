@@ -9,9 +9,9 @@ Everything else (batching, merging, saving) is plain Python.
 The agents only ever see id, pattern, example and tool, never the gold labels.
 
 Writes:
-  labeling/predictions/<name>_A.csv, <name>_B.csv, <name>_team.csv   (scored by labeling/evaluate.py)
+  2_agents_vs_humans/predictions/<name>_A.csv, _B.csv, _team.csv   (scored by 2_agents_vs_humans/evaluate.py)
   (with --mock: mock_<name>_A.csv etc., so fake results are never mistaken for real ones)
-  agents/runs/<timestamp>-<name>/   every prompt, raw answer and reason, plus run_info.json
+  2_agents_vs_humans/runs/<timestamp>-<name>/   every prompt, raw answer and reason, plus run_info.json
                                     (backend, model, and the run's total cost when the CLI reports it)
 
 Run from the repo folder:
@@ -33,8 +33,9 @@ from pathlib import Path
 import pandas as pd
 
 AGENTS = Path("agents")
-LABELING = Path("labeling")
-PREDICTIONS = LABELING / "predictions"
+GOLD_SET = Path("1_gold_set")
+PREDICTIONS = Path("2_agents_vs_humans/predictions")
+RUNS = Path("2_agents_vs_humans/runs")
 
 DEFAULT_MODEL = "claude-sonnet-5-5"  # pinned for every call; change with --model
 BATCH_SIZE = 25
@@ -148,13 +149,13 @@ def main():
     name = f"mock_{args.name}" if args.mock else args.name
 
     # Blind input: only what the agents are allowed to see.
-    gold = pd.read_csv(LABELING / "gold_set_final.csv", keep_default_na=False, dtype=str)
+    gold = pd.read_csv(GOLD_SET / "gold_set_final.csv", keep_default_na=False, dtype=str)
     rows = gold[["id", "pattern", "example", "tool"]].to_dict("records")
-    guide = (LABELING / "HOW_TO_LABEL.md").read_text()
+    guide = (GOLD_SET / "HOW_TO_LABEL.md").read_text()
     labeler = (AGENTS / "labeler.md").read_text().replace("{GUIDE}", guide)
     adjudicator = (AGENTS / "adjudicator.md").read_text().replace("{GUIDE}", guide)
 
-    log_dir = AGENTS / "runs" / (datetime.now().strftime("%Y%m%d-%H%M%S") + f"-{name}")
+    log_dir = RUNS / (datetime.now().strftime("%Y%m%d-%H%M%S") + f"-{name}")
     log_dir.mkdir(parents=True)
     info = {"name": name, "backend": backend, "model": model, "batch_size": BATCH_SIZE,
             "lines": len(rows), "started": datetime.now().isoformat()}
@@ -195,8 +196,8 @@ def main():
     (log_dir / "run_info.json").write_text(json.dumps(info, indent=2))
     if COST["total_cost_usd"]:
         print(f"Cost of this run (reported by the CLI): ${COST['total_cost_usd']:.2f} for {COST['calls']} calls")
-    print(f"Saved -> labeling/predictions/{name}_A.csv, {name}_B.csv, {name}_team.csv")
-    print("Next:  python labeling/evaluate.py")
+    print(f"Saved -> {PREDICTIONS}/{name}_A.csv, {name}_B.csv, {name}_team.csv")
+    print("Next:  python 2_agents_vs_humans/evaluate.py")
 
 
 if __name__ == "__main__":

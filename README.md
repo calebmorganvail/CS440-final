@@ -7,7 +7,7 @@ CS440 final project, MSR 2027 Mining Challenge. Dataset: [SpecMine](https://gith
 ## Definitions
 
 - **Pattern:** a spec line after cleanup: lowercase, numbers → `<n>`, text in `[brackets]` or `` `backticks` `` → `<x>`. Lines under 4 characters are ignored.
-- **Template:** a pattern that (1) appears in **2 or more repos** and (2) would make sense, word for word, in someone else's spec ([labeling guide](labeling/HOW_TO_LABEL.md)).
+- **Template:** a pattern that (1) appears in **2 or more repos** and (2) would make sense, word for word, in someone else's spec ([labeling guide](1_gold_set/HOW_TO_LABEL.md)).
 
 Patterns found in only one repo are never template, so they are left out of the gold set and of everything the agents label. The threshold is `MIN_REPOS = 2` in `common.py`.
 
@@ -15,8 +15,8 @@ Patterns found in only one repo are never template, so they are left out of the 
 
 1. **Gold set** (done): two people labeled 200 lines by hand. The 140 lines whose pattern is in 2+ repos are the ground truth.
 2. **Agents vs. humans** (done): a small team of agents labels the gold set, and we compare its labels with the human labels.
-3. **Label the training subset** (next): once the subset is in the repo, the same agents label it with `agents/label_subset.py`. The subset is drawn from the full SpecMine v1.0, with repo counts taken from the full dataset. It leaves out the 200 gold-set patterns and contains only patterns in 2+ repos.
-4. **Later:** train a classifier on the agent-labeled subset and apply it to the whole dataset.
+3. **Label the training set** (next): once `3_training_set/training_set.csv` is in the repo, the same agents label it with `agents/label_subset.py`. The training set is a sample of patterns from the full SpecMine v1.0, with repo counts taken from the full dataset. It leaves out the 200 gold-set patterns and contains only patterns in 2+ repos. How to build it: [3_training_set/README.md](3_training_set/README.md).
+4. **Later:** train a classifier on the agent-labeled training set and apply it to the whole dataset.
 
 ## Setup (once)
 
@@ -27,50 +27,68 @@ cd CS440-final
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install pandas pyarrow
-git clone --depth 1 https://github.com/shyamagarwal13/specmine-official data/specmine
+git clone --depth 1 https://github.com/shyamagarwal13/specmine-official data/specmine_500
 ```
 
 `data/` is in `.gitignore`, so the dataset is never committed. The agents need the [Claude Code CLI](https://code.claude.com/docs/en/setup) installed and signed in (`--backend cli`), or the Anthropic API (`--backend api`, `pip install anthropic`, set `ANTHROPIC_API_KEY`).
+
+## Where things are
+
+Each numbered folder is one step of the plan. Finished steps don't change.
+
+```
+README.md
+common.py                    shared line cleanup and MIN_REPOS = 2
+explore.py                   first look at the data (prints only)
+
+1_gold_set/                  step 1: human labels (done)
+  HOW_TO_LABEL.md            the labeling guide; the agents get it word for word
+  gold_set_labeler_A.csv     labeler A, all 200 lines
+  gold_set_labeler_B.csv     labeler B, all 200 lines
+  gold_set_final.csv         final label + how it was decided, all 200 lines (unchanged)
+  gold_set.csv               THE GOLD SET: the 140 lines in 2+ repos
+  make_gold_set.py           drew the 200 lines (record only; don't rerun)
+  update_gold_set.py         gold_set_final.csv -> gold_set.csv
+  agreement.py               human agreement (Cohen's kappa)
+
+2_agents_vs_humans/          step 2: agents and baselines scored on the gold set (done)
+  predictions/               one CSV per method: id,prediction
+  runs/                      every prompt, answer and cost of the three agent runs
+  results.csv                the scores
+  evaluate.py                scores every file in predictions/
+  baselines.py               repo-count baselines
+  stability.py               agreement between agent runs
+
+agents/                      the agents themselves
+  labeler.md, adjudicator.md instructions (the labeling guide is inserted)
+  run_agents.py              agent team on the gold set -> 2_agents_vs_humans/
+  label_subset.py            same agents on any input file -> next to that file
+
+3_training_set/              step 3: the training set (next)
+  README.md                  how to build training_set.csv
+  training_set.csv           unlabeled patterns sampled from the full SpecMine
+  training_set_labels.csv    the agents' labels (what the classifier trains on)
+  runs/                      every prompt, answer and cost of the training-set run
+```
 
 ## How to run
 
 Run everything from the repo folder.
 
 ```bash
-# Gold set and agent validation (already done; these reproduce the numbers below)
-python labeling/update_gold_set.py     # gold_set_final.csv (200) -> gold_set.csv (140, 2+ repos)
-python labeling/agreement.py           # human agreement on the gold set
-python labeling/baselines.py           # repo-count baselines, for comparison
-python labeling/evaluate.py            # score every method against the gold set
-python agents/stability.py             # agreement between the three agent runs
+# Steps 1-2 (done; these reproduce the numbers below)
+python 1_gold_set/update_gold_set.py           # gold_set_final.csv (200) -> gold_set.csv (140)
+python 1_gold_set/agreement.py                 # human agreement on the gold set
+python 2_agents_vs_humans/baselines.py         # repo-count baselines
+python 2_agents_vs_humans/evaluate.py          # score every method -> results.csv
+python 2_agents_vs_humans/stability.py         # agreement between the three agent runs
 
-# Label the training subset (once it is in the repo)
-python agents/label_subset.py --input labeling/subset.csv --mock          # test first: fake agents, free
-python agents/label_subset.py --input labeling/subset.csv --backend cli   # the real run
+# Step 3 (once 3_training_set/training_set.csv is in the repo)
+python agents/label_subset.py --input 3_training_set/training_set.csv --mock          # test first: fake agents, free
+python agents/label_subset.py --input 3_training_set/training_set.csv --backend cli   # the real run
 ```
 
-`label_subset.py` expects a CSV with columns `id, pattern, example, tool` (plus `repos` if available). Before spending anything, it checks that ids are unique, that no gold-set pattern is included and, if there is a `repos` column, that every pattern is in 2+ repos. It writes `<input>_labels.csv` next to the input file, with the team's final `label` plus each labeler's label and reason. Progress is saved every 200 lines; if a run stops, run the same command again to continue.
-
-## Files
-
-| File | What it does |
-|---|---|
-| `common.py` | Shared definitions: line cleanup, `MIN_REPOS = 2`, loading every spec line with its pattern. |
-| `main.py` | Explores the data (size, tools, authors, most repeated lines). Prints only. |
-| `labeling/HOW_TO_LABEL.md` | The labeling guide: one question and 11 rules. The agents get it word for word. |
-| `labeling/make_gold_set.py` | Drew the 200 lines we labeled (60 from 1 repo, 60 from 2-4, 80 from 5+). Record only; don't rerun. |
-| `labeling/gold_set_labeler_A.csv`, `_B.csv` | The two independent human labelings (all 200 lines). |
-| `labeling/gold_set_final.csv` | Final label and how it was decided, for all 200 labeled lines. Unchanged. |
-| `labeling/update_gold_set.py` | Keeps the rows of `gold_set_final.csv` whose pattern is in 2+ repos → `gold_set.csv`. |
-| `labeling/gold_set.csv` | **The gold set:** 140 lines, same ids, labels and decisions. |
-| `labeling/agreement.py` | Cohen's kappa between the two humans, on the gold set. |
-| `labeling/baselines.py` | Baselines that only count repos: `all_candidates` (every gold line is template), `exact` and `masked` (5+ repos). |
-| `labeling/predictions/` | One CSV per method, `id,prediction` (`template` / `not`). |
-| `labeling/evaluate.py` | Scores every file in `predictions/` against the gold set: precision, recall, F1, recall per group. |
-| `agents/labeler.md`, `agents/adjudicator.md` | Agent instructions (the labeling guide is inserted automatically). |
-| `agents/run_agents.py` | The agent team on the gold-set lines: labeler A and B separately, an adjudicator where they disagree. Logs every prompt, answer and cost in `agents/runs/`. |
-| `agents/stability.py` | How often repeated agent runs agree with each other. |
-| `agents/label_subset.py` | The same agents (prompts, model, team setup imported from `run_agents.py`) pointed at a new input file. |
+`label_subset.py` first checks the input: columns `id, pattern, example, tool` (plus `repos` if there), unique ids, no gold-set pattern and, if there is a `repos` column, every pattern in 2+ repos. It writes `3_training_set/training_set_labels.csv` with the team's final `label` plus each labeler's label and reason, and logs to `3_training_set/runs/`. Progress is saved every 200 lines; if a run stops, run the same command again to continue.
 
 ## Results so far
 
@@ -78,7 +96,7 @@ python agents/label_subset.py --input labeling/subset.csv --backend cli   # the 
 
 **Gold set:** two people labeled 200 lines independently. Disagreements were settled by one team rule (a tool keyword followed by project text, e.g. `- **WHEN** the test runs`, is not template) and by discussion. Under the 2+ repos definition, 60 of the 200 lines drop out (4 of them had been labeled template). That leaves **140 lines: 55 template, 85 not**. Human agreement on these is 87.1%, Cohen's kappa 0.74 (substantial).
 
-**Agent method:** labeler A and labeler B each label every line separately, and an adjudicator decides only where they disagree. They get the same labeling guide as the human labelers and see only the line, an example and the tool, never the labels. Each call starts from an empty folder. There were three runs with `claude-sonnet-5-5`, each about 90s and $0.95 for 200 lines. Scored on the 140-line gold set (`python labeling/evaluate.py`):
+**Agent method:** labeler A and labeler B each label every line separately, and an adjudicator decides only where they disagree. They get the same labeling guide as the human labelers and see only the line, an example and the tool, never the labels. Each call starts from an empty folder. There were three runs with `claude-sonnet-5-5`, each about 90s and $0.95 for 200 lines. Scored on the 140-line gold set (`python 2_agents_vs_humans/evaluate.py`):
 
 | Method | Precision | Recall | F1 |
 |---|---:|---:|---:|
@@ -89,7 +107,7 @@ python agents/label_subset.py --input labeling/subset.csv --backend cli   # the 
 | Masked match, 5+ repos | 0.45 | 0.65 | 0.53 |
 
 - The agents beat the repo-count baselines by about 0.3 F1. 19 of the 55 template lines appear in fewer than 5 repos, so the 5+ baselines can never catch them.
-- The agents are stable: the three runs agree on 97.5-98.5% of lines (kappa 0.94-0.96, `agents/stability.py`).
+- The agents are stable: the three runs agree on 97.5-98.5% of lines (kappa 0.94-0.96, `2_agents_vs_humans/stability.py`).
 - The agent team matches the human labels on 87-89% of the gold lines, about as often as the two humans agree with each other (87.1%).
 
-**What this does and doesn't show:** the gold set was drawn from the curated 500-repo sample, which is not representative of the full corpus, and the 200 lines were stratified by repo count. So these numbers show that the agents apply the labeling guide about as consistently as a human does on these 140 lines. They are **not** an estimate of how accurate the agents' labels are on the training subset.
+**What this does and doesn't show:** the gold set was drawn from the curated 500-repo sample, which is not representative of the full corpus, and the 200 lines were stratified by repo count. So these numbers show that the agents apply the labeling guide about as consistently as a human does on these 140 lines. They are **not** an estimate of how accurate the agents' labels are on the training set.

@@ -15,8 +15,8 @@ from pathlib import Path
 
 import pandas as pd
 
-DATA = Path("data/specmine")
-CACHE = Path("data/lines.parquet")  # every spec line with its pattern (built once, gitignored)
+DATA = Path("data/specmine_500")
+CACHE = Path("data/lines_500.parquet")  # every spec line with its pattern (built once, gitignored)
 MIN_REPOS = 2                       # a template pattern must appear in at least this many repos
 MIN_LINE_LENGTH = 4                 # ignore lines shorter than this ("---", "", ...)
 
@@ -42,7 +42,7 @@ def load_lines():
         return pd.read_parquet(CACHE)
     if not (DATA / "specs.jsonl.gz").exists():
         raise SystemExit("Dataset not found. Run:\n"
-                         "  git clone --depth 1 https://github.com/shyamagarwal13/specmine-official data/specmine")
+                         "  git clone --depth 1 https://github.com/shyamagarwal13/specmine-official data/specmine_500")
     rows = []
     with gzip.open(DATA / "specs.jsonl.gz", "rt") as f:
         for spec in map(json.loads, f):

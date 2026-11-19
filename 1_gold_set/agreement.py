@@ -6,14 +6,14 @@ Reads the two labeled sheets (only the lines in the gold set, i.e. patterns in 2
   - Cohen's kappa (agreement corrected for chance; 0.61-0.80 = "substantial")
   - every row where they disagree
 
-Run from the repo folder:  python labeling/agreement.py
+Run from the repo folder:  python 1_gold_set/agreement.py
 """
 
 from pathlib import Path
 
 import pandas as pd
 
-FOLDER = Path("labeling")
+FOLDER = Path("1_gold_set")
 
 
 def read(sheet):

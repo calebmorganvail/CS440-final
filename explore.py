@@ -4,7 +4,7 @@ SpecMine exploration: what repeats in a spec?
 Prints six sections about the 500-repo SpecMine sample and a first,
 simple measure of boilerplate. Nothing is saved.
 
-Run:  python main.py      (needs the sample in data/specmine, see README)
+Run:  python explore.py     (needs the sample in data/specmine_500, see README)
 """
 
 import sys
@@ -36,7 +36,7 @@ pd.set_option("display.max_columns", 20)
 if not (DATA / "specs.jsonl.gz").exists():
     sys.exit(
         "Dataset not found. Run:\n"
-        "  git clone --depth 1 https://github.com/shyamagarwal13/specmine-official data/specmine"
+        "  git clone --depth 1 https://github.com/shyamagarwal13/specmine-official data/specmine_500"
     )
 
 # Spec text: one JSON object per line.

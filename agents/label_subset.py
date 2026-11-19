@@ -1,5 +1,5 @@
 """
-Label a new set of lines (the training subset) with the agent team.
+Label a new set of lines (the training set) with the agent team.
 
 These are the same agents that were scored against the gold set: this script imports
 agents/run_agents.py and uses its prompts, labeling guide, model, batch size and team setup
@@ -9,17 +9,17 @@ It changes nothing about how they label; it only points them at a different inpu
 Input: a CSV with columns id, pattern, example, tool (an optional repos column is checked too).
 Checked before any model call:
   - ids are unique and nothing is blank
-  - no pattern is one of the 200 hand-labeled gold-set lines (labeling/gold_set_final.csv)
+  - no pattern is one of the 200 hand-labeled gold-set lines (1_gold_set/gold_set_final.csv)
   - if there is a repos column, every pattern appears in 2+ repos (our template definition)
 
 Writes next to the input file:  <input>_labels.csv
   id, label (the team's final label), label_A, reason_A, label_B, reason_B, adjudicated
 Progress is saved every CHUNK lines; if a run stops, run the same command again to continue.
-Every prompt and raw answer is saved in agents/runs/<timestamp>-<name>/.
+Every prompt and raw answer is saved in runs/<timestamp>-<name>/ next to the input file.
 
 Run from the repo folder:
-  python agents/label_subset.py --input labeling/subset.csv --mock          # fake agents, free
-  python agents/label_subset.py --input labeling/subset.csv --backend cli   # the real run
+  python agents/label_subset.py --input 3_training_set/training_set.csv --mock          # fake agents, free
+  python agents/label_subset.py --input 3_training_set/training_set.csv --backend cli   # the real run
 """
 
 import argparse
@@ -45,7 +45,7 @@ def check(lines):
             problems.append(f"{lines.id.duplicated().sum()} duplicate ids")
         if (lines[["id", "pattern"]] == "").any().any():
             problems.append("blank id or pattern")
-        gold = pd.read_csv(agents.LABELING / "gold_set_final.csv", keep_default_na=False, dtype=str)
+        gold = pd.read_csv(agents.GOLD_SET / "gold_set_final.csv", keep_default_na=False, dtype=str)
         if overlap := set(lines.pattern) & set(gold.pattern):
             problems.append(f"{len(overlap)} gold-set patterns, e.g. {sorted(overlap)[:3]}")
         if "repos" in lines.columns and (pd.to_numeric(lines.repos) < MIN_REPOS).any():
@@ -73,11 +73,11 @@ def main():
     done = set(pd.read_csv(out, dtype=str).id) if out.exists() else set()
     rows = [r for r in lines[["id", "pattern", "example", "tool"]].to_dict("records") if r["id"] not in done]
 
-    guide = (agents.LABELING / "HOW_TO_LABEL.md").read_text()
+    guide = (agents.GOLD_SET / "HOW_TO_LABEL.md").read_text()
     labeler = (agents.AGENTS / "labeler.md").read_text().replace("{GUIDE}", guide)
     adjudicator = (agents.AGENTS / "adjudicator.md").read_text().replace("{GUIDE}", guide)
 
-    log_dir = agents.AGENTS / "runs" / (datetime.now().strftime("%Y%m%d-%H%M%S") + f"-{name}")
+    log_dir = args.input.parent / "runs" / (datetime.now().strftime("%Y%m%d-%H%M%S") + f"-{name}")
     log_dir.mkdir(parents=True)
     info = {"name": name, "input": str(args.input), "backend": backend, "model": model,
             "batch_size": agents.BATCH_SIZE, "lines": len(lines), "already_labeled": len(done),

@@ -1,15 +1,14 @@
 """
 Score every method against the gold set.
 
-  Answer key : labeling/gold_set.csv   (140 lines in 2+ repos, `final` = template / not)
-  Methods    : every CSV in labeling/predictions/, columns id,prediction (template / not)
-               e.g. the baselines (labeling/baselines.py), agent runs (agents/run_agents.py),
-               classifier.csv (classifier/train.py)
+  Answer key : 1_gold_set/gold_set.csv (140 lines in 2+ repos, `final` = template / not)
+  Methods    : every CSV in 2_agents_vs_humans/predictions/, columns id,prediction (template / not)
+               e.g. the baselines (baselines.py) and agent runs (agents/run_agents.py)
 
 Prints precision, recall and F1 for each method, overall and per group
-(how many repos the line appears in), and saves labeling/evaluation_results.csv.
+(how many repos the line appears in), and saves 2_agents_vs_humans/results.csv.
 
-Run from the repo folder:  python labeling/evaluate.py          (add --mock to include mock_* test files)
+Run from the repo folder:  python 2_agents_vs_humans/evaluate.py          (add --mock to include mock_* test files)
 """
 
 import sys
@@ -17,7 +16,8 @@ from pathlib import Path
 
 import pandas as pd
 
-FOLDER = Path("labeling")
+GOLD_SET = Path("1_gold_set")
+FOLDER = Path("2_agents_vs_humans")
 GROUPS = ["2-4 repos", "5+ repos"]
 
 
@@ -32,7 +32,7 @@ def scores(truth, predicted):
     return {"precision": precision, "recall": recall, "f1": f1, "accuracy": (predicted == truth).mean()}
 
 
-gold = pd.read_csv(FOLDER / "gold_set.csv", keep_default_na=False, dtype=str)
+gold = pd.read_csv(GOLD_SET / "gold_set.csv", keep_default_na=False, dtype=str)
 print(f"Gold set: {len(gold)} lines, {(gold.final == 'template').sum()} template, "
       f"{(gold.final == 'not').sum()} not\n")
 
@@ -53,5 +53,5 @@ for path in sorted((FOLDER / "predictions").glob("*.csv")):
 
 results = pd.DataFrame(rows).set_index("method").sort_values("f1", ascending=False)
 print(results.round(2).to_string())
-results.round(4).to_csv(FOLDER / "evaluation_results.csv")
-print(f"\nSaved -> {FOLDER / 'evaluation_results.csv'}")
+results.round(4).to_csv(FOLDER / "results.csv")
+print(f"\nSaved -> {FOLDER / 'results.csv'}")
