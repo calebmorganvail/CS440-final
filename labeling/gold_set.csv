@@ -1,0 +1,141 @@
+id,pattern,example,tool,repos,group,label_A,label_B,final,how
+1,|---|---|---|---|---|,|---|---|---|---|---|,moai,15,5+ repos,not,not,not,both agreed
+3,environment,environment,openspec,2,2-4 repos,template,template,template,both agreed
+4,- json schema validation,- JSON Schema validation,speckit,2,2-4 repos,not,not,not,both agreed
+5,- **when** <x> is run with <x>,- **WHEN** `lango agent status` is run with `agent.multiAgent: true`,openspec,5,5+ repos,not,not,not,team rule: keyword + project words = not
+6,- **when** 用户访问 <x>,- **WHEN** 用户访问 `/play/betrayal/tutorial/:tutorialId`,openspec,5,5+ repos,not,template,not,team rule: keyword + project words = not
+8,if <x>; then,"if [ -n ""$SERVICE"" ]; then",specweave,7,5+ repos,not,not,not,both agreed
+9,- **when** the workflow runs,- **WHEN** the workflow runs,openspec,7,5+ repos,template,template,not,team rule: keyword + project words = not
+10,<n>. **シナリオ<n>: 複数子への並列伝播**,5. **シナリオ5: 複数子への並列伝播**,specs_generic,2,2-4 repos,template,template,not,team rule: keyword + project words = not
+12,### 除外事項,### 除外事項,specs_generic,2,2-4 repos,template,template,template,both agreed
+13,sessions.,sessions.,speckit,2,2-4 repos,template,template,template,both agreed
+14,"mut queue: local<workqueue>,","mut queue: Local<WorkQueue>,",specs_generic,2,2-4 repos,not,not,not,both agreed
+16,## user flow,## User Flow,speckit,2,2-4 repos,template,template,template,both agreed
+18,- **given** a user runs <x>,- **GIVEN** a user runs `agent-gauntlet init`,openspec,6,5+ repos,not,not,not,team rule: keyword + project words = not
+19,<x>).,`repeatAll()`).,openspec,35,5+ repos,not,not,not,both agreed
+20,└── ...,└── ...,openspec,7,5+ repos,not,not,not,both agreed
+21,### content quality,### Content Quality,speckit,7,5+ repos,template,template,template,both agreed
+23,## traceability,## Traceability,moai,5,5+ repos,template,template,template,both agreed
+24,- **when** the test runs,- **WHEN** the test runs,openspec,2,2-4 repos,not,template,not,team rule: keyword + project words = not
+25,mcp/,mcp/,docs_embedded,2,2-4 repos,not,template,not,adjudicated: directory name = project content
+26,## superseded,## SUPERSEDED,openspec,2,2-4 repos,template,template,template,both agreed
+27,## impact,## Impact,docs_embedded,7,5+ repos,template,template,template,both agreed
+29,return;,return;,speckit,5,5+ repos,not,not,not,both agreed
+32,### <n>.<n> non-functional requirements,### 3.2 Non-Functional Requirements,moai,5,5+ repos,template,template,template,both agreed
+34,### requirement: session management,### Requirement: Session Management,openspec,5,5+ repos,template,template,not,team rule: keyword + project words = not
+35,action required: define measurable success criteria.,ACTION REQUIRED: Define measurable success criteria.,speckit,8,5+ repos,template,not,template,adjudicated: rule 3: template instruction
+36,"""version"": ""<n>.<n>"",","""version"": ""1.0"",",speckit,6,5+ repos,template,template,template,both agreed
+37,tags:,tags:,speckit,7,5+ repos,template,template,template,both agreed
+38,### verification,### Verification,specs_generic,7,5+ repos,template,template,template,both agreed
+40,- **when** 检查 <x> 目录,- **WHEN** 检查 `tencentcloud/framework/meta/` 目录,openspec,2,2-4 repos,not,template,not,team rule: keyword + project words = not
+42,## verification,## Verification,specs_generic,14,5+ repos,template,template,template,both agreed
+43,types.,types.,openspec,5,5+ repos,template,template,template,both agreed
+45,return {,return {,specweave,9,5+ repos,not,not,not,both agreed
+47,"<x>, <x>, and","`hover:text-indigo-400`, `hover:text-indigo-300`, and",openspec,8,5+ repos,not,not,not,both agreed
+49,|------|--------|-------|,|------|--------|-------|,speckit,6,5+ repos,not,not,not,both agreed
+50,"<x>, <x>,","`BRAND_DOMAIN = ""sliderule.com""`, `BRAND_TAGLINE_ZH = ""端侧执行 · 云端调度""`,",openspec,24,5+ repos,not,not,not,both agreed
+55,- **given** <x>,- **GIVEN** `autoCheckin.notifyUiOnCompletion = true`,openspec,31,5+ repos,template,template,not,team rule: keyword + project words = not
+56,in scope:,In scope:,openspec,10,5+ repos,template,not,template,adjudicated: rule 3: generic label
+57,**location:** <x>,**Location:** `.local/handoff/{id}.yaml`,speckit,5,5+ repos,template,template,template,both agreed
+58,implementation details.,implementation details.,openspec,2,2-4 repos,template,not,template,adjudicated: rule 3: generic label
+59,|-------|-------|-------|,|-------|-------|-------|,adhoc_other,2,2-4 repos,not,not,not,both agreed
+61,### key entities _(include if feature involves data)_,### Key Entities _(include if feature involves data)_,speckit,8,5+ repos,template,template,template,both agreed
+62,contract.,contract.,docs_embedded,4,2-4 repos,not,not,not,both agreed
+63,- to: <x>,- TO: `### Requirement: CNPG provides pre-computed trace summaries via maintained table`,openspec,13,5+ repos,template,template,template,both agreed
+64,| id | requirement |,| ID | Requirement |,speckit,5,5+ repos,not,not,not,both agreed
+65,## technical design,## Technical Design,specweave,5,5+ repos,template,template,template,both agreed
+67,- **when** <x> is run on a clean checkout,- **WHEN** `go test ./scripts/changelog/...` is run on a clean checkout,openspec,2,2-4 repos,not,not,not,team rule: keyword + project words = not
+68,│ ┌─────────────────────────────────────────────────────────────┐ │,│  ┌─────────────────────────────────────────────────────────────┐   │,speckit,2,2-4 repos,not,not,not,both agreed
+69,|---|---|,|---|---|,moai,49,5+ repos,not,not,not,both agreed
+70,- **when** a <x> event is received,- **WHEN** a `turn/completed` event is received,openspec,2,2-4 repos,not,not,not,team rule: keyword + project words = not
+72,- **when** <x> is rendered with <x>,"- **WHEN** `FieldLabel` is rendered with `mb=""0""`",openspec,5,5+ repos,not,not,not,team rule: keyword + project words = not
+74,### design principles,### Design Principles,speckit,6,5+ repos,template,template,template,both agreed
+76,- **and** the user runs <x>,- **AND** the user runs `easy-db-lab myworkload restore my-snapshot`,openspec,5,5+ repos,not,not,not,team rule: keyword + project words = not
+77,- **then** the system returns http <n>,- **THEN** the system returns HTTP 401,openspec,3,2-4 repos,not,not,not,team rule: keyword + project words = not
+78,@dataclass,@dataclass,openspec,7,5+ repos,not,not,not,both agreed
+79,## <n>. configuration,## 17. Configuration,speckit,2,2-4 repos,not,template,template,adjudicated: rule 1: numbered generic heading
+81,*last updated: <n>-<n>-<n>*,*Last updated: 2026-02-26*,specs_generic,2,2-4 repos,template,template,template,both agreed
+83,"""test:coverage"": ""vitest run --coverage"",","""test:coverage"": ""vitest run --coverage"",",adhoc_other,2,2-4 repos,not,not,not,both agreed
+84,|--------|------|-------------|,|--------|------|-------------|,root_bare,6,5+ repos,not,not,not,both agreed
+85,### requirements,### Requirements,moai,6,5+ repos,template,template,template,both agreed
+86,main(),main(),specs_generic,2,2-4 repos,not,not,not,both agreed
+87,│ │ │,│       │                                                              │,speckit,16,5+ repos,not,not,not,both agreed
+89,## error handling,## Error Handling,openspec,13,5+ repos,template,template,template,both agreed
+90,**configuration**,**Configuration**,speckit,5,5+ repos,template,template,template,both agreed
+91,packages.,packages.,moai,2,2-4 repos,template,template,template,both agreed
+93,- **when** <x> is read after this change,- **WHEN** `CLAUDE.md` is read after this change,openspec,2,2-4 repos,not,not,not,team rule: keyword + project words = not
+94,const (,const (,moai,2,2-4 repos,not,not,not,both agreed
+96,- **then** <x> is <x>,- **THEN** `bootstrapState.compatibility.upgradeRecommended` is `true`,openspec,24,5+ repos,not,not,not,team rule: keyword + project words = not
+97,## risk assessment,## Risk Assessment,codex,6,5+ repos,template,template,template,both agreed
+99,### limitations,### Limitations,docs_embedded,3,2-4 repos,template,template,template,both agreed
+100,"- **sc-<n>**: <x> by <n>%""]","- **SC-004**: [Business metric, e.g., ""Reduce support tickets related to [X] by 50%""]",speckit,5,5+ repos,not,not,not,team rule: keyword + project words = not
+102,"""parts"": [","""parts"": [",openspec,2,2-4 repos,not,not,not,both agreed
+103,<n>. return: success (spec ready for planning),8. Return: SUCCESS (spec ready for planning),speckit,7,5+ repos,not,not,not,both agreed
+104,"<x>, etc.","`IconToggleButtonStyle`, etc.",openspec,2,2-4 repos,not,not,not,both agreed
+105,│ ▼ │,│       ▼                                                              │,speckit,6,5+ repos,not,not,not,both agreed
+106,#### scenario: successful create,#### Scenario: Successful create,openspec,3,2-4 repos,template,template,not,team rule: keyword + project words = not
+107,├─────────────────────────────────────────────────────────┤,├─────────────────────────────────────────────────────────┤,specs_generic,5,5+ repos,not,not,not,both agreed
+108,"""success"": true,","""success"": true,",adhoc_other,7,5+ repos,not,template,not,adjudicated: rule 10: code
+109,### purpose,### Purpose,openspec,5,5+ repos,template,not,template,adjudicated: rule 1: generic heading
+110,| column | type | description |,| Column | Type | Description |,adhoc_other,3,2-4 repos,not,template,template,adjudicated: rule 3: generic table header
+112,## <n>. requirements,## 5. Requirements,moai,5,5+ repos,template,template,template,both agreed
+113,) {},) {},openspec,2,2-4 repos,not,not,not,both agreed
+114,"query: string,","query: String,",kitty_specs,2,2-4 repos,not,not,not,both agreed
+116,## implementation details,## Implementation Details,openspec,8,5+ repos,template,template,template,both agreed
+117,states,states,openspec,2,2-4 repos,not,not,not,both agreed
+119,<x>`json,```json,openspec,86,5+ repos,not,not,not,both agreed
+120,- com apiラッパー拡張:,- COM APIラッパー拡張:,specs_generic,2,2-4 repos,not,not,not,both agreed
+121,|-----------|-----------|,|-----------|-----------|,speckit,2,2-4 repos,not,not,not,both agreed
+122,- **when** migrations are applied,- **WHEN** migrations are applied,openspec,3,2-4 repos,not,not,not,team rule: keyword + project words = not
+124,// ... validation ...,// ... validation ...,adhoc_other,2,2-4 repos,not,template,not,adjudicated: rule 10: code
+127,- developed independently,- Developed independently,speckit,11,5+ repos,not,template,template,adjudicated: Spec Kit template text
+128,- **behavior**:,- **Behavior**:,adhoc_other,2,2-4 repos,template,template,template,both agreed
+129,## problem,## Problem,specweave,24,5+ repos,template,template,template,both agreed
+130,- file: <x>,- File: `.codex/skills/harness-book-best-practice/SKILL.md`,specs_generic,4,2-4 repos,not,not,not,both agreed
+131,|-------|--------|--------|,|-------|--------|--------|,openspec,3,2-4 repos,not,not,not,both agreed
+132,### nfr-<n>: performance,### NFR-001: Performance,specweave,5,5+ repos,template,template,not,team rule: keyword + project words = not
+133,metadata:,metadata:,speckit,7,5+ repos,template,template,template,both agreed
+134,required.,required.,speckit,6,5+ repos,template,template,template,both agreed
+135,## implementation plan,## Implementation Plan,speckit,12,5+ repos,template,template,template,both agreed
+136,|---|---|---:|,|---|---|---:|,adhoc_other,2,2-4 repos,not,template,not,adjudicated: rule 9: formatting
+137,|----------|----------|,|----------|----------|,openspec,5,5+ repos,not,template,not,adjudicated: rule 9: formatting
+138,- <x>リレーションを使った親子関係,- `ChildOf`リレーションを使った親子関係,specs_generic,2,2-4 repos,not,not,not,both agreed
+139,constraints:,Constraints:,moai,6,5+ repos,template,template,template,both agreed
+141,explicitly.,explicitly.,openspec,5,5+ repos,template,template,template,both agreed
+142,- **then** it shall call <x> instead of <x>,- **THEN** it SHALL call `inject(FETCH_PORT_KEY).fetch(...)` instead of `browser.pyscript.fetch(...)`,openspec,2,2-4 repos,not,not,not,team rule: keyword + project words = not
+144,- **<x>(https://github.com/toon-format/spec/tree/main/tests)** - language-agnostic test fixtures for implementations,- **[Conformance Tests](https://github.com/toon-format/spec/tree/main/tests)** - Language-agnostic test fixtures for implementations,adhoc_other,3,2-4 repos,not,not,not,both agreed
+145,## event flow,## Event Flow,openspec,2,2-4 repos,template,template,template,both agreed
+146,**file**: <x>,**File**: `utils/a2a_common/base_langgraph_agent.py`,specweave,8,5+ repos,template,template,template,both agreed
+150,when creating this spec from a user prompt:,When creating this spec from a user prompt:,speckit,6,5+ repos,not,not,not,both agreed
+151,## business value,## Business Value,specweave,2,2-4 repos,template,template,template,both agreed
+152,- **and** <x> shall equal <x>,"- **AND** `DetectorResults.grindCoverage` SHALL equal `""verified""`",openspec,8,5+ repos,not,not,not,team rule: keyword + project words = not
+156,## location,## Location,specs_generic,2,2-4 repos,template,template,template,both agreed
+159,| field | type | description |,| Field | Type | Description |,speckit,11,5+ repos,not,not,not,both agreed
+160,worktree.,worktree.,speckit,2,2-4 repos,not,not,not,both agreed
+161,<n>. ✅ <x>,"1. ✅ `sync_simple_transforms<L, G, M>`",specs_generic,2,2-4 repos,not,not,not,both agreed
+162,### implementation,### Implementation,specs_generic,8,5+ repos,template,template,template,both agreed
+163,### manual testing checklist,### Manual Testing Checklist,agent_os,2,2-4 repos,template,template,template,both agreed
+165,- **and** <x> already exists,- **AND** `$HOME/.codex-lb` already exists,openspec,7,5+ repos,not,not,not,team rule: keyword + project words = not
+167,## api contract,## API Contract,moai,2,2-4 repos,template,template,template,both agreed
+169,none.,None.,docs_embedded,8,5+ repos,not,template,template,adjudicated: rule 3: listed example
+170,## ➡️ next steps,## ➡️ Next Steps,specs_generic,2,2-4 repos,template,template,template,both agreed
+172,│ <x> <x> │,│ [region]   [☰]   │,specs_generic,6,5+ repos,not,not,not,both agreed
+173,- **when** <x> is configured,- **WHEN** `metrics_addr` is configured,openspec,6,5+ repos,not,not,not,team rule: keyword + project words = not
+175,<x>`http,```http,specs_generic,5,5+ repos,not,not,not,both agreed
+176,## out of scope (explicit non-goals),## Out of scope (explicit non-goals),moai,2,2-4 repos,template,template,template,both agreed
+177,@abstractmethod,@abstractmethod,docs_embedded,5,5+ repos,not,not,not,both agreed
+178,"version: ""<n>.<n>""","version: ""1.0""",moai,5,5+ repos,not,not,not,both agreed
+179,## architecture overview,## Architecture Overview,speckit,8,5+ repos,template,template,template,both agreed
+180,#### scenario: default tab on open,#### Scenario: Default tab on open,openspec,2,2-4 repos,template,not,not,team rule: keyword + project words = not
+183,- ✅ フォント・サイズ・色が指定できる,- ✅ フォント・サイズ・色が指定できる,specs_generic,2,2-4 repos,not,not,not,both agreed
+184,- macos: <x>,- macOS: `-exported_symbols_list`,speckit,6,5+ repos,not,not,not,both agreed
+186,d --> e<x>,"D --> E[""@AppStorage toggles (9 keys)""]",specs_generic,4,2-4 repos,not,not,not,both agreed
+187,- **when** a user navigates to <x>,- **WHEN** a user navigates to `/signup`,openspec,9,5+ repos,not,not,not,team rule: keyword + project words = not
+188,### data flow,### Data Flow,speckit,15,5+ repos,template,template,template,both agreed
+189,| file | purpose |,| File | Purpose |,moai,8,5+ repos,not,template,template,adjudicated: rule 3: generic table header
+190,lifecycle: spec-anchored,lifecycle: spec-anchored,moai,2,2-4 repos,not,not,not,both agreed
+194,|------|------------|,|------|------------|,specweave,8,5+ repos,not,not,not,both agreed
+195,- **and** <x> shall be set to the current time,- **AND** `last_seen_time` SHALL be set to the current time,openspec,2,2-4 repos,not,not,not,team rule: keyword + project words = not
+197,| method | path | auth | description |,| Method | Path | Auth | Description |,moai,3,2-4 repos,not,not,not,both agreed
+198,is run,is run,openspec,2,2-4 repos,not,not,not,both agreed
+199,error.,error.,speckit,5,5+ repos,not,not,not,both agreed

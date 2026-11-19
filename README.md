@@ -4,7 +4,19 @@ CS440 final project, MSR 2027 Mining Challenge. Dataset: [SpecMine](https://gith
 
 **Question:** how much of a spec is reused template boilerplate versus project-specific content, and does that ratio differ by tool or author?
 
-**Approach:** decide for each spec line whether it is template or not, using several methods (exact matching, masking, bag-of-words / TF-IDF, static word embeddings, LLM agents). Score each method against a hand-labeled ground truth, then use the best one to measure boilerplate per spec and compare tools and authors.
+## Definitions
+
+- **Pattern:** a spec line after cleanup: lowercase, numbers → `<n>`, text in `[brackets]` or `` `backticks` `` → `<x>`. Lines under 4 characters are ignored.
+- **Template:** a pattern that (1) appears in **2 or more repos** and (2) would make sense, word for word, in someone else's spec ([labeling guide](labeling/HOW_TO_LABEL.md)).
+
+Patterns found in only one repo are never template, so they are left out of the gold set and of everything the agents label. The threshold is `MIN_REPOS = 2` in `common.py`.
+
+## Plan
+
+1. **Gold set** (done): two people labeled 200 lines by hand. The 140 lines whose pattern is in 2+ repos are the ground truth.
+2. **Agents vs. humans** (done): a small team of agents labels the gold set, and we compare its labels with the human labels.
+3. **Label the training subset** (next): once the subset is in the repo, the same agents label it with `agents/label_subset.py`. The subset is drawn from the full SpecMine v1.0, with repo counts taken from the full dataset. It leaves out the 200 gold-set patterns and contains only patterns in 2+ repos.
+4. **Later:** train a classifier on the agent-labeled subset and apply it to the whole dataset.
 
 ## Setup (once)
 
@@ -18,65 +30,66 @@ pip install pandas pyarrow
 git clone --depth 1 https://github.com/shyamagarwal13/specmine-official data/specmine
 ```
 
-`data/` is in `.gitignore`, so the dataset is never committed. Run `source .venv/bin/activate` again in each new terminal. The agent method also needs the [Claude Code CLI](https://code.claude.com/docs/en/setup) installed and signed in.
+`data/` is in `.gitignore`, so the dataset is never committed. The agents need the [Claude Code CLI](https://code.claude.com/docs/en/setup) installed and signed in (`--backend cli`), or the Anthropic API (`--backend api`, `pip install anthropic`, set `ANTHROPIC_API_KEY`).
+
+## How to run
+
+Run everything from the repo folder.
+
+```bash
+# Gold set and agent validation (already done; these reproduce the numbers below)
+python labeling/update_gold_set.py     # gold_set_final.csv (200) -> gold_set.csv (140, 2+ repos)
+python labeling/agreement.py           # human agreement on the gold set
+python labeling/baselines.py           # repo-count baselines, for comparison
+python labeling/evaluate.py            # score every method against the gold set
+python agents/stability.py             # agreement between the three agent runs
+
+# Label the training subset (once it is in the repo)
+python agents/label_subset.py --input labeling/subset.csv --mock          # test first: fake agents, free
+python agents/label_subset.py --input labeling/subset.csv --backend cli   # the real run
+```
+
+`label_subset.py` expects a CSV with columns `id, pattern, example, tool` (plus `repos` if available). Before spending anything, it checks that ids are unique, that no gold-set pattern is included and, if there is a `repos` column, that every pattern is in 2+ repos. It writes `<input>_labels.csv` next to the input file, with the team's final `label` plus each labeler's label and reason. Progress is saved every 200 lines; if a run stops, run the same command again to continue.
 
 ## Files
 
 | File | What it does |
 |---|---|
-| `main.py` | Explores the data and runs the two simple methods: a line is template if it appears in 5+ repos, matched exactly (section 5) or after masking numbers and filled-in values (section 6). Prints only. |
-| `labeling/HOW_TO_LABEL.md` | The labeling guide: one question and 11 rules. |
-| `labeling/make_gold_set.py` | Drew the 200 lines to label (random, fixed seed, 60 from 1 repo, 60 from 2-4 repos, 80 from 5+). Already run; no need to run again. |
-| `labeling/gold_set_labeler_A.csv`, `_B.csv` | The two independent labelings. |
-| `labeling/agreement.py` | Agreement between the two labelers (Cohen's kappa). |
-| `labeling/gold_set_final.csv` | The ground truth: final label for each of the 200 lines, how many repos it appears in, and how the label was decided. |
-| `labeling/predictions/` | **One CSV per method**: `id,prediction` (`template` or `not`) for each of the 200 lines. |
-| `labeling/baselines.py` | Makes `predictions/exact.csv` and `predictions/masked.csv` (the two methods from `main.py`). |
-| `labeling/evaluate.py` | Scores every CSV in `predictions/` against the ground truth: precision, recall, F1, and recall per group. |
-| `agents/labeler.md`, `agents/adjudicator.md` | Instructions for the agent labelers and the adjudicator (the labeling guide is inserted automatically). |
-| `agents/run_agents.py` | Runs the agent method (below) and writes `predictions/<name>_A.csv`, `_B.csv`, `_team.csv`. Every prompt, answer, model and cost is saved in `agents/runs/`. |
+| `common.py` | Shared definitions: line cleanup, `MIN_REPOS = 2`, loading every spec line with its pattern. |
+| `main.py` | Explores the data (size, tools, authors, most repeated lines). Prints only. |
+| `labeling/HOW_TO_LABEL.md` | The labeling guide: one question and 11 rules. The agents get it word for word. |
+| `labeling/make_gold_set.py` | Drew the 200 lines we labeled (60 from 1 repo, 60 from 2-4, 80 from 5+). Record only; don't rerun. |
+| `labeling/gold_set_labeler_A.csv`, `_B.csv` | The two independent human labelings (all 200 lines). |
+| `labeling/gold_set_final.csv` | Final label and how it was decided, for all 200 labeled lines. Unchanged. |
+| `labeling/update_gold_set.py` | Keeps the rows of `gold_set_final.csv` whose pattern is in 2+ repos → `gold_set.csv`. |
+| `labeling/gold_set.csv` | **The gold set:** 140 lines, same ids, labels and decisions. |
+| `labeling/agreement.py` | Cohen's kappa between the two humans, on the gold set. |
+| `labeling/baselines.py` | Baselines that only count repos: `all_candidates` (every gold line is template), `exact` and `masked` (5+ repos). |
+| `labeling/predictions/` | One CSV per method, `id,prediction` (`template` / `not`). |
+| `labeling/evaluate.py` | Scores every file in `predictions/` against the gold set: precision, recall, F1, recall per group. |
+| `agents/labeler.md`, `agents/adjudicator.md` | Agent instructions (the labeling guide is inserted automatically). |
+| `agents/run_agents.py` | The agent team on the gold-set lines: labeler A and B separately, an adjudicator where they disagree. Logs every prompt, answer and cost in `agents/runs/`. |
 | `agents/stability.py` | How often repeated agent runs agree with each other. |
-
-Run any script from the repo folder, e.g. `python main.py` or `python labeling/evaluate.py`.
+| `agents/label_subset.py` | The same agents (prompts, model, team setup imported from `run_agents.py`) pointed at a new input file. |
 
 ## Results so far
 
-**Data (main.py):** 28,583 specs from 415 repos, 21 tool labels. Very unbalanced: OpenSpec is 77% of specs, most tools have only 3 repos, so results are averaged per repo. The most repeated lines are template headings (`## requirements` appears in 188 repos). Spec Kit has about 14% repeated lines, OpenSpec about 3%.
+**Data:** in the 500-repo sample, 28,583 specs from 415 repos and 21 tool labels. Very unbalanced: OpenSpec is 77% of specs and most tools have only 3 repos, so results are averaged per repo. The full SpecMine v1.0 is much larger (470,795 specs, 73,030 repos), and the sample was chosen by stars, so it is not representative of it.
 
-**Ground truth:** two labelers labeled 200 lines independently. Agreement 87.5%, Cohen's kappa 0.73 (substantial). Disagreements were resolved with one team rule (a tool keyword followed by project text, e.g. `#### Scenario: empty state` or `- **WHEN** the test runs`, is not template) and by discussion. Final: 59 template, 141 not.
+**Gold set:** two people labeled 200 lines independently. Disagreements were settled by one team rule (a tool keyword followed by project text, e.g. `- **WHEN** the test runs`, is not template) and by discussion. Under the 2+ repos definition, 60 of the 200 lines drop out (4 of them had been labeled template). That leaves **140 lines: 55 template, 85 not**. Human agreement on these is 87.1%, Cohen's kappa 0.74 (substantial).
 
-**Agent method:** a small team of single-task agents, mirroring the human process. Labeler A and labeler B each label every line separately, and an adjudicator decides only the lines where they disagree. They get the same labeling guide as the human labelers and see only the line, an example and the tool, never the gold labels; each call starts from an empty folder. Batching and merging are plain Python. Three runs with `claude-sonnet-5-5`, each about 90s.
-
-**Methods scored so far** (`python labeling/evaluate.py`):
+**Agent method:** labeler A and labeler B each label every line separately, and an adjudicator decides only where they disagree. They get the same labeling guide as the human labelers and see only the line, an example and the tool, never the labels. Each call starts from an empty folder. There were three runs with `claude-sonnet-5-5`, each about 90s and $0.95 for 200 lines. Scored on the 140-line gold set (`python labeling/evaluate.py`):
 
 | Method | Precision | Recall | F1 |
 |---|---:|---:|---:|
-| Agents (team, mean of 3 runs) | 0.87 | 0.78 | 0.82 (0.80-0.84) |
-| Exact match, 5+ repos | 0.55 | 0.51 | 0.53 |
-| Masked match, 5+ repos | 0.45 | 0.61 | 0.52 |
+| Agents, team, mean of 3 runs | 0.87 | 0.83 | 0.85 (0.83-0.86) |
+| Agents, single labeler, mean of 6 | 0.85 | 0.84 | 0.84 (0.82-0.86) |
+| Every gold line is template | 0.39 | 1.00 | 0.56 |
+| Exact match, 5+ repos | 0.55 | 0.55 | 0.55 |
+| Masked match, 5+ repos | 0.45 | 0.65 | 0.53 |
 
-- Exact and masked can only flag lines that appear in 5+ repos, and 23 of the 59 template lines appear in fewer, so their recall can't exceed 0.61. Masking finds more template lines but also more false ones.
-- The agents beat both by about 0.3 F1, mostly by catching template lines that appear in fewer than 5 repos.
-- The agents are stable: the three runs agree on 97.5-98.5% of lines (kappa 0.94-0.96). Labeler A and B agree far more than the humans did (kappa 0.83-0.96 vs. 0.73), but their accuracy against the ground truth is similar to the humans'.
-- The adjudicator settles only 3-13 lines per run, and a majority vote over the three runs (F1 0.81) is no better than a single run, so one agent is nearly as good as the team.
+- The agents beat the repo-count baselines by about 0.3 F1. 19 of the 55 template lines appear in fewer than 5 repos, so the 5+ baselines can never catch them.
+- The agents are stable: the three runs agree on 97.5-98.5% of lines (kappa 0.94-0.96, `agents/stability.py`).
+- The agent team matches the human labels on 87-89% of the gold lines, about as often as the two humans agree with each other (87.1%).
 
-## How to run the agent method
-
-```bash
-python agents/run_agents.py --mock                        # test with fake agents (no model, free)
-python agents/run_agents.py --backend cli --name agent_run1   # real run (repeat with agent_run2, agent_run3)
-python agents/stability.py                                # agreement between the runs
-python labeling/evaluate.py                               # score them next to the other methods
-```
-
-The model is pinned with `--model` (default `claude-sonnet-5-5`). `--backend api` uses the Anthropic API instead (`pip install anthropic`, set `ANTHROPIC_API_KEY`).
-
-## Next steps
-
-Every method is added the same way: write its predictions for the 200 lines to `labeling/predictions/<method>.csv`, then run `python labeling/evaluate.py`.
-
-1. Static word embeddings: `labeling/predictions/embeddings.csv` (in progress).
-2. Bag-of-words / TF-IDF: `labeling/predictions/tfidf.csv` (not started).
-3. Compare all methods with `labeling/evaluate.py` and pick the best.
-4. Apply the best method to every line in the whole dataset, measure the boilerplate ratio per spec, and compare tools and authors.
-5. Write the paper in Overleaf (ground-truth section drafted).
+**What this does and doesn't show:** the gold set was drawn from the curated 500-repo sample, which is not representative of the full corpus, and the 200 lines were stratified by repo count. So these numbers show that the agents apply the labeling guide about as consistently as a human does on these 140 lines. They are **not** an estimate of how accurate the agents' labels are on the training subset.

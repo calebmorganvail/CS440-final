@@ -5,7 +5,9 @@ Draws 200 random line patterns from the 500-repo sample, mixed across how
 widely they repeat, and writes one identical sheet per labeler. The sheets
 do NOT show how many repos a line appears in, so the labeling is blind.
 
-Run from the repo folder:  python labeling/make_gold_set.py
+Already run, kept as a record of how the 200 lines were drawn. Do NOT run it again:
+it overwrites the labeled sheets. The 60 lines from the "1 repo" group are no longer
+used (our template definition needs 2+ repos); labeling/update_gold_set.py removes them.
 """
 
 import gzip

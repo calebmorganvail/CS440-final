@@ -1,7 +1,7 @@
 """
 How much do our two labelers agree?
 
-Reads the two labeled sheets and prints:
+Reads the two labeled sheets (only the lines in the gold set, i.e. patterns in 2+ repos) and prints:
   - the percentage of rows where A and B gave the same label
   - Cohen's kappa (agreement corrected for chance; 0.61-0.80 = "substantial")
   - every row where they disagree
@@ -28,8 +28,9 @@ def cohens_kappa(a, b):
     return (observed - expected) / (1 - expected)
 
 
-a = read("gold_set_labeler_A.csv")
-b = read("gold_set_labeler_B.csv")
+gold_ids = pd.read_csv(FOLDER / "gold_set.csv", dtype=str).id
+a = read("gold_set_labeler_A.csv").loc[gold_ids]
+b = read("gold_set_labeler_B.csv").loc[gold_ids]
 
 both = (a != "") & (b != "")
 print(f"Rows labeled by both: {both.sum()} of {len(a)}")

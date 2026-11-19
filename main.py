@@ -7,33 +7,16 @@ simple measure of boilerplate. Nothing is saved.
 Run:  python main.py      (needs the sample in data/specmine, see README)
 """
 
-import re
 import sys
 from collections import defaultdict
 from pathlib import Path
 
 import pandas as pd
 
-DATA = Path("data/specmine")          # where the sample is downloaded to
-MIN_REPOS = 5                         # a line in at least this many repos counts as boilerplate
-MIN_LINE_LENGTH = 4                   # ignore lines shorter than this ("---", "", ...)
+from common import DATA, MIN_LINE_LENGTH, exact, masked
+
+THRESHOLD = 5                         # simple baseline: a line in at least this many repos is boilerplate
 EXAMPLE_SPEC_ID = "0063046e2bd0e289"  # the Spec Kit spec used as a running example
-
-
-def exact(line):
-    """Lowercase and squash whitespace.  '## Requirements ' -> '## requirements'"""
-    return re.sub(r"\s+", " ", line.strip().lower())
-
-
-def masked(line):
-    """Like exact(), but also hide filled-in values, so half-template lines match.
-      '**Created**: 2026-04-08'  ->  '**created**: <n>-<n>-<n>'
-    """
-    line = exact(line)
-    line = re.sub(r"\[[^\]]*\]", "<x>", line)  # [anything in brackets]
-    line = re.sub(r"`[^`]*`", "<x>", line)     # `anything in backticks`
-    line = re.sub(r"\d+", "<n>", line)         # numbers
-    return line
 
 
 def section(title):
@@ -131,7 +114,7 @@ print("Takeaway: author and repo are mostly the same thing in this sample.")
 # ---------------------------------------------------------------------------
 # 5. Split specs into lines and count how many repos each line appears in
 # ---------------------------------------------------------------------------
-section(f"5. BASELINE: A LINE IS BOILERPLATE IF IT APPEARS IN >= {MIN_REPOS} REPOS")
+section(f"5. BASELINE: A LINE IS BOILERPLATE IF IT APPEARS IN >= {THRESHOLD} REPOS")
 
 
 def boilerplate_ratios(normalize):
@@ -146,7 +129,7 @@ def boilerplate_ratios(normalize):
             repos_with_line[l].add(repo)
 
     ratios = [
-        sum(len(repos_with_line[l]) >= MIN_REPOS for l in lines) / len(lines) if lines else None
+        sum(len(repos_with_line[l]) >= THRESHOLD for l in lines) / len(lines) if lines else None
         for lines in spec_lines
     ]
     return pd.Series(ratios, index=specs.index), repos_with_line
@@ -195,6 +178,6 @@ print(compare.sort_values("masked", ascending=False).to_string())
 print(
     "\nTakeaway: masking catches template lines whose values were filled in,"
     "\nso the masked numbers are higher and closer to the truth."
-    "\nThe main work of the project is making this step smarter (TF-IDF, embeddings)."
+    "\nThe rest of the project replaces this repo-count rule with labels (see README)."
 )
 

@@ -1,22 +1,24 @@
 """
 Score every method against the gold set.
 
-  Answer key : labeling/gold_set_final.csv   (200 lines, `final` = template / not)
+  Answer key : labeling/gold_set.csv   (140 lines in 2+ repos, `final` = template / not)
   Methods    : every CSV in labeling/predictions/, columns id,prediction (template / not)
-               e.g. exact.csv and masked.csv (made by labeling/baselines.py), embeddings.csv, ...
+               e.g. the baselines (labeling/baselines.py), agent runs (agents/run_agents.py),
+               classifier.csv (classifier/train.py)
 
 Prints precision, recall and F1 for each method, overall and per group
 (how many repos the line appears in), and saves labeling/evaluation_results.csv.
 
-Run from the repo folder:  python labeling/evaluate.py
+Run from the repo folder:  python labeling/evaluate.py          (add --mock to include mock_* test files)
 """
 
+import sys
 from pathlib import Path
 
 import pandas as pd
 
 FOLDER = Path("labeling")
-GROUPS = ["1 repo", "2-4 repos", "5+ repos"]
+GROUPS = ["2-4 repos", "5+ repos"]
 
 
 def scores(truth, predicted):
@@ -30,12 +32,14 @@ def scores(truth, predicted):
     return {"precision": precision, "recall": recall, "f1": f1, "accuracy": (predicted == truth).mean()}
 
 
-gold = pd.read_csv(FOLDER / "gold_set_final.csv", keep_default_na=False, dtype=str)
+gold = pd.read_csv(FOLDER / "gold_set.csv", keep_default_na=False, dtype=str)
 print(f"Gold set: {len(gold)} lines, {(gold.final == 'template').sum()} template, "
       f"{(gold.final == 'not').sum()} not\n")
 
 rows = []
 for path in sorted((FOLDER / "predictions").glob("*.csv")):
+    if path.name.startswith("mock_") and "--mock" not in sys.argv:
+        continue  # fake agents, only for testing the pipeline
     predicted = pd.read_csv(path, keep_default_na=False, dtype=str).set_index("id").prediction.str.strip().str.lower()
     if set(gold.id) - set(predicted.index):
         print(f"Skipping {path.name}: it doesn't have a prediction for every gold id")
