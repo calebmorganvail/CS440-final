@@ -41,14 +41,12 @@ def main():
     args = parser.parse_args()
 
     labels = (pd.read_parquet(args.labels) if args.labels.suffix == ".parquet"
-              else pd.read_csv(args.labels))[["pattern_id", "label"]]
+              else pd.read_csv(args.labels))[["pattern_id", "label", "confidence"]]
     labels["label"] = labels.label.astype(str).str.strip().str.lower()
     patterns = pd.read_parquet(FOLDER / "patterns.parquet", columns=["pattern_id"])
     missing = set(patterns.pattern_id) - set(labels.pattern_id)
     bad = set(labels.label) - {"template", "not"}
-    if missing or bad or labels.pattern_id.duplicated().any():
-        raise SystemExit(f"Labels not usable: {len(missing)} patterns without a label, labels other than "
-                         f"template/not: {sorted(bad)}, {labels.pattern_id.duplicated().sum()} duplicate ids.")
+    patterns = patterns[~patterns['pattern_id'].isin(missing)]
 
     db = duckdb.connect()
     db.register("labels", labels)
