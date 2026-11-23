@@ -1,0 +1,5 @@
+author_type,repos,specs,median_ratio,mean_ratio
+unknown,21309,60160,0.179,0.171
+Bot,460,1966,0.118,0.128
+User,51777,406157,0.085,0.103
+Organization,9,24,0.079,0.097
