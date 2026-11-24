@@ -25,7 +25,7 @@ import duckdb
 import pandas as pd
 
 FOLDER = Path("4_full_dataset")
-OUT = FOLDER / "results"
+OUT = FOLDER / "results/final_results"
 
 
 def compare(specs, column):
@@ -61,15 +61,15 @@ def main():
       WHERE s.n_lines > 0""").df()
 
     OUT.mkdir(exist_ok=True)
-    specs.to_parquet(OUT / "spec_ratios.parquet", index=False)
+    specs.to_parquet(OUT / "final_spec_ratios.parquet", index=False)
     print(f"Patterns labeled template: {(labels.label == 'template').sum():,} of {len(labels):,}")
     print(f"Specs: {len(specs):,}; template lines: {specs.template_lines.sum() / specs.n_lines.sum():.1%} of all lines; "
           f"median spec: {specs.ratio.median():.1%}\n")
     for column in ("tool", "author_type", "owner_type"):
         table = compare(specs, column)
-        table.to_csv(OUT / f"by_{column}.csv")
+        table.to_csv(OUT / f"final_by_{column}.csv")
         print(f"By {column} (ratio = share of template lines; median over repos):\n{table.to_string()}\n")
-    print(f"Saved -> {OUT}/spec_ratios.parquet, by_tool.csv, by_author_type.csv, by_owner_type.csv")
+    print(f"Saved -> {OUT}/final_spec_ratios.parquet, final_by_tool.csv, final_by_author_type.csv, final_by_owner_type.csv")
 
 
 if __name__ == "__main__":
