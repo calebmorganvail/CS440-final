@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1",
+  "pattern": "- **and** 实现 must not 对每条日志单独查询或删除",
+  "example": "- **AND** 实现 MUST NOT 对每条日志单独查询或删除",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2",
+  "pattern": "literal text.",
+  "example": "literal text.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t3",
+  "pattern": "**<x> is called in:**",
+  "example": "**`ensureETHDefaults` is called in:**",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t4",
+  "pattern": "- **precisión de cálculos:** máximo <n>.<n>% de error en valuación (vs. modelo black-scholes)",
+  "example": "- **Precisión de cálculos:** Máximo 0.001% de error en valuación (vs. modelo Black-Scholes)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t5",
+  "pattern": "## api reference",
+  "example": "## API Reference",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t6",
+  "pattern": "- <x> - verify admin password",
+  "example": "- `POST /api/admin/login` - Verify admin password",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t7",
+  "pattern": "### requirement: camera permission management",
+  "example": "### Requirement: Camera Permission Management",
+  "tool": "openspec"
+ },
+ {
+  "id": "t8",
+  "pattern": "- **when** 运行 <x>",
+  "example": "- **WHEN** 运行 `cargo test --workspace`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t9",
+  "pattern": "- version pinning (always install latest lts)",
+  "example": "- Version pinning (always install latest LTS)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t10",
+  "pattern": "| **splitclients** | separate root/derived → collect and run <x> iteratively → filter parent-provided scopes |",
+  "example": "| **splitClients** | Separate root/derived → collect and run `transformScopes` iteratively → filter parent-provided scopes |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t11",
+  "pattern": "breadcrumbitem is a container for breadcrumbbutton.",
+  "example": "BreadcrumbItem is a container for BreadcrumbButton.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t12",
+  "pattern": "alphabetically from the eighth-fresh-sweep candidate pool:",
+  "example": "alphabetically from the eighth-fresh-sweep candidate pool:",
+  "tool": "speckit"
+ },
+ {
+  "id": "t13",
+  "pattern": "### requirement: gamephase enum exists",
+  "example": "### Requirement: GamePhase enum exists",
+  "tool": "openspec"
+ },
+ {
+  "id": "t14",
+  "pattern": "\"content\": \"hello world\",",
+  "example": "\"content\": \"Hello world\",",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t15",
+  "pattern": "| certifications | <n> | education team | planned |",
+  "example": "| Certifications | 3 | Education team | Planned |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t16",
+  "pattern": "- **then** the system prints an error and exits with code <n>",
+  "example": "- **THEN** the system prints an error and exits with code 1",
+  "tool": "openspec"
+ },
+ {
+  "id": "t17",
+  "pattern": "when running <x>",
+  "example": "WHEN running `openspec diff <change-name>`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t18",
+  "pattern": "tests_added: list<x> # test functions/describe blocks added",
+  "example": "tests_added: list[str]      # Test functions/describe blocks added",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t19",
+  "pattern": "### group name",
+  "example": "### Group Name",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t20",
+  "pattern": "- **backend**:",
+  "example": "- **Backend**:",
+  "tool": "trae"
+ },
+ {
+  "id": "t21",
+  "pattern": "the following is a flag for <x> with the name <x> that includes bit-<n>, and bit-<n>:",
+  "example": "The following is a flag for `u8` with the name `B` that includes bit-0, and bit-5:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t22",
+  "pattern": "│ } │",
+  "example": "│ }                                                                                                    │",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t23",
+  "pattern": "│ └── lib/",
+  "example": "│   └── lib/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t24",
+  "pattern": "- **and** loading 状态 shall 在请求期间正确设置",
+  "example": "- **AND** loading 状态 SHALL 在请求期间正确设置",
+  "tool": "openspec"
+ },
+ {
+  "id": "t25",
+  "pattern": "### <n>.<n> dependency resolution",
+  "example": "### 4.3 Dependency Resolution",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1","label":"not","reason":"Scenario line with project-specific content"},
+{"id":"t2","label":"template","reason":"Generic label that fits any spec"},
+{"id":"t3","label":"not","reason":"Names specific function ensureETHDefaults"},
+{"id":"t4","label":"not","reason":"Project-specific requirement about black-scholes accuracy"},
+{"id":"t5","label":"template","reason":"Generic section heading"},
+{"id":"t6","label":"not","reason":"Specific API endpoint description"},
+{"id":"t7","label":"not","reason":"Requirement title, project-specific"},
+{"id":"t8","label":"not","reason":"Scenario line with specific command"},
+{"id":"t9","label":"not","reason":"Project-specific bullet content"},
+{"id":"t10","label":"not","reason":"Table row with project-specific content"},
+{"id":"t11","label":"not","reason":"Sentence about specific components"},
+{"id":"t12","label":"not","reason":"Project-specific sentence"},
+{"id":"t13","label":"not","reason":"Requirement title naming specific enum"},
+{"id":"t14","label":"not","reason":"Code/JSON line"},
+{"id":"t15","label":"not","reason":"Project-specific table row"},
+{"id":"t16","label":"not","reason":"Scenario line with project content"},
+{"id":"t17","label":"not","reason":"Scenario fragment with specific command"},
+{"id":"t18","label":"not","reason":"Code/schema line"},
+{"id":"t19","label":"template","reason":"Generic placeholder heading"},
+{"id":"t20","label":"not","reason":"Names a specific component, backend"},
+{"id":"t21","label":"not","reason":"Project-specific sentence"},
+{"id":"t22","label":"not","reason":"Box-drawing formatting"},
+{"id":"t23","label":"not","reason":"Tree formatting with directory"},
+{"id":"t24","label":"not","reason":"Scenario line with project content"},
+{"id":"t25","label":"not","reason":"Numbered heading naming specific topic"}]

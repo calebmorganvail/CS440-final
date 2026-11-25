@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t1351",
+  "pattern": "| document | what it covers |",
+  "example": "| Document | What it covers |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1352",
+  "pattern": "### key actors",
+  "example": "### Key Actors",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1353",
+  "pattern": "### requirement: conditional execution",
+  "example": "### Requirement: Conditional Execution",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1354",
+  "pattern": "- original spec (archived): <x>",
+  "example": "- Original spec (archived): `specs/archive/260505-baobot-dev-team/`",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1355",
+  "pattern": "### purchasing",
+  "example": "### Purchasing",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1356",
+  "pattern": "| <x> | object | yes | expression definition with dialect support |",
+  "example": "| `expression` | object | Yes | Expression definition with dialect support |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1357",
+  "pattern": "interface checkpoint {",
+  "example": "interface Checkpoint {",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1358",
+  "pattern": "**single unified rest api.** the same api serves both the frontend ui and agents. authentication determines permissions — board auth has full access, agent api keys have scoped access (their own tasks, cost reporting, company context).",
+  "example": "**Single unified REST API.** The same API serves both the frontend UI and agents. Authentication determines permissions — board auth has full access, agent API keys have scoped access (their own tasks, cost reporting, company context).",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1359",
+  "pattern": "- serialized by iterating from lowest to highest index",
+  "example": "- Serialized by iterating from lowest to highest index",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1360",
+  "pattern": "- track <x> immediately after identification.",
+  "example": "- Track `Form Submitted` immediately after identification.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1361",
+  "pattern": "- <x> → article n, clause k, point l",
+  "example": "- `\"tại điểm {L} khoản {K} Điều {N}\"` → Article N, Clause K, Point L",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1362",
+  "pattern": "// initial fetch",
+  "example": "// Initial fetch",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1363",
+  "pattern": "type: gate",
+  "example": "type: gate",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1364",
+  "pattern": "explicit and auditable.",
+  "example": "explicit and auditable.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1365",
+  "pattern": "update <x>:",
+  "example": "Update `backend/src/registry/mod.rs`:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1366",
+  "pattern": "| register page (test-page-<n>) | inline field-level validation for password length, email format, empty name. |",
+  "example": "| Register page (TEST-PAGE-04) | Inline field-level validation for password length, email format, empty name. |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1367",
+  "pattern": "<n>. group avatar/stack (large, <n>px)",
+  "example": "1. Group avatar/stack (large, 64px)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1368",
+  "pattern": "## <n>. use cases",
+  "example": "## 6. Use Cases",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1369",
+  "pattern": "│ │ ├── oos.py # oos holdout (returns bool only)",
+  "example": "│   │   ├── oos.py          # OOS holdout (returns bool only)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1370",
+  "pattern": "- check that the sampled <x> matches given the same epoch",
+  "example": "-   Check that the sampled `EpochProgram` matches given the same epoch",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1371",
+  "pattern": "query,",
+  "example": "query,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1372",
+  "pattern": "#### scenario: view recent logs",
+  "example": "#### Scenario: View recent logs",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1373",
+  "pattern": "the loop:",
+  "example": "The loop:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1374",
+  "pattern": "grail.limits.default() -> limits",
+  "example": "grail.Limits.default() -> Limits",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1375",
+  "pattern": "- response_embeddings: response_id, content, embedding, model, created_at.",
+  "example": "- response_embeddings: response_id, content, embedding, model, created_at.",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1351","label":"template","reason":"generic table header, fits any spec"},{"id":"t1352","label":"template","reason":"generic section heading"},{"id":"t1353","label":"not","reason":"requirement title is project-specific (rule 6)"},{"id":"t1354","label":"not","reason":"project-specific archived path reference"},{"id":"t1355","label":"not","reason":"domain-specific heading"},{"id":"t1356","label":"not","reason":"project-specific table row"},{"id":"t1357","label":"not","reason":"code"},{"id":"t1358","label":"not","reason":"project-specific prose"},{"id":"t1359","label":"not","reason":"project-specific content sentence"},{"id":"t1360","label":"not","reason":"project-specific instruction"},{"id":"t1361","label":"not","reason":"project-specific mapping"},{"id":"t1362","label":"not","reason":"code comment"},{"id":"t1363","label":"not","reason":"config/code line"},{"id":"t1364","label":"not","reason":"sentence fragment of project content"},{"id":"t1365","label":"not","reason":"names specific file path"},{"id":"t1366","label":"not","reason":"project-specific table row"},{"id":"t1367","label":"not","reason":"project-specific list item"},{"id":"t1368","label":"template","reason":"generic numbered section heading"},{"id":"t1369","label":"not","reason":"directory tree formatting with project content"},{"id":"t1370","label":"not","reason":"project-specific content"},{"id":"t1371","label":"not","reason":"code fragment"},{"id":"t1372","label":"not","reason":"scenario title is project-specific (rule 6)"},{"id":"t1373","label":"not","reason":"project-specific lead-in"},{"id":"t1374","label":"not","reason":"code/API signature"},{"id":"t1375","label":"not","reason":"project-specific schema content"}]

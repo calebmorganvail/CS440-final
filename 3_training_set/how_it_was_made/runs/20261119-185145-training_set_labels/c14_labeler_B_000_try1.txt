@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2801",
+  "pattern": "\"anchors\": <x>,",
+  "example": "\"anchors\": [],",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2802",
+  "pattern": "<n>. **given** una franja libre del profesional, **when** el paciente la reserva,",
+  "example": "1. **Given** una franja libre del profesional, **When** el paciente la reserva,",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2803",
+  "pattern": "bio text,",
+  "example": "bio TEXT,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2804",
+  "pattern": "└────┬────┘",
+  "example": "└────┬────┘",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2805",
+  "pattern": "participants: string<x>;",
+  "example": "participants: string[];",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2806",
+  "pattern": "- **then** validation messages appear below the empty inputs",
+  "example": "- **THEN** validation messages appear below the empty inputs",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2807",
+  "pattern": "// constructors",
+  "example": "// Constructors",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2808",
+  "pattern": "* log secrets",
+  "example": "* log secrets",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2809",
+  "pattern": "bytes<n> resulthash;",
+  "example": "bytes32 resultHash;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2810",
+  "pattern": "│ ├── chatviewmodel.swift",
+  "example": "│   ├── ChatViewModel.swift",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2811",
+  "pattern": "period: { start: startdate, end: enddate }",
+  "example": "period: { start: startDate, end: endDate }",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2812",
+  "pattern": "**input**: user description: \"create speckit.specify for phase ii – part <n>: frontend completion & secure api integration.",
+  "example": "**Input**: User description: \"Create speckit.specify for Phase II – Part 2: Frontend Completion & Secure API Integration.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2813",
+  "pattern": "#### scenario: successful publish",
+  "example": "#### Scenario: Successful publish",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2814",
+  "pattern": "all authenticated endpoints require:",
+  "example": "All authenticated endpoints require:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2815",
+  "pattern": "#### <n>.<n>.<n> new table: <x>",
+  "example": "#### 2.2.1 New Table: `generation_trace`",
+  "tool": "zenflow"
+ },
+ {
+  "id": "t2816",
+  "pattern": "- neutral color palette with green accents for completion states",
+  "example": "- Neutral color palette with green accents for completion states",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2817",
+  "pattern": "### existing system",
+  "example": "### Existing System",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2818",
+  "pattern": "macos/ # macos-specific remediations (<n> files)",
+  "example": "macos/        # macOS-specific remediations (4 files)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2819",
+  "pattern": "### <n>-<n>. 目的",
+  "example": "### 1-1. 目的",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2820",
+  "pattern": "</header>",
+  "example": "</header>",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2821",
+  "pattern": "- **when** 传入 <x> prop 为 true",
+  "example": "- **WHEN** 传入 `disabled` prop 为 true",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2822",
+  "pattern": "- keep tensor reshaping explicit and readable",
+  "example": "- Keep tensor reshaping explicit and readable",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2823",
+  "pattern": "object",
+  "example": "object",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2824",
+  "pattern": "### requirement: slots reservados de transversales",
+  "example": "### Requirement: Slots reservados de transversales",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2825",
+  "pattern": "## typography",
+  "example": "## Typography",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2801","label":"not","reason":"JSON code line"},
+{"id":"t2802","label":"not","reason":"Scenario line with project-specific content"},
+{"id":"t2803","label":"not","reason":"SQL code"},
+{"id":"t2804","label":"not","reason":"Box-drawing formatting, no words"},
+{"id":"t2805","label":"not","reason":"Code"},
+{"id":"t2806","label":"not","reason":"Scenario line with project content"},
+{"id":"t2807","label":"not","reason":"Code comment"},
+{"id":"t2808","label":"not","reason":"Project-specific content line"},
+{"id":"t2809","label":"not","reason":"Code"},
+{"id":"t2810","label":"not","reason":"File tree entry, project-specific"},
+{"id":"t2811","label":"not","reason":"Code"},
+{"id":"t2812","label":"not","reason":"Field label with project-specific description"},
+{"id":"t2813","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t2814","label":"not","reason":"Project-specific sentence"},
+{"id":"t2815","label":"not","reason":"Heading naming specific table"},
+{"id":"t2816","label":"not","reason":"Project-specific design content"},
+{"id":"t2817","label":"template","reason":"Generic section heading"},
+{"id":"t2818","label":"not","reason":"Project-specific directory listing"},
+{"id":"t2819","label":"template","reason":"Generic heading meaning 'purpose'"},
+{"id":"t2820","label":"not","reason":"HTML code"},
+{"id":"t2821","label":"not","reason":"Scenario line with project content"},
+{"id":"t2822","label":"not","reason":"Project-specific guideline"},
+{"id":"t2823","label":"not","reason":"Bare code/type token"},
+{"id":"t2824","label":"not","reason":"Requirement title, project-specific"},
+{"id":"t2825","label":"template","reason":"Generic section heading"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2826",
+  "pattern": "### text processing",
+  "example": "### Text Processing",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2827",
+  "pattern": "# design-system specification",
+  "example": "# design-system Specification",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2828",
+  "pattern": "retrieve coding activity for a given day as an array of time durations. durations are created by joining heartbeats within the user's keystroke timeout preference (default <n> minutes). filterable by project, branches, and sliceable by project, entity, language, editor, os, category, or machine. also includes genai vs. human line change metrics.",
+  "example": "Retrieve coding activity for a given day as an array of time durations. Durations are created by joining heartbeats within the user's keystroke timeout preference (default 15 minutes). Filterable by project, branches, and sliceable by project, entity, language, editor, OS, category, or machine. Also includes GenAI vs. human line change metrics.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2829",
+  "pattern": "- signature lookup: ~<n>-<n> tokens saved per lookup",
+  "example": "- Signature lookup: ~200-500 tokens saved per lookup",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2830",
+  "pattern": "- <x>: admin query — returns masked key status",
+  "example": "- `getEmailKeyStatus()`: Admin query — returns masked key status",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2831",
+  "pattern": "limiter = limiter(key_func=get_remote_address)",
+  "example": "limiter = Limiter(key_func=get_remote_address)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2832",
+  "pattern": "!<x>(./assets/color-slider-vertical.jpg)",
+  "example": "![ColorSlider vertical Anatomy](./assets/color-slider-vertical.jpg)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2833",
+  "pattern": "| threat | mitigation |",
+  "example": "| Threat | Mitigation |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2834",
+  "pattern": "listado explícito de lo que **no** hace esta iniciativa.",
+  "example": "Listado explícito de lo que **no** hace esta iniciativa.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2835",
+  "pattern": "rejects.",
+  "example": "rejects.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2836",
+  "pattern": "## rules",
+  "example": "## Rules",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2837",
+  "pattern": "- define <x>.",
+  "example": "- Define `GET /v1/calculators/{calculator_id}`.",
+  "tool": "conductor"
+ },
+ {
+  "id": "t2838",
+  "pattern": "- **then** it returns true",
+  "example": "- **THEN** it returns true",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2839",
+  "pattern": "## security note",
+  "example": "## Security note",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2840",
+  "pattern": "- asset type",
+  "example": "- Asset Type",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2841",
+  "pattern": "the compact notation may be used when the entry is itself a nested [block",
+  "example": "The compact notation may be used when the entry is itself a nested [block",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2842",
+  "pattern": "> source: <x>",
+  "example": "> Source: `knowledge/sources/a_simplified_economic_model_for_inertial_fusion/output.md`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2843",
+  "pattern": "- only the remaining <x> may be socialized through <x> or left as junior undercollateralization.",
+  "example": "- Only the remaining `D_rem` MAY be socialized through `K_opp` or left as junior undercollateralization.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2844",
+  "pattern": "- <x> are this spec's scenarios in <x> (happy / edge / adversarial / error), with sc-ids the spec references?",
+  "example": "- [ ] Are this spec's scenarios in `specs/SCENARIOS.md` (happy / edge / adversarial / error), with SC-ids the spec references?",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t2845",
+  "pattern": "### <x> responsibilities",
+  "example": "### `rektslug` Responsibilities",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2846",
+  "pattern": "- no authentication/authorization is required for this endpoint (or will follow existing bank api patterns)",
+  "example": "- No authentication/authorization is required for this endpoint (or will follow existing bank API patterns)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2847",
+  "pattern": "**language:** go <n>.<n>+",
+  "example": "**Language:** Go 1.22+",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2848",
+  "pattern": "auth: required",
+  "example": "Auth: required",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2849",
+  "pattern": "the system shall expose a websocket endpoint at <x> to submit game actions in real time.",
+  "example": "The system SHALL expose a WebSocket endpoint at `/app/matches/{matchId}/actions` to submit game actions in real time.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2850",
+  "pattern": "- **slice zoom only** — parent context is one line in purpose, not extra spec files.",
+  "example": "- **Slice zoom only** — parent context is one line in Purpose, not extra spec files.",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2826","label":"not","reason":"Specific technical topic heading"},
+{"id":"t2827","label":"not","reason":"Names specific capability design-system"},
+{"id":"t2828","label":"not","reason":"Project-specific API description"},
+{"id":"t2829","label":"not","reason":"Project-specific content line"},
+{"id":"t2830","label":"not","reason":"Specific function description"},
+{"id":"t2831","label":"not","reason":"Code"},
+{"id":"t2832","label":"not","reason":"Image markup"},
+{"id":"t2833","label":"template","reason":"Generic threat/mitigation table header"},
+{"id":"t2834","label":"template","reason":"Generic template instruction, Spanish out-of-scope"},
+{"id":"t2835","label":"not","reason":"Fragment, project content"},
+{"id":"t2836","label":"template","reason":"Generic section heading"},
+{"id":"t2837","label":"not","reason":"Project-specific endpoint task"},
+{"id":"t2838","label":"not","reason":"Scenario line"},
+{"id":"t2839","label":"template","reason":"Generic section heading"},
+{"id":"t2840","label":"not","reason":"Project-specific list item"},
+{"id":"t2841","label":"not","reason":"Specific notation sentence"},
+{"id":"t2842","label":"not","reason":"Source path hidden by cleanup"},
+{"id":"t2843","label":"not","reason":"Project-specific requirement"},
+{"id":"t2844","label":"template","reason":"Generic checklist item from spec tool"},
+{"id":"t2845","label":"not","reason":"Names specific component"},
+{"id":"t2846","label":"not","reason":"Project-specific assumption"},
+{"id":"t2847","label":"template","reason":"Field label with filled value"},
+{"id":"t2848","label":"template","reason":"Field label with filled value"},
+{"id":"t2849","label":"not","reason":"Project-specific requirement"},
+{"id":"t2850","label":"not","reason":"Project-specific guidance sentence"}]

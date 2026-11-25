@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t676",
+  "pattern": "- authentication",
+  "example": "- Authentication",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t677",
+  "pattern": "### sets",
+  "example": "### Sets",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t678",
+  "pattern": "| prod-<n> | widget | <n>.<n> | <n> |",
+  "example": "| prod-1     | Widget  | 9.99  | 100      |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t679",
+  "pattern": "name <- \"robert'); drop table students;--\"",
+  "example": "name <- \"Robert'); DROP TABLE Students;--\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t680",
+  "pattern": "- <x> keyboard shortcuts",
+  "example": "- [ ] Keyboard shortcuts",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t681",
+  "pattern": "**independent test**: can be fully tested by deleting a task and verifying it no longer appears.",
+  "example": "**Independent Test**: Can be fully tested by deleting a task and verifying it no longer appears.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t682",
+  "pattern": "- **when** a frame is rendered",
+  "example": "- **WHEN** a frame is rendered",
+  "tool": "openspec"
+ },
+ {
+  "id": "t683",
+  "pattern": "}, {",
+  "example": "}, {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t684",
+  "pattern": "### requirement: repository pattern for data access",
+  "example": "### Requirement: Repository Pattern for Data Access",
+  "tool": "openspec"
+ },
+ {
+  "id": "t685",
+  "pattern": "prerequisites.",
+  "example": "prerequisites.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t686",
+  "pattern": "#### scenario: path construction on windows",
+  "example": "#### Scenario: Path construction on Windows",
+  "tool": "openspec"
+ },
+ {
+  "id": "t687",
+  "pattern": "background: 'hsl(var(--background))',",
+  "example": "background: 'hsl(var(--background))',",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t688",
+  "pattern": "assets:",
+  "example": "assets:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t689",
+  "pattern": "{\"role\": \"system\", \"content\": \"you are a helpful assistant.\"},",
+  "example": "{\"role\": \"system\", \"content\": \"You are a helpful assistant.\"},",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t690",
+  "pattern": "randomx suffers from the <x>(https://github.com/tevador/randomx/blob/master/doc/design.md#<n>-the-easy-program-problem),",
+  "example": "RandomX suffers from the [easy program problem](https://github.com/tevador/RandomX/blob/master/doc/design.md#12-the-easy-program-problem),",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t691",
+  "pattern": "base system labels:",
+  "example": "Base system labels:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t692",
+  "pattern": "- **when** 构建流程需要准备嵌入资源或清理输出目录",
+  "example": "- **WHEN** 构建流程需要准备嵌入资源或清理输出目录",
+  "tool": "openspec"
+ },
+ {
+  "id": "t693",
+  "pattern": "the homepage is the benchmark for spacing, surface variety, image placement,",
+  "example": "The homepage is the benchmark for spacing, surface variety, image placement,",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t694",
+  "pattern": "created, and this thread executes all the top-level statements in the",
+  "example": "created, and this thread executes all the top-level statements in the",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t695",
+  "pattern": "#### scenario: local development",
+  "example": "#### Scenario: Local development",
+  "tool": "openspec"
+ },
+ {
+  "id": "t696",
+  "pattern": "#### scenario: wildcard scope",
+  "example": "#### Scenario: Wildcard scope",
+  "tool": "openspec"
+ },
+ {
+  "id": "t697",
+  "pattern": "✅ \"database needs index. query runs faster.\"",
+  "example": "✅ \"Database needs index. Query runs faster.\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t698",
+  "pattern": "* multi-environment or ephemeral environments",
+  "example": "* Multi-environment or ephemeral environments",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t699",
+  "pattern": "pub async fn get<u>(&self, path: &str, params: option<&hashmap<&str, &str>>) -> result<u, apierror>",
+  "example": "pub async fn get<U>(&self, path: &str, params: Option<&HashMap<&str, &str>>) -> Result<U, ApiError>",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t700",
+  "pattern": "- add a <x> to the scene to create shadows and depth. set the intensity to <x> and positioned to <x>.",
+  "example": "- Add a `DirectionalLight` to the scene to create shadows and depth. Set the intensity to  `1.5` and positioned to `(-100, -100, 200)`.",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t676","label":"not","reason":"project-specific list item, short feature name"},{"id":"t677","label":"not","reason":"heading naming specific content (Sets), ambiguous domain term"},{"id":"t678","label":"not","reason":"table row with project data"},{"id":"t679","label":"not","reason":"code"},{"id":"t680","label":"not","reason":"project-specific checklist item"},{"id":"t681","label":"template","reason":"speckit template field label with generic boilerplate"},{"id":"t682","label":"not","reason":"scenario line with project content"},{"id":"t683","label":"not","reason":"code/formatting"},{"id":"t684","label":"not","reason":"requirement title, project-specific"},{"id":"t685","label":"template","reason":"generic section label"},{"id":"t686","label":"not","reason":"scenario title, project-specific"},{"id":"t687","label":"not","reason":"code"},{"id":"t688","label":"not","reason":"code/config key"},{"id":"t689","label":"not","reason":"code"},{"id":"t690","label":"not","reason":"project prose with link"},{"id":"t691","label":"not","reason":"project-specific label intro"},{"id":"t692","label":"not","reason":"scenario line with project content"},{"id":"t693","label":"not","reason":"project prose sentence"},{"id":"t694","label":"not","reason":"prose fragment from project docs"},{"id":"t695","label":"not","reason":"scenario title, project-specific"},{"id":"t696","label":"not","reason":"scenario title, project-specific"},{"id":"t697","label":"not","reason":"project example sentence"},{"id":"t698","label":"not","reason":"project-specific list item"},{"id":"t699","label":"not","reason":"code"},{"id":"t700","label":"not","reason":"project-specific instruction sentence"}]

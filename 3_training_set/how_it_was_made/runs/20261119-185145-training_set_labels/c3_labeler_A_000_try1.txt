@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t601",
+  "pattern": "| avro type | ballerina type |",
+  "example": "| Avro Type    | Ballerina Type |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t602",
+  "pattern": "r'hello' r\"hello\" # raw string literal",
+  "example": "r'hello'     r\"hello\"           # raw string literal",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t603",
+  "pattern": "#### scenario: file system errors",
+  "example": "#### Scenario: File system errors",
+  "tool": "openspec"
+ },
+ {
+  "id": "t604",
+  "pattern": "- full-screen map rendered via <x> containing a leaflet.js/openstreetmap map",
+  "example": "- Full-screen map rendered via `react-native-webview` containing a Leaflet.js/OpenStreetMap map",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t605",
+  "pattern": "**external services:**",
+  "example": "**External Services:**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t606",
+  "pattern": "- **como auditor de riesgos**, quiero poder rastrear cada decisión de agente y su razonamiento para cumplir con regulaciones y auditoría interna",
+  "example": "- **Como Auditor de Riesgos**, quiero poder rastrear cada decisión de agente y su razonamiento para cumplir con regulaciones y auditoría interna",
+  "tool": "speckit"
+ },
+ {
+  "id": "t607",
+  "pattern": "- returns array of <x>",
+  "example": "- Returns array of `ICrawlResult`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t608",
+  "pattern": "synthesis.",
+  "example": "synthesis.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t609",
+  "pattern": "packedssv daobalance;",
+  "example": "PackedSSV daoBalance;",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t610",
+  "pattern": "- **and** the client requests <x>",
+  "example": "- **AND** the client requests `?format=xlsx`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t611",
+  "pattern": "**items:**",
+  "example": "**Items:**",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t612",
+  "pattern": "| <x> | <x> | neo<n>j password |",
+  "example": "| `NEO4J_PASSWORD`  | `art-digital-twin`      | Neo4j password            |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t613",
+  "pattern": "embedding_model: str = \"text-embedding-<n>-small\"",
+  "example": "embedding_model: str = \"text-embedding-3-small\"",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t614",
+  "pattern": "constitution.",
+  "example": "constitution.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t615",
+  "pattern": "happens, the source of the move should be considered deleted, and the move",
+  "example": "happens, the source of the move should be considered deleted, and the move",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t616",
+  "pattern": "project overview",
+  "example": "Project Overview",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t617",
+  "pattern": "## work item",
+  "example": "## Work Item",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t618",
+  "pattern": "- **then** it must call <x>",
+  "example": "- **THEN** it MUST call `make lint`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t619",
+  "pattern": "# pulse",
+  "example": "# Pulse",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t620",
+  "pattern": "</input_processing_rules>",
+  "example": "</input_processing_rules>",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t621",
+  "pattern": "#### scenario: invalid payload is rejected",
+  "example": "#### Scenario: Invalid payload is rejected",
+  "tool": "openspec"
+ },
+ {
+  "id": "t622",
+  "pattern": "- **and** <x> does not exist",
+  "example": "- **AND** `/.dockerenv` does not exist",
+  "tool": "openspec"
+ },
+ {
+  "id": "t623",
+  "pattern": "surface: '#<n>',",
+  "example": "surface: '#101118',",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t624",
+  "pattern": "\"forecast\": {",
+  "example": "\"forecast\": {",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t625",
+  "pattern": "#### scenario: schema validation",
+  "example": "#### Scenario: Schema validation",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t601","label":"not","reason":"table header specific to Avro/Ballerina types"},
+{"id":"t602","label":"not","reason":"code example"},
+{"id":"t603","label":"not","reason":"scenario title, project-specific"},
+{"id":"t604","label":"not","reason":"project-specific content with technology"},
+{"id":"t605","label":"template","reason":"generic label"},
+{"id":"t606","label":"not","reason":"project-specific user story"},
+{"id":"t607","label":"not","reason":"project-specific content"},
+{"id":"t608","label":"not","reason":"sentence fragment, project content"},
+{"id":"t609","label":"not","reason":"code"},
+{"id":"t610","label":"not","reason":"scenario line"},
+{"id":"t611","label":"template","reason":"generic label"},
+{"id":"t612","label":"not","reason":"table row with project-specific values"},
+{"id":"t613","label":"not","reason":"code"},
+{"id":"t614","label":"not","reason":"sentence fragment, not meaningful structure"},
+{"id":"t615","label":"not","reason":"prose fragment, project content"},
+{"id":"t616","label":"template","reason":"generic section heading"},
+{"id":"t617","label":"template","reason":"generic heading"},
+{"id":"t618","label":"not","reason":"scenario line"},
+{"id":"t619","label":"not","reason":"project name heading"},
+{"id":"t620","label":"not","reason":"markup tag, formatting"},
+{"id":"t621","label":"not","reason":"scenario title"},
+{"id":"t622","label":"not","reason":"scenario line"},
+{"id":"t623","label":"not","reason":"code"},
+{"id":"t624","label":"not","reason":"code/JSON"},
+{"id":"t625","label":"not","reason":"scenario title"}
+]

@@ -1,0 +1,67 @@
+Label these lines:
+
+[
+ {
+  "id": "t44",
+  "pattern": "functional after the addition (backwards compatibility verified).",
+  "example": "functional after the addition (backwards compatibility verified).",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "Project-specific sentence fragment",
+  "label_B": "template",
+  "reason_B": "Generic speckit checklist-style sentence"
+ },
+ {
+  "id": "t75",
+  "pattern": "#### equality",
+  "example": "#### Equality",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "generic section heading",
+  "label_B": "not",
+  "reason_B": "heading for specific topic, not generic structure"
+ },
+ {
+  "id": "t90",
+  "pattern": "- then it must include:",
+  "example": "- THEN it MUST include:",
+  "tool": "openspec",
+  "label_A": "template",
+  "reason_A": "generic scenario phrase, would fit any spec",
+  "label_B": "not",
+  "reason_B": "scenario keyword line"
+ },
+ {
+  "id": "t116",
+  "pattern": "non-zero.",
+  "example": "non-zero.",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "generic phrase fragment",
+  "label_B": "not",
+  "reason_B": "sentence fragment from project"
+ },
+ {
+  "id": "t154",
+  "pattern": "#### map",
+  "example": "#### Map",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "Heading naming specific project component",
+  "label_B": "template",
+  "reason_B": "generic heading name"
+ },
+ {
+  "id": "t184",
+  "pattern": "## shapes",
+  "example": "## Shapes",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "generic section heading",
+  "label_B": "not",
+  "reason_B": "Project-specific heading naming shapes"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t44","label":"not","reason":"Specific project sentence fragment; wouldn't fit word for word in other specs"},{"id":"t75","label":"not","reason":"Heading naming a specific topic (rule 7), not generic structure"},{"id":"t90","label":"not","reason":"Scenario keyword line with project text (rule 5)"},{"id":"t116","label":"not","reason":"Sentence fragment from project's own content (rule 11)"},{"id":"t154","label":"not","reason":"Heading naming a specific project component (rule 7)"},{"id":"t184","label":"not","reason":"Heading naming specific project topic (rule 7)"}]

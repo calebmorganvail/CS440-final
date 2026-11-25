@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t426",
+  "pattern": "- **nitro**: historial name of the initial protocol",
+  "example": "- **Nitro**: Historial name of the initial protocol",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t427",
+  "pattern": "| component | choice | reason |",
+  "example": "| Component | Choice | Reason |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t428",
+  "pattern": "- task orchestration",
+  "example": "- Task orchestration",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t429",
+  "pattern": "upon success, the response must have a code of <x>, and must include the following header:",
+  "example": "Upon success, the response MUST have a code of `202 Accepted`, and MUST include the following header:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t430",
+  "pattern": "each function has specific input fields:",
+  "example": "Each function has specific input fields:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t431",
+  "pattern": "**independent test**: can be fully tested by running <x> in a project directory without <x> folder, then running <x> after viewing the installation offer. delivers immediate value by enabling fresh speckit installations without manual workarounds.",
+  "example": "**Independent Test**: Can be fully tested by running `/speckit-update` in a project directory without `.specify/` folder, then running `/speckit-update -Proceed` after viewing the installation offer. Delivers immediate value by enabling fresh SpecKit installations without manual workarounds.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t432",
+  "pattern": "- visual indicators for completed vs pending items",
+  "example": "- Visual indicators for completed vs pending items",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t433",
+  "pattern": "root. it enumerates the directory's contents to support **progressive",
+  "example": "root. It enumerates the directory's contents to support **progressive",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t434",
+  "pattern": "|------|--------|--------|---------|",
+  "example": "|------|--------|--------|---------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t435",
+  "pattern": "**automated testing**: unit tests for validation blocking course edit without teacher, integration tests for migration workflow prompting teacher entry, e<n>e tests for complete existing course update journey.",
+  "example": "**Automated Testing**: Unit tests for validation blocking course edit without teacher, integration tests for migration workflow prompting teacher entry, e2e tests for complete existing course update journey.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t436",
+  "pattern": "datasets: [{",
+  "example": "datasets: [{",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t437",
+  "pattern": "### core auth",
+  "example": "### Core Auth",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t438",
+  "pattern": "-- indexes for efficient queries",
+  "example": "-- Indexes for efficient queries",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t439",
+  "pattern": "**why this priority**: the current builder tolerates some upstream validation gaps. the platform must report concerns clearly while still supporting useful previews during the migration.",
+  "example": "**Why this priority**: The current builder tolerates some upstream validation gaps. The platform must report concerns clearly while still supporting useful previews during the migration.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t440",
+  "pattern": "### requirement: deep linking",
+  "example": "### Requirement: Deep linking",
+  "tool": "openspec"
+ },
+ {
+  "id": "t441",
+  "pattern": "- what happens when the logger service itself fails to initialize?",
+  "example": "- What happens when the logger service itself fails to initialize?",
+  "tool": "speckit"
+ },
+ {
+  "id": "t442",
+  "pattern": "### javascript",
+  "example": "### JavaScript",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t443",
+  "pattern": "coverage: {",
+  "example": "coverage: {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t444",
+  "pattern": "each entry must contain:",
+  "example": "Each entry MUST contain:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t445",
+  "pattern": "#### scenario: unknown type",
+  "example": "#### Scenario: Unknown type",
+  "tool": "openspec"
+ },
+ {
+  "id": "t446",
+  "pattern": "- authentication validation",
+  "example": "- Authentication validation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t447",
+  "pattern": "the superblock entry is a special entry used to store format-time configuration",
+  "example": "The superblock entry is a special entry used to store format-time configuration",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t448",
+  "pattern": "id: string;",
+  "example": "id: string;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t449",
+  "pattern": "- q: note background options (fixed themes vs full customization)? → a: fixed presets (sticky notes, paper scraps, postcards, etc.) in mvp; customization in post-mvp",
+  "example": "- Q: Note background options (fixed themes vs full customization)? → A: Fixed presets (sticky notes, paper scraps, postcards, etc.) in MVP; customization in post-MVP",
+  "tool": "speckit"
+ },
+ {
+  "id": "t450",
+  "pattern": "tracing:",
+  "example": "tracing:",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t426","label":"not","reason":"project-specific protocol name"},{"id":"t427","label":"template","reason":"generic table header"},{"id":"t428","label":"not","reason":"project-specific list item"},{"id":"t429","label":"not","reason":"project-specific sentence with code and header"},{"id":"t430","label":"not","reason":"project-specific sentence"},{"id":"t431","label":"not","reason":"project-specific test description with commands"},{"id":"t432","label":"not","reason":"project-specific feature bullet"},{"id":"t433","label":"not","reason":"project-specific sentence fragment"},{"id":"t434","label":"not","reason":"table formatting, no words"},{"id":"t435","label":"not","reason":"project-specific testing content"},{"id":"t436","label":"not","reason":"code"},{"id":"t437","label":"not","reason":"project-specific heading"},{"id":"t438","label":"not","reason":"SQL comment, code"},{"id":"t439","label":"not","reason":"project-specific priority rationale"},{"id":"t440","label":"not","reason":"requirement title"},{"id":"t441","label":"not","reason":"project-specific edge case sentence"},{"id":"t442","label":"not","reason":"names specific technology"},{"id":"t443","label":"not","reason":"code"},{"id":"t444","label":"not","reason":"project-specific sentence"},{"id":"t445","label":"not","reason":"scenario title"},{"id":"t446","label":"not","reason":"project-specific list item"},{"id":"t447","label":"not","reason":"project-specific sentence"},{"id":"t448","label":"not","reason":"code"},{"id":"t449","label":"not","reason":"project-specific clarification Q&A"},{"id":"t450","label":"not","reason":"config/code"}]

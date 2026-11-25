@@ -1,0 +1,185 @@
+Label these lines:
+
+[
+ {
+  "id": "t2626",
+  "pattern": "### user story <n> - complete module content (priority: p<n>)",
+  "example": "### User Story 1 - Complete Module Content (Priority: P1)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2627",
+  "pattern": "│ ├── index.js # express entry: static serving, spa catch-all",
+  "example": "│   ├── index.js                  # Express entry: static serving, SPA catch-all",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2628",
+  "pattern": "<n>. recovery: user must investigate /specify logs, verify permissions, and re-run specification phase.",
+  "example": "3. Recovery: User must investigate /specify logs, verify permissions, and re-run specification phase.",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t2629",
+  "pattern": "#### scenario: adjust <n>d transform from popup toolbar",
+  "example": "#### Scenario: Adjust 3D transform from popup toolbar",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2630",
+  "pattern": "- reloaded config applies to future dispatch, retry scheduling, reconciliation decisions, hook",
+  "example": "- Reloaded config applies to future dispatch, retry scheduling, reconciliation decisions, hook",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2631",
+  "pattern": "### requirement: 插件菜单与权限复用 linapro 通用治理模块",
+  "example": "### Requirement: 插件菜单与权限复用 LinaPro 通用治理模块",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2632",
+  "pattern": "- **then** it logs the failure, skips that restaurant, and continues processing the remaining restaurants without aborting the whole run",
+  "example": "- **THEN** it logs the failure, skips that restaurant, and continues processing the remaining restaurants without aborting the whole run",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2633",
+  "pattern": "### fusions",
+  "example": "### Fusions",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2634",
+  "pattern": "### intent_window_not_finished",
+  "example": "### INTENT_WINDOW_NOT_FINISHED",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2635",
+  "pattern": "/cache",
+  "example": "/cache",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2636",
+  "pattern": "- q: para canais compartilhados (ex: instagram), como rotear para business units? → a: inbox central + transferência manual - conversas entram sem unit definida; vendedor transfere para a unit correta",
+  "example": "- Q: Para canais compartilhados (ex: Instagram), como rotear para Business Units? → A: Inbox central + transferência manual - conversas entram sem unit definida; vendedor transfere para a unit correta",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2637",
+  "pattern": "## schema design",
+  "example": "## Schema Design",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2638",
+  "pattern": "- **then** it calls <x> and returns the result",
+  "example": "- **THEN** it calls `github_api.execute(\"get_repository\", {\"owner\": \"torvalds\", \"repo\": \"linux\"})` and returns the result",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2639",
+  "pattern": "## output",
+  "example": "## Output",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2640",
+  "pattern": "confounder risk, selection warnings, measurement paths, assumptions.",
+  "example": "confounder risk, selection warnings, measurement paths, assumptions.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2641",
+  "pattern": "## user scenarios & testing (mandatory)",
+  "example": "## User Scenarios & Testing (mandatory)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2642",
+  "pattern": "content=content,",
+  "example": "content=content,",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2643",
+  "pattern": "// then call: runalltests()",
+  "example": "// Then call: runAllTests()",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2644",
+  "pattern": "constructor() {",
+  "example": "constructor() {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2645",
+  "pattern": "* session management via secure cookie (httponly).",
+  "example": "* Session management via secure cookie (httpOnly).",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2646",
+  "pattern": "- usage tracking",
+  "example": "- Usage tracking",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2647",
+  "pattern": "the server implementations don't have to send the responses in the order of receiveing the requests. if they receive the multiple messages, they may reply in any order.",
+  "example": "The server implementations don't have to send the responses in the order of receiveing the requests. If they receive the multiple messages, they may reply in any order.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2648",
+  "pattern": "- <x> input validation on all endpoints",
+  "example": "- [ ] Input validation on all endpoints",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2649",
+  "pattern": "- **then** se muestra la lista de inscripciones con formulario inline para inscribir",
+  "example": "- **THEN** se muestra la lista de Inscripciones con formulario inline para inscribir",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2650",
+  "pattern": "#### scenario: unsupported format",
+  "example": "#### Scenario: Unsupported format",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+Correction: my previous tool call was a mistake, so here are the labels as requested.
+
+[
+{"id":"t2626","label":"template","reason":"Generic speckit user story heading"},
+{"id":"t2627","label":"not","reason":"Directory tree code with project-specific content"},
+{"id":"t2628","label":"not","reason":"Project-specific sentence"},
+{"id":"t2629","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t2630","label":"not","reason":"Project-specific sentence"},
+{"id":"t2631","label":"not","reason":"Requirement title naming specific component"},
+{"id":"t2632","label":"not","reason":"Scenario line with project content"},
+{"id":"t2633","label":"not","reason":"Project-specific heading"},
+{"id":"t2634","label":"not","reason":"Specific error code identifier"},
+{"id":"t2635","label":"not","reason":"Specific endpoint path"},
+{"id":"t2636","label":"not","reason":"Project-specific Q&A"},
+{"id":"t2637","label":"template","reason":"Generic section heading"},
+{"id":"t2638","label":"not","reason":"Scenario line with project content"},
+{"id":"t2639","label":"template","reason":"Generic section heading"},
+{"id":"t2640","label":"not","reason":"Project-specific content"},
+{"id":"t2641","label":"template","reason":"Speckit template heading"},
+{"id":"t2642","label":"not","reason":"Code"},
+{"id":"t2643","label":"not","reason":"Code comment"},
+{"id":"t2644","label":"not","reason":"Code"},
+{"id":"t2645","label":"not","reason":"Project-specific content"},
+{"id":"t2646","label":"not","reason":"Project-specific list item"},
+{"id":"t2647","label":"not","reason":"Project-specific prose"},
+{"id":"t2648","label":"not","reason":"Project-specific checklist item"},
+{"id":"t2649","label":"not","reason":"Scenario line with project content"},
+{"id":"t2650","label":"not","reason":"Scenario title, project-specific"}
+]

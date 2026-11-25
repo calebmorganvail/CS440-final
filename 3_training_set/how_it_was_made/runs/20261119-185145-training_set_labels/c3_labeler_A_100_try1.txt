@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t701",
+  "pattern": "capacity",
+  "example": "capacity",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t702",
+  "pattern": "<x> legal-entity suffix to clean — first",
+  "example": "`'ZoomInfo Technologies LLC'` legal-entity suffix to clean — first",
+  "tool": "speckit"
+ },
+ {
+  "id": "t703",
+  "pattern": "│ └── providers/",
+  "example": "│   └── providers/",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t704",
+  "pattern": "parentspanid?: string;",
+  "example": "parentSpanId?: string;",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t705",
+  "pattern": "- **then** the system generates a random uuid v<n> and stores it in config",
+  "example": "- **THEN** the system generates a random UUID v4 and stores it in config",
+  "tool": "openspec"
+ },
+ {
+  "id": "t706",
+  "pattern": "- sm: <x> (px-<n>)",
+  "example": "- sm: `2rem` (px-8)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t707",
+  "pattern": "| icon at end of field | <x> | <x> + <x> | <x> slot |",
+  "example": "| icon at end of field         | `iconProps?: IIconProps`                              | `icon?: ShorthandValue<BoxProps>` + `iconPosition: 'end'`   | `contentAfter` slot                     |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t708",
+  "pattern": "├── ...",
+  "example": "├── ...",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t709",
+  "pattern": "- ia configurável por unit",
+  "example": "- IA configurável por unit",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t710",
+  "pattern": "- mutating commands should support <x> when practical",
+  "example": "- mutating commands should support `--dry-run` when practical",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t711",
+  "pattern": "multipart",
+  "example": "multipart",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t712",
+  "pattern": "source",
+  "example": "source",
+  "tool": "openspec"
+ },
+ {
+  "id": "t713",
+  "pattern": "- **then** the request shall be rejected with http <n>",
+  "example": "- **THEN** the request SHALL be rejected with HTTP 403",
+  "tool": "openspec"
+ },
+ {
+  "id": "t714",
+  "pattern": "pub poll_interval: u<n>, // milliseconds",
+  "example": "pub poll_interval: u64,  // milliseconds",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t715",
+  "pattern": "- **ohlcbar**: representa una vela. atributos: timestamp (utc), open, high, low, close, volume, symbol, timeframe.",
+  "example": "- **OhlcBar**: representa una vela. Atributos: timestamp (UTC), open, high, low, close, volume, symbol, timeframe.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t716",
+  "pattern": "## <n>. matter controller initialization",
+  "example": "## 3. Matter Controller Initialization",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t717",
+  "pattern": "- top sản phẩm bán chạy",
+  "example": "- Top sản phẩm bán chạy",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t718",
+  "pattern": "**response (<n> ok):**",
+  "example": "**Response (200 OK):**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t719",
+  "pattern": "<n>. 智能识别错误信息并分析根因",
+  "example": "2. 智能识别错误信息并分析根因",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t720",
+  "pattern": "- **given** the cursor is inside a bold, h<n> heading",
+  "example": "- **GIVEN** the cursor is inside a bold, H2 heading",
+  "tool": "openspec"
+ },
+ {
+  "id": "t721",
+  "pattern": "## workstreams",
+  "example": "## Workstreams",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t722",
+  "pattern": "sku: string",
+  "example": "sku: string",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t723",
+  "pattern": "## <n>. failure model and recovery strategy",
+  "example": "## 14. Failure Model and Recovery Strategy",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t724",
+  "pattern": "- **fr-<n>**: system must allow authenticated users to view only their own tasks",
+  "example": "- **FR-007**: System MUST allow authenticated users to view only their own tasks",
+  "tool": "speckit"
+ },
+ {
+  "id": "t725",
+  "pattern": "dermatologists, physicians, and retail partners. the company is part",
+  "example": "dermatologists, physicians, and retail partners. The company is part",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t701","label":"not","reason":"domain-specific bare word"},
+{"id":"t702","label":"not","reason":"project-specific content"},
+{"id":"t703","label":"not","reason":"directory tree formatting"},
+{"id":"t704","label":"not","reason":"code"},
+{"id":"t705","label":"not","reason":"scenario line with project content"},
+{"id":"t706","label":"not","reason":"project-specific design value"},
+{"id":"t707","label":"not","reason":"table row with project content"},
+{"id":"t708","label":"not","reason":"tree formatting"},
+{"id":"t709","label":"not","reason":"project-specific bullet"},
+{"id":"t710","label":"not","reason":"project-specific sentence"},
+{"id":"t711","label":"not","reason":"project-specific term"},
+{"id":"t712","label":"template","reason":"generic label"},
+{"id":"t713","label":"not","reason":"scenario line with project content"},
+{"id":"t714","label":"not","reason":"code"},
+{"id":"t715","label":"not","reason":"project-specific entity definition"},
+{"id":"t716","label":"not","reason":"heading naming specific component"},
+{"id":"t717","label":"not","reason":"project-specific content"},
+{"id":"t718","label":"template","reason":"generic response label"},
+{"id":"t719","label":"not","reason":"project-specific numbered item"},
+{"id":"t720","label":"not","reason":"scenario line with project content"},
+{"id":"t721","label":"template","reason":"generic section heading"},
+{"id":"t722","label":"not","reason":"code"},
+{"id":"t723","label":"template","reason":"generic numbered section heading"},
+{"id":"t724","label":"not","reason":"ID'd requirement item"},
+{"id":"t725","label":"not","reason":"project prose fragment"}
+]

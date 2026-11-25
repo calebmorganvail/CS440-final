@@ -1,0 +1,185 @@
+Label these lines:
+
+[
+ {
+  "id": "t1076",
+  "pattern": "- **req-df-<n>**: the system shall enforce adaptive token budgets: <n> lib ~<n> tokens, <n> libs ~<n> each, <n> libs ~<n> each, <n>-<n> libs ~<n> each, hard cap <n> total.",
+  "example": "- **REQ-DF-006**: THE SYSTEM SHALL enforce adaptive token budgets: 1 lib ~5000 tokens, 2 libs ~3000 each, 3 libs ~2500 each, 4-5 libs ~2000 each, hard cap 10000 total.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1077",
+  "pattern": "classify<x>",
+  "example": "Classify[\"Classificar tipo<br/>(auto, não usuário)\"]",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1078",
+  "pattern": "data:",
+  "example": "data:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1079",
+  "pattern": "- **sc-<n>**: users can complete all core operations (create, list, complete, update, delete) plus metadata operations (tags, priority, due dates, templates) through conversational interface",
+  "example": "- **SC-007**: Users can complete all core operations (create, list, complete, update, delete) plus metadata operations (tags, priority, due dates, templates) through conversational interface",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1080",
+  "pattern": "│ trigger: │",
+  "example": "│  Trigger:                                                                   │",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1081",
+  "pattern": "**recurring tasks**",
+  "example": "**Recurring Tasks**",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1082",
+  "pattern": "**data management:**",
+  "example": "**Data Management:**",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1083",
+  "pattern": "| field | required | rule |",
+  "example": "| Field | Required | Rule |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1084",
+  "pattern": "### records",
+  "example": "### Records",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1085",
+  "pattern": "### error categories",
+  "example": "### Error Categories",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1086",
+  "pattern": "variants:",
+  "example": "variants:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1087",
+  "pattern": "a <x> file may appear at any level of the hierarchy to record the",
+  "example": "A `log.md` file MAY appear at any level of the hierarchy to record the",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1088",
+  "pattern": "- return",
+  "example": "- return",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1089",
+  "pattern": "├── uv.lock",
+  "example": "├── uv.lock",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1090",
+  "pattern": "- **then** <x> is called exactly once",
+  "example": "- **THEN** `invalidateStaticCache()` is called exactly once",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1091",
+  "pattern": "- result caching (string values with ttl)",
+  "example": "- Result caching (string values with TTL)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1092",
+  "pattern": "- keyboard shortcuts reference",
+  "example": "- Keyboard shortcuts reference",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1093",
+  "pattern": "siete facetas de experiencia de usuario valiosa:",
+  "example": "Siete facetas de experiencia de usuario valiosa:",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1094",
+  "pattern": "steps:",
+  "example": "steps:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1095",
+  "pattern": "### public",
+  "example": "### Public",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1096",
+  "pattern": "- 圆角：<n>px",
+  "example": "- 圆角：12px",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1097",
+  "pattern": "#### error handling",
+  "example": "#### Error Handling",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1098",
+  "pattern": "- default: dark background (#<n>), white text (#ffffff)",
+  "example": "- Default: Dark background (#000000), White text (#FFFFFF)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1099",
+  "pattern": "│ ↓ │",
+  "example": "│         ↓                                               │",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1100",
+  "pattern": "claim state.",
+  "example": "claim state.",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+Correction: my previous call used the wrong tool, so no labels were returned. Here are the labels.
+
+[
+{"id":"t1076","label":"not","reason":"numbered requirement with project content"},
+{"id":"t1077","label":"not","reason":"diagram code"},
+{"id":"t1078","label":"not","reason":"code/YAML key"},
+{"id":"t1079","label":"not","reason":"ID'd project success criterion"},
+{"id":"t1080","label":"not","reason":"box-drawing formatting"},
+{"id":"t1081","label":"not","reason":"project-specific feature label"},
+{"id":"t1082","label":"template","reason":"generic section label"},
+{"id":"t1083","label":"template","reason":"generic table header"},
+{"id":"t1084","label":"not","reason":"domain-specific heading"},
+{"id":"t1085","label":"template","reason":"generic section heading"},
+{"id":"t1086","label":"template","reason":"generic label"},
+{"id":"t1087","label":"not","reason":"project-specific sentence"},
+{"id":"t1088","label":"not","reason":"fragment of project content"},
+{"id":"t1089","label":"not","reason":"file tree line"},
+{"id":"t1090","label":"not","reason":"scenario line with specific code"},
+{"id":"t1091","label":"not","reason":"project feature item"},
+{"id":"t1092","label":"not","reason":"project feature item"},
+{"id":"t1093","label":"not","reason":"project-written sentence"},
+{"id":"t1094","label":"template","reason":"generic label"},
+{"id":"t1095","label":"not","reason":"ambiguous, project-specific heading"},
+{"id":"t1096","label":"not","reason":"project design value"},
+{"id":"t1097","label":"template","reason":"generic section heading"},
+{"id":"t1098","label":"not","reason":"project design content"},
+{"id":"t1099","label":"not","reason":"diagram formatting"},
+{"id":"t1100","label":"not","reason":"project sentence fragment"}
+]

@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t1826",
+  "pattern": "- default for <x>: <x>",
+  "example": "- Default for `tracker.kind == \"linear\"`: `https://api.linear.app/graphql`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1827",
+  "pattern": "&forecast_days=<n>",
+  "example": "&forecast_days=1",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1828",
+  "pattern": "this crate provides encoding/decoding helpers for transports that require explicit framing:",
+  "example": "This crate provides encoding/decoding helpers for transports that require explicit framing:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1829",
+  "pattern": "dot = \"dot\"",
+  "example": "DOT = \"DOT\"",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1830",
+  "pattern": "parse this text as expected, since the code block's indentation is measured",
+  "example": "parse this text as expected, since the code block's indentation is measured",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1831",
+  "pattern": "#### scenario: 解密失敗",
+  "example": "#### Scenario: 解密失敗",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1832",
+  "pattern": "both statements affect only the innermost lexically enclosing loop.",
+  "example": "Both statements affect only the innermost lexically enclosing loop.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1833",
+  "pattern": "| <n> | jenkins | https://www.jenkins.io/ | automation server |",
+  "example": "| 251 | Jenkins | https://www.jenkins.io/ | Automation server |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1834",
+  "pattern": "# feature specification: plataforma de inversiones con ia",
+  "example": "# Feature Specification: Plataforma de Inversiones con IA",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1835",
+  "pattern": "given change a links to change b and b links back to a",
+  "example": "Given change A links to change B and B links back to A",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1836",
+  "pattern": "from: order_lines",
+  "example": "from: order_lines",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1837",
+  "pattern": "### inbound webhook listeners",
+  "example": "### Inbound Webhook Listeners",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1838",
+  "pattern": "- bits <n>-<n> are unused and must be <n>. (<x>)",
+  "example": "- Bits 11-15 are unused and must be 0. (`|********|00000***|`)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1839",
+  "pattern": "### requirement: real-time updates",
+  "example": "### Requirement: Real-time Updates",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1840",
+  "pattern": "examples; and pointers to the capability/api reference. documentation shall stay truthful to the",
+  "example": "examples; and pointers to the capability/API reference. Documentation SHALL stay truthful to the",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1841",
+  "pattern": "mail",
+  "example": "Mail",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1842",
+  "pattern": "### what exists today",
+  "example": "### What exists today",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1843",
+  "pattern": "- ユーザー名",
+  "example": "- ユーザー名",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1844",
+  "pattern": "| route | description |",
+  "example": "| Route | Description |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1845",
+  "pattern": "| 변수 | 기본값 | 설명 |",
+  "example": "| 변수 | 기본값 | 설명 |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1846",
+  "pattern": "- uses <x>.",
+  "example": "- Uses `MusicKit.ApplicationMusicPlayer.shared`.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1847",
+  "pattern": "#### scenario: duplicado por constraint unique",
+  "example": "#### Scenario: Duplicado por constraint unique",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1848",
+  "pattern": "\"time\": \"<n>-<n>-<n>\",",
+  "example": "\"time\": \"2024-01-01\",",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1849",
+  "pattern": "(none — see decisions.)",
+  "example": "(none — see Decisions.)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1850",
+  "pattern": "baseline one-line list alignment, padding, and size measurements",
+  "example": "Baseline one-line list alignment, padding, and size measurements",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1826","label":"not","reason":"project-specific default value with code"},{"id":"t1827","label":"not","reason":"URL query parameter fragment, code-like"},{"id":"t1828","label":"not","reason":"project-specific sentence about a crate"},{"id":"t1829","label":"not","reason":"code"},{"id":"t1830","label":"not","reason":"project-specific prose sentence"},{"id":"t1831","label":"not","reason":"scenario title with specific content"},{"id":"t1832","label":"not","reason":"project-specific prose sentence"},{"id":"t1833","label":"not","reason":"table row with project data"},{"id":"t1834","label":"not","reason":"title naming a specific project"},{"id":"t1835","label":"not","reason":"scenario line with project content"},{"id":"t1836","label":"not","reason":"code/config line"},{"id":"t1837","label":"not","reason":"heading naming specific component"},{"id":"t1838","label":"not","reason":"project-specific bit layout statement"},{"id":"t1839","label":"not","reason":"requirement title is project content"},{"id":"t1840","label":"not","reason":"project-specific requirement sentence"},{"id":"t1841","label":"not","reason":"single word, project-specific content"},{"id":"t1842","label":"template","reason":"generic section heading"},{"id":"t1843","label":"not","reason":"project-specific list item (username)"},{"id":"t1844","label":"template","reason":"generic table header row"},{"id":"t1845","label":"template","reason":"generic table header: variable, default, description"},{"id":"t1846","label":"not","reason":"project-specific sentence with code"},{"id":"t1847","label":"not","reason":"scenario title with specific content"},{"id":"t1848","label":"not","reason":"JSON code line"},{"id":"t1849","label":"template","reason":"generic placeholder 'none' line"},{"id":"t1850","label":"not","reason":"project-specific list item"}]

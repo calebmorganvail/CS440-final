@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1151",
+  "pattern": "as a user, i want clear feedback when my profile update succeeds or fails, so i know whether to try again or if my changes are saved.",
+  "example": "As a user, I want clear feedback when my profile update succeeds or fails, so I know whether to try again or if my changes are saved.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1152",
+  "pattern": "# observability",
+  "example": "# Observability",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1153",
+  "pattern": "| phase | status |",
+  "example": "| Phase | Status |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1154",
+  "pattern": "#### scenario: successful token refresh",
+  "example": "#### Scenario: Successful token refresh",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1155",
+  "pattern": "#### scenario: move selection",
+  "example": "#### Scenario: Move selection",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1156",
+  "pattern": "acceptance criteria:",
+  "example": "Acceptance criteria:",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1157",
+  "pattern": "\"caption\": {",
+  "example": "\"caption\": {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1158",
+  "pattern": "└── guides/ # thinking guides (cross-package)",
+  "example": "└── guides/                     # Thinking guides (cross-package)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1159",
+  "pattern": "- scrollable message area",
+  "example": "- Scrollable message area",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1160",
+  "pattern": "- <x>: postgresql connection string",
+  "example": "- `DATABASE_URL`: PostgreSQL connection string",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1161",
+  "pattern": "jwt_expiration_hours: int = <n> # <n> days",
+  "example": "JWT_EXPIRATION_HOURS: int = 168  # 7 days",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1162",
+  "pattern": "- name: deploy to cloudflare workers",
+  "example": "- name: Deploy to Cloudflare Workers",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1163",
+  "pattern": "- help text for the supported commands describing <x> consistently.",
+  "example": "- Help text for the supported commands describing `--store` consistently.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1164",
+  "pattern": "divergence.",
+  "example": "divergence.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1165",
+  "pattern": "by tom preston-werner, pradyun gedam, et al.",
+  "example": "By Tom Preston-Werner, Pradyun Gedam, et al.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1166",
+  "pattern": "longitude: number;",
+  "example": "longitude: number;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1167",
+  "pattern": "(* comments *)",
+  "example": "(* Comments *)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1168",
+  "pattern": "search the meta ad library using a keyword as input, with an optional country code filter to limit results geographically. country codes use iso <n>-<n> alpha-<n> format (e.g., us, gb, de).",
+  "example": "Search the Meta Ad Library using a keyword as input, with an optional country code filter to limit results geographically. Country codes use ISO 3166-1 alpha-2 format (e.g., US, GB, DE).",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1169",
+  "pattern": "### sync engine",
+  "example": "### Sync Engine",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1170",
+  "pattern": "├── main.swift",
+  "example": "├── main.swift",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1171",
+  "pattern": "| 결정 | 이유 |",
+  "example": "| 결정 | 이유 |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1172",
+  "pattern": "<x> by default.",
+  "example": "`.cartograph/docs/DEPENDENCIES.md` by default.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1173",
+  "pattern": "**why this priority**: gdpr requires that consent be as easy to withdraw as it is to give. users must have ongoing access to their preferences.",
+  "example": "**Why this priority**: GDPR requires that consent be as easy to withdraw as it is to give. Users must have ongoing access to their preferences.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1174",
+  "pattern": "- validate presence of secrets without printing them.",
+  "example": "- Validate presence of secrets without printing them.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1175",
+  "pattern": "\"stock_quantity\": <n>,",
+  "example": "\"stock_quantity\": 10,",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1151","label":"not","reason":"project-specific user story sentence"},
+{"id":"t1152","label":"template","reason":"generic section heading"},
+{"id":"t1153","label":"template","reason":"generic table header"},
+{"id":"t1154","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1155","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1156","label":"template","reason":"generic label"},
+{"id":"t1157","label":"not","reason":"code/JSON"},
+{"id":"t1158","label":"not","reason":"directory tree formatting with project content"},
+{"id":"t1159","label":"not","reason":"project-specific bullet"},
+{"id":"t1160","label":"not","reason":"specific technology and config variable"},
+{"id":"t1161","label":"not","reason":"code"},
+{"id":"t1162","label":"not","reason":"specific technology step, code/YAML"},
+{"id":"t1163","label":"not","reason":"project-specific sentence"},
+{"id":"t1164","label":"not","reason":"sentence fragment, project content"},
+{"id":"t1165","label":"not","reason":"author attribution, project content"},
+{"id":"t1166","label":"not","reason":"code"},
+{"id":"t1167","label":"not","reason":"grammar/code syntax"},
+{"id":"t1168","label":"not","reason":"project-specific sentence"},
+{"id":"t1169","label":"not","reason":"names a specific component"},
+{"id":"t1170","label":"not","reason":"file tree entry"},
+{"id":"t1171","label":"template","reason":"generic table header (decision, reason)"},
+{"id":"t1172","label":"not","reason":"mostly hidden content, project-specific"},
+{"id":"t1173","label":"not","reason":"filled-in project-specific rationale"},
+{"id":"t1174","label":"not","reason":"project-specific sentence"},
+{"id":"t1175","label":"not","reason":"JSON code"}]

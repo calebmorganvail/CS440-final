@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2026",
+  "pattern": "<n>. **given** any da authorization decision (allow or deny), **when** it occurs, **then** an entry appears in the <x> mongo collection.",
+  "example": "5. **Given** any DA authorization decision (allow or deny), **When** it occurs, **Then** an entry appears in the `authz_decisions` Mongo collection.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2027",
+  "pattern": "- <x> — run tests",
+  "example": "- `iris test` — run tests",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t2028",
+  "pattern": "c --> e",
+  "example": "C --> E",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2029",
+  "pattern": "- requires an official whatsapp channel (not testing channels).",
+  "example": "- Requires an official WhatsApp channel (not testing channels).",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2030",
+  "pattern": "#### scenario: build succeeds",
+  "example": "#### Scenario: Build succeeds",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2031",
+  "pattern": "### requirement: 性能优化",
+  "example": "### Requirement: 性能优化",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2032",
+  "pattern": "to add a custom action, the <x> callback is used.",
+  "example": "To add a custom action, the `onAction: (event: ListItemActionEvent => void)` callback is used.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2033",
+  "pattern": "#### scenario: determinism",
+  "example": "#### Scenario: Determinism",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2034",
+  "pattern": "sb<x>:::core",
+  "example": "SB[\"SequentialBuilder\"]:::core",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2035",
+  "pattern": "- commands: <x>, <x>, <x>, <x>.",
+  "example": "- Commands: `detect_installations`, `start_instance`, `stop_instance`, `get_instance_status`.",
+  "tool": "conductor"
+ },
+ {
+  "id": "t2036",
+  "pattern": "## architecture dependencies",
+  "example": "## Architecture Dependencies",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2037",
+  "pattern": "- <x> — <x> — tracks which family each user owns (max <n>)",
+  "example": "- `userOwnedFamily` — `Map<Principal, Nat>` — tracks which family each user owns (max 1)",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2038",
+  "pattern": "resolve();",
+  "example": "resolve();",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2039",
+  "pattern": "<n>. run <x> → add note → verify note appears",
+  "example": "5. Run `pd_incident_note` → add note → verify note appears",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2040",
+  "pattern": "const u<n> = math.random();",
+  "example": "const u1 = Math.random();",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2041",
+  "pattern": "# about-page specification",
+  "example": "# about-page Specification",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2042",
+  "pattern": "#### scenario: interface contract enforcement",
+  "example": "#### Scenario: Interface contract enforcement",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2043",
+  "pattern": "|---------|-------|---------------|",
+  "example": "|---------|-------|---------------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2044",
+  "pattern": "- **then** los tests que usan <x> siguen pasando",
+  "example": "- **THEN** los tests que usan `page.getByRole(...)` siguen pasando",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2045",
+  "pattern": "- +",
+  "example": "-    +",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2046",
+  "pattern": "│ })",
+  "example": "│     })",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2047",
+  "pattern": "- **when** 用户传入 <x>",
+  "example": "- **WHEN** 用户传入 `DiscourseEncoding`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2048",
+  "pattern": "- status badges: colored pills with variant-specific backgrounds",
+  "example": "- Status badges: Colored pills with variant-specific backgrounds",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2049",
+  "pattern": "- configuration integration",
+  "example": "- Configuration integration",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2050",
+  "pattern": "'title': 'system monitoring',",
+  "example": "'title': 'System Monitoring',",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2026","label":"not","reason":"Scenario line with project-specific content"},
+{"id":"t2027","label":"not","reason":"Project-specific command description"},
+{"id":"t2028","label":"not","reason":"Diagram code"},
+{"id":"t2029","label":"not","reason":"Project-specific sentence"},
+{"id":"t2030","label":"not","reason":"Specific scenario title"},
+{"id":"t2031","label":"not","reason":"Requirement title, project-specific"},
+{"id":"t2032","label":"not","reason":"Project-specific sentence with code"},
+{"id":"t2033","label":"not","reason":"Specific scenario title"},
+{"id":"t2034","label":"not","reason":"Diagram code"},
+{"id":"t2035","label":"not","reason":"Project-specific commands list"},
+{"id":"t2036","label":"template","reason":"Generic section heading"},
+{"id":"t2037","label":"not","reason":"Project-specific data description"},
+{"id":"t2038","label":"not","reason":"Code"},
+{"id":"t2039","label":"not","reason":"Project-specific test step"},
+{"id":"t2040","label":"not","reason":"Code"},
+{"id":"t2041","label":"not","reason":"Heading naming specific component"},
+{"id":"t2042","label":"not","reason":"Specific scenario title"},
+{"id":"t2043","label":"not","reason":"Table formatting only"},
+{"id":"t2044","label":"not","reason":"Scenario line with project content"},
+{"id":"t2045","label":"not","reason":"Formatting, no real words"},
+{"id":"t2046","label":"not","reason":"Formatting/code fragment"},
+{"id":"t2047","label":"not","reason":"Scenario line with project content"},
+{"id":"t2048","label":"not","reason":"Project-specific UI content"},
+{"id":"t2049","label":"not","reason":"Project-specific item"},
+{"id":"t2050","label":"not","reason":"Code"}]

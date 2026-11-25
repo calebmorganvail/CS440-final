@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t476",
+  "pattern": "│ ├─ main.tsx",
+  "example": "│  ├─ main.tsx",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t477",
+  "pattern": "### requirement: sidebar navigation",
+  "example": "### Requirement: Sidebar navigation",
+  "tool": "openspec"
+ },
+ {
+  "id": "t478",
+  "pattern": "### requirement: exercise completion updates entrega state",
+  "example": "### Requirement: Exercise completion updates entrega state",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t479",
+  "pattern": "<x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>",
+  "example": "`file_not_found`, `path_conflict`, `path_required`, `invalid_path`, `invalid_frontmatter`, `validation_failed`, `permission_denied`, `concurrent_modification`, `path_traversal`, `rename_ref_update_failed`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t480",
+  "pattern": "a pressed <x> changes styling to communicate that the user is currently pressing it.",
+  "example": "A pressed `Button` changes styling to communicate that the user is currently pressing it.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t481",
+  "pattern": "#### scenario: send message with empty content",
+  "example": "#### Scenario: Send message with empty content",
+  "tool": "openspec"
+ },
+ {
+  "id": "t482",
+  "pattern": "## layout & structure",
+  "example": "## Layout & Structure",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t483",
+  "pattern": "| target_countries | list | <x> | target countries of the item (first entry used) | <x> | required | — | use iso <n>-<n> alpha-<n> codes |",
+  "example": "| target_countries | List              | `US`                         | Target countries of the item (first entry used) | `US`                                        | Required    | —            | Use ISO 3166-1 alpha-2 codes         |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t484",
+  "pattern": "<x> projets",
+  "example": "[📁] Projets",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t485",
+  "pattern": "### requirement: performance",
+  "example": "### Requirement: Performance",
+  "tool": "openspec"
+ },
+ {
+  "id": "t486",
+  "pattern": "internals.",
+  "example": "internals.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t487",
+  "pattern": "| | '---------- tail type",
+  "example": "|  |  '---------- tail type",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t488",
+  "pattern": "## verification contract",
+  "example": "## Verification contract",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t489",
+  "pattern": "- admin/role gating of destructive actions; everyone who can sign in can vacuum/reset.",
+  "example": "- Admin/role gating of destructive actions; everyone who can sign in can VACUUM/Reset.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t490",
+  "pattern": "#### scenario: apply changes",
+  "example": "#### Scenario: Apply changes",
+  "tool": "openspec"
+ },
+ {
+  "id": "t491",
+  "pattern": "def sample_config():",
+  "example": "def sample_config():",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t492",
+  "pattern": "| <x> | scene → dom | <x> | update button icon/label |",
+  "example": "| `daynight:changed`   | Scene → DOM | `isNight`                  | Update button icon/label      |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t493",
+  "pattern": "| first_name | string | not null | customer first name |",
+  "example": "| first_name | string | NOT NULL | Customer first name |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t494",
+  "pattern": "## <n>. serialization",
+  "example": "## 11. Serialization",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t495",
+  "pattern": "(<x>):",
+  "example": "(`r2-specifications/specs/r2-core/R2-TRUST.md`):",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t496",
+  "pattern": "migrate.py -- migration tool template (<n> lines)",
+  "example": "migrate.py        -- Migration tool template (93 lines)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t497",
+  "pattern": ") * <n>",
+  "example": ") * 100",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t498",
+  "pattern": "layout:",
+  "example": "Layout:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t499",
+  "pattern": "- **then** each character encodes to <n> (edge case for single-node tree)",
+  "example": "- **THEN** each character encodes to 0 (edge case for single-node tree)",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t500",
+  "pattern": "#### scenario: unsupported file is rejected",
+  "example": "#### Scenario: Unsupported file is rejected",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t476","label":"not","reason":"file tree formatting"},{"id":"t477","label":"not","reason":"requirement title, rule 6"},{"id":"t478","label":"not","reason":"specific requirement title"},{"id":"t479","label":"not","reason":"list of project-specific codes"},{"id":"t480","label":"not","reason":"project-specific sentence about Button"},{"id":"t481","label":"not","reason":"scenario title, rule 6"},{"id":"t482","label":"template","reason":"generic section heading"},{"id":"t483","label":"not","reason":"project-specific table row"},{"id":"t484","label":"not","reason":"project-specific folder label"},{"id":"t485","label":"template","reason":"generic requirement heading 'Performance'"},{"id":"t486","label":"not","reason":"sentence fragment of project content"},{"id":"t487","label":"not","reason":"ASCII diagram formatting"},{"id":"t488","label":"template","reason":"generic section heading"},{"id":"t489","label":"not","reason":"project-specific sentence"},{"id":"t490","label":"not","reason":"scenario title, rule 6"},{"id":"t491","label":"not","reason":"code"},{"id":"t492","label":"not","reason":"project-specific table row"},{"id":"t493","label":"not","reason":"project-specific table row"},{"id":"t494","label":"template","reason":"generic numbered section heading"},{"id":"t495","label":"not","reason":"mostly hidden path content"},{"id":"t496","label":"not","reason":"project-specific file listing"},{"id":"t497","label":"not","reason":"code"},{"id":"t498","label":"template","reason":"generic label"},{"id":"t499","label":"not","reason":"scenario line with project content"},{"id":"t500","label":"not","reason":"scenario title, rule 6"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t876",
+  "pattern": "as a developer, i want to learn about high-fidelity rendering and human-robot interaction in unity so that i can create immersive environments for testing social robotics scenarios.",
+  "example": "As a developer, I want to learn about high-fidelity rendering and human-robot interaction in Unity so that I can create immersive environments for testing social robotics scenarios.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t877",
+  "pattern": "from typing import list, optional, union",
+  "example": "from typing import List, Optional, Union",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t878",
+  "pattern": "- **sc-<n>**: system must make fewer than <n> github api calls total to stay well under rate limits (<n> requests/hour unauthenticated)",
+  "example": "- **SC-008**: System must make fewer than 50 GitHub API calls total to stay well under rate limits (60 requests/hour unauthenticated)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t879",
+  "pattern": "## <n>. target platform",
+  "example": "## 2. Target Platform",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t880",
+  "pattern": "### requirement: accessibility compliance",
+  "example": "### Requirement: Accessibility Compliance",
+  "tool": "openspec"
+ },
+ {
+  "id": "t881",
+  "pattern": "- actor/reason 枚举、快照不可变性、回滚语义由 owner 固定",
+  "example": "- actor/reason 枚举、快照不可变性、回滚语义由 Owner 固定",
+  "tool": "openspec"
+ },
+ {
+  "id": "t882",
+  "pattern": "| <x> | include bundle metadata in output (for bundled format) |",
+  "example": "| `--include-metadata` | Include bundle metadata in output (for bundled format) |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t883",
+  "pattern": "that language. in particular, its data types and syntax for",
+  "example": "that language.  In particular, its data types and syntax for",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t884",
+  "pattern": "// etc",
+  "example": "// etc",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t885",
+  "pattern": "- build a co-occurrence matrix: for each commit, increment the co-change count for every pair of modules modified in that commit",
+  "example": "- Build a co-occurrence matrix: for each commit, increment the co-change count for every pair of modules modified in that commit",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t886",
+  "pattern": "| element | light mode | dark mode |",
+  "example": "| Element | Light Mode | Dark Mode |",
+  "tool": "openspec"
+ },
+ {
+  "id": "t887",
+  "pattern": "- **fr-<n>**: system must provide \"resend verification email\" button on the gate screen",
+  "example": "- **FR-003**: System MUST provide \"Resend Verification Email\" button on the gate screen",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t888",
+  "pattern": "|<x>|scratchpad l<n> size in bytes|<x>|",
+  "example": "|`RANDOMX_SCRATCHPAD_L1`|Scratchpad L1 size in bytes|`16384`|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t889",
+  "pattern": "max-width: <n>px;",
+  "example": "max-width: 1200px;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t890",
+  "pattern": "eventbus->>salesservice: 注文処理通知",
+  "example": "EventBus->>SalesService: 注文処理通知",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t891",
+  "pattern": "- **then** the perfectdraft glass icon shall be displayed",
+  "example": "- **THEN** the PerfectDraft glass icon SHALL be displayed",
+  "tool": "openspec"
+ },
+ {
+  "id": "t892",
+  "pattern": "\"shape\": \"sha<n>:bbb\",",
+  "example": "\"shape\": \"sha256:bbb\",",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t893",
+  "pattern": "**규칙:**",
+  "example": "**규칙:**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t894",
+  "pattern": "<x> requires between one and three integer arguments.",
+  "example": "`range` requires between one and three integer arguments.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t895",
+  "pattern": "- hook redaction (pii) parity with brabble — placeholder boolean, no implementation yet.",
+  "example": "- Hook redaction (PII) parity with brabble — placeholder boolean, no implementation yet.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t896",
+  "pattern": "├── perception/",
+  "example": "├── perception/",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t897",
+  "pattern": "- **fr-<n>**: system must verify jwt tokens on all protected api endpoints",
+  "example": "- **FR-005**: System MUST verify JWT tokens on all protected API endpoints",
+  "tool": "speckit"
+ },
+ {
+  "id": "t898",
+  "pattern": "- success confirmation clearly visible",
+  "example": "- Success confirmation clearly visible",
+  "tool": "speckit"
+ },
+ {
+  "id": "t899",
+  "pattern": "### memory",
+  "example": "### Memory",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t900",
+  "pattern": "value text",
+  "example": "value TEXT",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t876","label":"not","reason":"project-specific user story"},
+{"id":"t877","label":"not","reason":"code import"},
+{"id":"t878","label":"not","reason":"ID'd requirement item with project content"},
+{"id":"t879","label":"template","reason":"generic numbered section heading"},
+{"id":"t880","label":"not","reason":"requirement title item"},
+{"id":"t881","label":"not","reason":"project-specific content"},
+{"id":"t882","label":"not","reason":"table row with project-specific option"},
+{"id":"t883","label":"not","reason":"project prose fragment"},
+{"id":"t884","label":"not","reason":"code comment"},
+{"id":"t885","label":"not","reason":"project-specific algorithm step"},
+{"id":"t886","label":"not","reason":"table header specific to project content"},
+{"id":"t887","label":"not","reason":"ID'd requirement item"},
+{"id":"t888","label":"not","reason":"table row with project constant"},
+{"id":"t889","label":"not","reason":"CSS code"},
+{"id":"t890","label":"not","reason":"diagram code"},
+{"id":"t891","label":"not","reason":"scenario line, project content"},
+{"id":"t892","label":"not","reason":"JSON code"},
+{"id":"t893","label":"template","reason":"generic label 'Rules' in Korean"},
+{"id":"t894","label":"not","reason":"project-specific sentence"},
+{"id":"t895","label":"not","reason":"project-specific content"},
+{"id":"t896","label":"not","reason":"directory tree formatting"},
+{"id":"t897","label":"not","reason":"ID'd requirement item"},
+{"id":"t898","label":"not","reason":"project-specific bullet"},
+{"id":"t899","label":"not","reason":"names a specific component"},
+{"id":"t900","label":"not","reason":"code/data type fragment"}]

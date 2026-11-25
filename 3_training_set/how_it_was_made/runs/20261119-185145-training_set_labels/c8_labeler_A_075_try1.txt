@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1676",
+  "pattern": "- voice input via web speech api",
+  "example": "- Voice input via Web Speech API",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1677",
+  "pattern": "| goal clarity | <n>.<n> | <n>.<n> | ✓ | |",
+  "example": "| Goal Clarity       | 0.90  | 0.75 | ✓      |                                |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1678",
+  "pattern": "### user",
+  "example": "### User",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1679",
+  "pattern": "- task type",
+  "example": "- Task type",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1680",
+  "pattern": "### requirement: configuration via environment variables",
+  "example": "### Requirement: Configuration via environment variables",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1681",
+  "pattern": "(constitution principle iv).",
+  "example": "(Constitution Principle IV).",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1682",
+  "pattern": "f(-<n>) # returns <n> without printing",
+  "example": "f(-1)           # returns 1 without printing",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1683",
+  "pattern": "- **snapshot exceeds the gist size limit** (github caps individual files",
+  "example": "- **Snapshot exceeds the gist size limit** (GitHub caps individual files",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1684",
+  "pattern": "- append to <x>",
+  "example": "- Append to `.orc-state/notifications.log`",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1685",
+  "pattern": "next_public_convex_url=",
+  "example": "NEXT_PUBLIC_CONVEX_URL=",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1686",
+  "pattern": "- **when** <x> is invoked without <x>",
+  "example": "- **WHEN** `python -m trec_biogen.eval.metrics --submission <s>` is invoked without `--qrels-pool`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1687",
+  "pattern": "- block pointers are stored in <n> bits, with the special value <x>",
+  "example": "- Block pointers are stored in 32 bits, with the special value `0xffffffff`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1688",
+  "pattern": "│ ├── icon.png",
+  "example": "│   ├── icon.png",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1689",
+  "pattern": "- migrating code from archived repos into active repos (separate spec)",
+  "example": "- Migrating code from archived repos into active repos (separate spec)",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1690",
+  "pattern": "├── orders.md",
+  "example": "├── orders.md",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1691",
+  "pattern": "- **when** the user clicks \"delete\" on a comment's overflow menu",
+  "example": "- **WHEN** the user clicks \"Delete\" on a comment's overflow menu",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1692",
+  "pattern": "## criterios de aceite",
+  "example": "## Criterios de aceite",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1693",
+  "pattern": "## i. mục tiêu",
+  "example": "## I. MỤC TIÊU",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1694",
+  "pattern": "nationalid?: string; // hashed client-side before storage",
+  "example": "nationalId?: string;           // hashed client-side before storage",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1695",
+  "pattern": "blog",
+  "example": "BLOG",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1696",
+  "pattern": "<form>",
+  "example": "<Form>",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1697",
+  "pattern": "#### scenario: limit capped at <n>",
+  "example": "#### Scenario: Limit capped at 100",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1698",
+  "pattern": "<n>. expand reviewer approval volume only after the reports are useful and",
+  "example": "5. Expand reviewer approval volume only after the reports are useful and",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1699",
+  "pattern": "| <n> | deployment in progress | wait for current deploy |",
+  "example": "| 409  | Deployment in progress | Wait for current deploy       |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1700",
+  "pattern": "- **then** subscribers shall be notified of the new zoom level",
+  "example": "- **THEN** subscribers SHALL be notified of the new zoom level",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1676","label":"not","reason":"project-specific feature mention"},
+{"id":"t1677","label":"not","reason":"table row with project data"},
+{"id":"t1678","label":"template","reason":"generic heading"},
+{"id":"t1679","label":"not","reason":"project-specific list item"},
+{"id":"t1680","label":"not","reason":"requirement title, rule 6"},
+{"id":"t1681","label":"not","reason":"project-specific sentence fragment"},
+{"id":"t1682","label":"not","reason":"code"},
+{"id":"t1683","label":"not","reason":"project-specific content"},
+{"id":"t1684","label":"not","reason":"project-specific action"},
+{"id":"t1685","label":"not","reason":"code/env variable"},
+{"id":"t1686","label":"not","reason":"scenario line"},
+{"id":"t1687","label":"not","reason":"project-specific content"},
+{"id":"t1688","label":"not","reason":"tree formatting with filename"},
+{"id":"t1689","label":"not","reason":"project-specific out-of-scope item"},
+{"id":"t1690","label":"not","reason":"tree formatting with filename"},
+{"id":"t1691","label":"not","reason":"scenario line"},
+{"id":"t1692","label":"template","reason":"generic heading (acceptance criteria)"},
+{"id":"t1693","label":"template","reason":"generic heading (objectives)"},
+{"id":"t1694","label":"not","reason":"code"},
+{"id":"t1695","label":"not","reason":"project-specific single word"},
+{"id":"t1696","label":"not","reason":"code"},
+{"id":"t1697","label":"not","reason":"scenario title"},
+{"id":"t1698","label":"not","reason":"project-specific sentence"},
+{"id":"t1699","label":"not","reason":"table row with project data"},
+{"id":"t1700","label":"not","reason":"scenario line"}]

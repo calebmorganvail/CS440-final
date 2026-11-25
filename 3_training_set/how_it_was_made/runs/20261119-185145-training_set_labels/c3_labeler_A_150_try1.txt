@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t751",
+  "pattern": "agentconfig: {",
+  "example": "agentConfig: {",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t752",
+  "pattern": "\"system_prompt\": null,",
+  "example": "\"system_prompt\": null,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t753",
+  "pattern": "### in scope",
+  "example": "### In Scope",
+  "tool": "opencode"
+ },
+ {
+  "id": "t754",
+  "pattern": "- check all <x> targets resolve to existing document nodes",
+  "example": "- Check all [:REFERENCES_EXTERNAL] targets resolve to existing Document nodes",
+  "tool": "openspec"
+ },
+ {
+  "id": "t755",
+  "pattern": "├─ <x> factory function unit tests pass",
+  "example": "├─ [ ] Factory function unit tests pass",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t756",
+  "pattern": "#### scenario: signed build",
+  "example": "#### Scenario: Signed Build",
+  "tool": "openspec"
+ },
+ {
+  "id": "t757",
+  "pattern": "#### scenario: 语言持久化",
+  "example": "#### Scenario: 语言持久化",
+  "tool": "openspec"
+ },
+ {
+  "id": "t758",
+  "pattern": "- plugin/extension system",
+  "example": "- Plugin/extension system",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t759",
+  "pattern": "========================= <n> passed in x.xxs =========================",
+  "example": "========================= 8 passed in X.XXs =========================",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t760",
+  "pattern": "- **and** blazor components can inject it via <x>",
+  "example": "- **AND** Blazor components can inject it via `@inject SpeechSynthesis SpeechSynthesis`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t761",
+  "pattern": "### user story <n> - upload & display images (priority: p<n>)",
+  "example": "### User Story 3 - Upload & Display Images (Priority: P1)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t762",
+  "pattern": "**feature id:** <n>",
+  "example": "**Feature ID:** 001",
+  "tool": "speckit"
+ },
+ {
+  "id": "t763",
+  "pattern": "llm의 컨텍스트 윈도우(<n>k 토큰 등)는 행렬 크기에 묶인 물리적 제한이다.",
+  "example": "LLM의 컨텍스트 윈도우(128K 토큰 등)는 행렬 크기에 묶인 물리적 제한이다.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t764",
+  "pattern": "<label htmlfor=\"selectid\">choose an animal</label>",
+  "example": "<label htmlFor=\"selectID\">Choose an animal</label>",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t765",
+  "pattern": "- incident commander",
+  "example": "- Incident Commander",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t766",
+  "pattern": "due date: <n>-<n>-<n>",
+  "example": "Due Date: 2025-06-02",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t767",
+  "pattern": "tokens_out: int = <n>",
+  "example": "tokens_out: int = 0",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t768",
+  "pattern": "* <x> is now optional to support inheritance",
+  "example": "* `snapshot_id` is now optional to support inheritance",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t769",
+  "pattern": "### deel engage events",
+  "example": "### Deel Engage Events",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t770",
+  "pattern": "\"code\": \"invalid_credentials\",",
+  "example": "\"code\": \"INVALID_CREDENTIALS\",",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t771",
+  "pattern": "- **when** <x> is called with valid credentials",
+  "example": "- **WHEN** `login()` is called with valid credentials",
+  "tool": "openspec"
+ },
+ {
+  "id": "t772",
+  "pattern": "|-------|-----------|-----------|",
+  "example": "|-------|-----------|-----------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t773",
+  "pattern": "<n>. create a new log_collector. <x> is defined in",
+  "example": "3. Create a new log_collector.  `LogCollector` is defined in",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t774",
+  "pattern": "│ │ └── db/migration/",
+  "example": "│   │       └── db/migration/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t775",
+  "pattern": "- shell completions",
+  "example": "- Shell completions",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t751","label":"not","reason":"code"},
+{"id":"t752","label":"not","reason":"JSON code"},
+{"id":"t753","label":"template","reason":"generic section heading"},
+{"id":"t754","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t755","label":"not","reason":"project-specific checklist item in tree formatting"},
+{"id":"t756","label":"not","reason":"scenario title, project-specific"},
+{"id":"t757","label":"not","reason":"scenario title, project-specific"},
+{"id":"t758","label":"not","reason":"project-specific list item"},
+{"id":"t759","label":"not","reason":"test output"},
+{"id":"t760","label":"not","reason":"scenario line with project content"},
+{"id":"t761","label":"not","reason":"numbered user story with project title"},
+{"id":"t762","label":"template","reason":"field label with filled-in value"},
+{"id":"t763","label":"not","reason":"project-specific sentence"},
+{"id":"t764","label":"not","reason":"code"},
+{"id":"t765","label":"not","reason":"project-specific list item"},
+{"id":"t766","label":"template","reason":"field label with filled-in value"},
+{"id":"t767","label":"not","reason":"code"},
+{"id":"t768","label":"not","reason":"project-specific sentence"},
+{"id":"t769","label":"not","reason":"heading naming specific product"},
+{"id":"t770","label":"not","reason":"JSON code"},
+{"id":"t771","label":"not","reason":"scenario line with project content"},
+{"id":"t772","label":"not","reason":"table formatting"},
+{"id":"t773","label":"not","reason":"project-specific instruction"},
+{"id":"t774","label":"not","reason":"tree formatting/path"},
+{"id":"t775","label":"not","reason":"project-specific list item"}]

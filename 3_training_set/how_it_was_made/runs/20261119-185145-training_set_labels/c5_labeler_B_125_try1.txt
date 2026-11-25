@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1126",
+  "pattern": "### <n>.<n> modules",
+  "example": "### 7.1 Modules",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1127",
+  "pattern": "**response**: <x> or <x>",
+  "example": "**Response**: `{ devices: Device[] }` or `{ device: Device }`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1128",
+  "pattern": "- simple command-line interface",
+  "example": "- Simple command-line interface",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1129",
+  "pattern": "- test: <x>",
+  "example": "- Test: `bash scripts/deploy/test_generate_gonogo_evidence_bundle.sh`",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1130",
+  "pattern": "filters: searchfilters",
+  "example": "filters: SearchFilters",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1131",
+  "pattern": "### <n>.<n> admin dashboard",
+  "example": "### 4.2 Admin Dashboard",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1132",
+  "pattern": "as a logged-in user, i want to manage my tasks (add, list, update, complete, delete) using natural language commands so that i can organize my work via conversation instead of just clicking buttons.",
+  "example": "As a logged-in user, I want to manage my tasks (add, list, update, complete, delete) using natural language commands so that I can organize my work via conversation instead of just clicking buttons.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1133",
+  "pattern": "<x> and starts or joins a background remote refresh.",
+  "example": "`source: \"preset\"` and starts or joins a background remote refresh.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1134",
+  "pattern": "b --> c<n><x>",
+  "example": "B --> C1[Trajectory 1: Execute Agent]",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1135",
+  "pattern": "(<x>) that lists every open role as a",
+  "example": "(`https://{tenant}.varbi.com/en/`) that lists every open role as a",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1136",
+  "pattern": "│ ┌─────────┐ ┌─────────┐ ┌─────────┐ │",
+  "example": "│  ┌─────────┐  ┌─────────┐  ┌─────────┐      │",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1137",
+  "pattern": "- **when** <x> completes successfully",
+  "example": "- **WHEN** `nightshift init` completes successfully",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1138",
+  "pattern": "successive commits may supersede the metadata in previous commits. only the",
+  "example": "successive commits may supersede the metadata in previous commits. Only the",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1139",
+  "pattern": "### <n>.<n> examples",
+  "example": "### 2.2 Examples",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1140",
+  "pattern": "│ │ │ - calculations │ │ - provenance │ │ - rule_id │ │ │",
+  "example": "│  │  │ - calculations  │  │ - provenance    │  │ - rule_id           │   │   │",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1141",
+  "pattern": "- errors use <x> with descriptive messages.",
+  "example": "- Errors use `Runtime.trap()` with descriptive messages.",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1142",
+  "pattern": "regra:",
+  "example": "Regra:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1143",
+  "pattern": "- responsive — works on mobile/tablet/desktop",
+  "example": "- Responsive — works on mobile/tablet/desktop",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1144",
+  "pattern": "**files not touched:**",
+  "example": "**Files NOT touched:**",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1145",
+  "pattern": "- <x> simd dup + mrs system instructions implemented (pr #<n>)",
+  "example": "- [x] SIMD DUP + MRS system instructions implemented (PR #321)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1146",
+  "pattern": "ui<x>",
+  "example": "UI[\"TUI / future GUI\"]",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1147",
+  "pattern": "| <x> | get | project documents |",
+  "example": "| `/api/projects/:id/documents` | GET | Project documents |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1148",
+  "pattern": "gates: <x>",
+  "example": "Gates: `pending | approved | skipped`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1149",
+  "pattern": "this course is technically demanding. it sits at the intersection of three heavy computational loads: physics simulation (isaac sim/gazebo), visual perception (slam/computer vision), and generative ai (llms/vla).",
+  "example": "This course is technically demanding. It sits at the intersection of three heavy computational loads: Physics Simulation (Isaac Sim/Gazebo), Visual Perception (SLAM/Computer Vision), and Generative AI (LLMs/VLA).",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1150",
+  "pattern": "**business value:** ensures regulatory compliance, reduces risk of data breaches, maintains audit trail for investigations, and protects customer and employee data.",
+  "example": "**Business Value:** Ensures regulatory compliance, reduces risk of data breaches, maintains audit trail for investigations, and protects customer and employee data.",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1126","label":"not","reason":"Heading naming specific project component group"},
+{"id":"t1127","label":"not","reason":"Field with project-specific response types"},
+{"id":"t1128","label":"not","reason":"Project-specific feature bullet"},
+{"id":"t1129","label":"not","reason":"Specific test command"},
+{"id":"t1130","label":"not","reason":"Code-like project field"},
+{"id":"t1131","label":"not","reason":"Heading naming specific component"},
+{"id":"t1132","label":"not","reason":"Project-specific user story"},
+{"id":"t1133","label":"not","reason":"Project-specific sentence fragment"},
+{"id":"t1134","label":"not","reason":"Diagram code"},
+{"id":"t1135","label":"not","reason":"Project-specific sentence fragment"},
+{"id":"t1136","label":"not","reason":"Box-drawing formatting"},
+{"id":"t1137","label":"not","reason":"Scenario line with project-specific content"},
+{"id":"t1138","label":"not","reason":"Project-specific prose"},
+{"id":"t1139","label":"template","reason":"Generic numbered section heading"},
+{"id":"t1140","label":"not","reason":"Diagram formatting with project content"},
+{"id":"t1141","label":"not","reason":"Project-specific sentence"},
+{"id":"t1142","label":"template","reason":"Generic label meaning 'Rule'"},
+{"id":"t1143","label":"not","reason":"Project-specific requirement bullet"},
+{"id":"t1144","label":"template","reason":"Generic label"},
+{"id":"t1145","label":"not","reason":"Project-specific checklist item"},
+{"id":"t1146","label":"not","reason":"Diagram node code"},
+{"id":"t1147","label":"not","reason":"Project-specific table row"},
+{"id":"t1148","label":"not","reason":"Project-specific field values"},
+{"id":"t1149","label":"not","reason":"Project-specific prose"},
+{"id":"t1150","label":"not","reason":"Project-specific business value sentence"}]

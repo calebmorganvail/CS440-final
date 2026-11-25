@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2326",
+  "pattern": "shape.",
+  "example": "shape.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2327",
+  "pattern": "except invalidsignature:",
+  "example": "except InvalidSignature:",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2328",
+  "pattern": "| <x> | 신규 | <n> 차원 체크리스트 정의. go <x> <n>개에 <n>:<n> 정렬. 각 항목은 id, pass/fail 기준, planned addition 예외 규칙을 포함. 부록에 <x> 축 선택적 수록. |",
+  "example": "| `[NEW] autopus-adk/content/rules/spec-quality.md` | 신규 | 5 차원 체크리스트 정의. Go `FindingCategory` 5개에 1:1 정렬. 각 항목은 ID, PASS/FAIL 기준, planned addition 예외 규칙을 포함. 부록에 `cohesion` 축 선택적 수록. |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2329",
+  "pattern": "### file operations",
+  "example": "### File Operations",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2330",
+  "pattern": "- a value of infinity folds entire eligible chains: <x> → <x>.",
+  "example": "- A value of Infinity folds entire eligible chains: `{a: {b: {c: val}}}` → `a.b.c: val`.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2331",
+  "pattern": "* dashboard",
+  "example": "* dashboard",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2332",
+  "pattern": "then response contains all <n> messages in chronological order",
+  "example": "THEN    response contains all 5 messages in chronological order",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2333",
+  "pattern": "style start fill:#e<n>f<n>e<n>",
+  "example": "style START fill:#e1f5e1",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2334",
+  "pattern": "# feature specification: microsoft clarity telemetry",
+  "example": "# Feature Specification: Microsoft Clarity Telemetry",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2335",
+  "pattern": "- **when** <x>运行时消息包需要确认 source plugin 或 dynamic plugin 资源 freshness",
+  "example": "- **WHEN** `i18n`运行时消息包需要确认 source plugin 或 dynamic plugin 资源 freshness",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2336",
+  "pattern": "#### scenario: 索引更新",
+  "example": "#### Scenario: 索引更新",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2337",
+  "pattern": "configuration",
+  "example": "configuration",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2338",
+  "pattern": "unrecognized extensions on round-trip, provides a forward-",
+  "example": "unrecognized extensions on round-trip, provides a forward-",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2339",
+  "pattern": "### why this feature matters",
+  "example": "### Why This Feature Matters",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2340",
+  "pattern": "if (msg.value != game.buyin) revert wrongbuyin();",
+  "example": "if (msg.value != game.buyIn) revert WrongBuyIn();",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2341",
+  "pattern": "- **fr-<n>**: the system must support editing an existing task via an accessible form and must reflect updates in the task list.",
+  "example": "- **FR-005**: The system MUST support editing an existing task via an accessible form and MUST reflect updates in the task list.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2342",
+  "pattern": "func (e *mycustomengine) getdefaultconfig() map<x>interface{} {",
+  "example": "func (e *MyCustomEngine) GetDefaultConfig() map[string]interface{} {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2343",
+  "pattern": "block_number integer,",
+  "example": "block_number integer,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2344",
+  "pattern": "| created_at | datetime | |",
+  "example": "| created_at | DATETIME | |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2345",
+  "pattern": "- does not close existing positions automatically (separate <x> env var)",
+  "example": "- Does NOT close existing positions automatically (separate `EMERGENCY_FLATTEN=true` env var)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2346",
+  "pattern": "### the app-server client",
+  "example": "### The app-server client",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2347",
+  "pattern": "v = read_element(values, i, w_v) # unsigned, w_v bytes",
+  "example": "v = read_element(values, i, W_v)       # unsigned, W_v bytes",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2348",
+  "pattern": "name: string; // human-readable, unique",
+  "example": "name: string;              // Human-readable, unique",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2349",
+  "pattern": "- **fr-<n>**: system must check that spec.md contains required sections including user scenarios & testing and requirements",
+  "example": "- **FR-010**: System MUST check that spec.md contains required sections including User Scenarios & Testing and Requirements",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2350",
+  "pattern": "include: {",
+  "example": "include: {",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2326","label":"not","reason":"Sentence fragment, project-specific content"},
+{"id":"t2327","label":"not","reason":"Code"},
+{"id":"t2328","label":"not","reason":"Project-specific table row with file path"},
+{"id":"t2329","label":"template","reason":"Generic section heading"},
+{"id":"t2330","label":"not","reason":"Project-specific sentence with code"},
+{"id":"t2331","label":"not","reason":"Bare list item, project content"},
+{"id":"t2332","label":"not","reason":"Scenario line with project-specific content"},
+{"id":"t2333","label":"not","reason":"Diagram code"},
+{"id":"t2334","label":"not","reason":"Title naming specific feature/product"},
+{"id":"t2335","label":"not","reason":"Scenario line with project content"},
+{"id":"t2336","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t2337","label":"template","reason":"Generic section name"},
+{"id":"t2338","label":"not","reason":"Prose fragment, project content"},
+{"id":"t2339","label":"template","reason":"Generic template heading"},
+{"id":"t2340","label":"not","reason":"Code"},
+{"id":"t2341","label":"not","reason":"Numbered requirement item"},
+{"id":"t2342","label":"not","reason":"Code"},
+{"id":"t2343","label":"not","reason":"Code/schema"},
+{"id":"t2344","label":"not","reason":"Table row, project schema"},
+{"id":"t2345","label":"not","reason":"Project-specific sentence"},
+{"id":"t2346","label":"not","reason":"Heading naming specific component"},
+{"id":"t2347","label":"not","reason":"Code"},
+{"id":"t2348","label":"not","reason":"Code"},
+{"id":"t2349","label":"not","reason":"Numbered requirement item"},
+{"id":"t2350","label":"not","reason":"Code"}]

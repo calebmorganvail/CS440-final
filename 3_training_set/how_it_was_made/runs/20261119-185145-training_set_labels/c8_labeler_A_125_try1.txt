@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t1726",
+  "pattern": "- **safety tests:** verify read-only workers cannot write files (temp dir test)",
+  "example": "- **Safety tests:** Verify read-only workers cannot write files (temp dir test)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1727",
+  "pattern": "string documentid,",
+  "example": "String documentId,",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1728",
+  "pattern": "- match or reject based on calculation",
+  "example": "- Match or reject based on calculation",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1729",
+  "pattern": "| name | purpose |",
+  "example": "| Name | Purpose |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1730",
+  "pattern": "#### scenario: paciente ya fusionado",
+  "example": "#### Scenario: Paciente ya fusionado",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1731",
+  "pattern": "| feature | notes |",
+  "example": "| Feature | Notes |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1732",
+  "pattern": "the creation of a new list and copying of the necessary elements.",
+  "example": "the creation of a new list and copying of the necessary elements.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1733",
+  "pattern": "tab.",
+  "example": "tab.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1734",
+  "pattern": "a test developer writes unit tests to verify blog-specific seo analysis produces accurate scores and actionable suggestions.",
+  "example": "A test developer writes unit tests to verify blog-specific SEO analysis produces accurate scores and actionable suggestions.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1735",
+  "pattern": "- **then** el sistema carga la receta con paciente y consulta expandidos",
+  "example": "- **THEN** el sistema carga la receta con paciente y consulta expandidos",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1736",
+  "pattern": "## 描述",
+  "example": "## 描述",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1737",
+  "pattern": "type accounttype string",
+  "example": "type AccountType string",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1738",
+  "pattern": "| c |<-| f |--| i |--| l |--| o | | |",
+  "example": "| C      |<-| F      |--| I      |--| L      |--| O      |  |        |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1739",
+  "pattern": "backend stories grouped by priority -->",
+  "example": "Backend stories grouped by priority -->",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1740",
+  "pattern": "<n>. select components: <x>, <x>",
+  "example": "1. Select components: `authorization`, `blob-storage`",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1741",
+  "pattern": "#### scenario: local development configuration",
+  "example": "#### Scenario: Local development configuration",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1742",
+  "pattern": "traceability:",
+  "example": "traceability:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1743",
+  "pattern": "| fr-<n> | call the public ajax search endpoint (<x>) and read its <x> / <x> json envelope, paging client-side. | must |",
+  "example": "| FR-2  | Call the public AJAX search endpoint (`POST /TgNewUI/Search/Ajax/MatchedJobs`) and read its `Jobs[]` / `JobsCount` JSON envelope, paging client-side. | must |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1744",
+  "pattern": "(match value",
+  "example": "(match value",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1745",
+  "pattern": "- **language**: java <n>",
+  "example": "- **Language**: Java 17",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1746",
+  "pattern": "retrieve information about users in the timelink workspace. users represent team members who record time entries.",
+  "example": "Retrieve information about users in the timelink workspace. Users represent team members who record time entries.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1747",
+  "pattern": "timeout: <n>",
+  "example": "timeout: 30",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1748",
+  "pattern": "<n>. should we cache common addresses to reduce api calls?",
+  "example": "4. Should we cache common addresses to reduce API calls?",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1749",
+  "pattern": "- capability-based access control",
+  "example": "- Capability-based access control",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1750",
+  "pattern": "- gate: <x>",
+  "example": "- Gate: `./gradlew buildIntegrity`",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1726","label":"not","reason":"project-specific content sentence"},{"id":"t1727","label":"not","reason":"code parameter"},{"id":"t1728","label":"not","reason":"project-specific bullet content"},{"id":"t1729","label":"template","reason":"generic table header Name/Purpose"},{"id":"t1730","label":"not","reason":"scenario title, project-specific"},{"id":"t1731","label":"template","reason":"generic table header Feature/Notes"},{"id":"t1732","label":"not","reason":"project-specific prose fragment"},{"id":"t1733","label":"not","reason":"sentence fragment, no template meaning"},{"id":"t1734","label":"not","reason":"project-specific user story sentence"},{"id":"t1735","label":"not","reason":"scenario line, project content"},{"id":"t1736","label":"template","reason":"generic heading 'Description' in Chinese"},{"id":"t1737","label":"not","reason":"code"},{"id":"t1738","label":"not","reason":"diagram formatting"},{"id":"t1739","label":"not","reason":"project-specific comment fragment"},{"id":"t1740","label":"not","reason":"project-specific step with components"},{"id":"t1741","label":"not","reason":"scenario title, project-specific"},{"id":"t1742","label":"template","reason":"generic label"},{"id":"t1743","label":"not","reason":"numbered requirement with project content"},{"id":"t1744","label":"not","reason":"fragment, no template meaning"},{"id":"t1745","label":"template","reason":"field label with filled-in value"},{"id":"t1746","label":"not","reason":"project-specific description"},{"id":"t1747","label":"not","reason":"config/code"},{"id":"t1748","label":"not","reason":"project-specific question"},{"id":"t1749","label":"not","reason":"project-specific bullet"},{"id":"t1750","label":"template","reason":"field label with filled-in value"}]

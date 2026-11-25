@@ -1,0 +1,96 @@
+Label these lines:
+
+[
+ {
+  "id": "t1019",
+  "pattern": "mcp tools:",
+  "example": "MCP Tools:",
+  "tool": "speckit",
+  "label_A": "template",
+  "reason_A": "generic label",
+  "label_B": "not",
+  "reason_B": "names specific technology (MCP)"
+ },
+ {
+  "id": "t1048",
+  "pattern": "status: \"in progress\"",
+  "example": "status: \"In Progress\"",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "generic field with filled-in value",
+  "label_B": "not",
+  "reason_B": "code/YAML value"
+ },
+ {
+  "id": "t1078",
+  "pattern": "data:",
+  "example": "data:",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic label",
+  "label_B": "not",
+  "reason_B": "code/YAML key"
+ },
+ {
+  "id": "t1095",
+  "pattern": "### public",
+  "example": "### Public",
+  "tool": "docs_embedded",
+  "label_A": "template",
+  "reason_A": "generic section heading",
+  "label_B": "not",
+  "reason_B": "ambiguous, project-specific heading"
+ },
+ {
+  "id": "t1101",
+  "pattern": "**核心功能：**",
+  "example": "**核心功能：**",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "Chinese bold label 'core features' with project-specific usage; formatting-like",
+  "label_B": "template",
+  "reason_B": "generic heading meaning 'core features'"
+ },
+ {
+  "id": "t1107",
+  "pattern": "### connection management",
+  "example": "### Connection Management",
+  "tool": "docs_embedded",
+  "label_A": "not",
+  "reason_A": "names specific component area, project content",
+  "label_B": "template",
+  "reason_B": "generic section heading"
+ },
+ {
+  "id": "t1126",
+  "pattern": "### <n>.<n> modules",
+  "example": "### 7.1 Modules",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic numbered section heading",
+  "label_B": "not",
+  "reason_B": "Heading naming specific project component group"
+ },
+ {
+  "id": "t1173",
+  "pattern": "**why this priority**: gdpr requires that consent be as easy to withdraw as it is to give. users must have ongoing access to their preferences.",
+  "example": "**Why this priority**: GDPR requires that consent be as easy to withdraw as it is to give. Users must have ongoing access to their preferences.",
+  "tool": "adhoc_other",
+  "label_A": "not",
+  "reason_A": "filled-in project-specific rationale",
+  "label_B": "template",
+  "reason_B": "field label with filled-in value"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1019","label":"template","reason":"generic label line, would fit any spec (rule 3)"},
+{"id":"t1048","label":"template","reason":"generic status field with filled-in value (rule 2)"},
+{"id":"t1078","label":"not","reason":"bare YAML/code key (rule 10)"},
+{"id":"t1095","label":"template","reason":"generic section heading (rule 1)"},
+{"id":"t1101","label":"template","reason":"generic 'core features' label, fits any spec (rule 4)"},
+{"id":"t1107","label":"not","reason":"names specific component area, not generic section (rule 7)"},
+{"id":"t1126","label":"not","reason":"heading naming specific project components (rule 7)"},
+{"id":"t1173","label":"not","reason":"template label plus project-specific rationale text (rule 11)"}
+]

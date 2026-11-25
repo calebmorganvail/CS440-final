@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t326",
+  "pattern": "# b<n> — recital pressings",
+  "example": "# B1 — Recital Pressings",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t327",
+  "pattern": "const won = result.winners.some(w => w.wallet_address === this.context.walletaddress);",
+  "example": "const won = result.winners.some(w => w.wallet_address === this.context.walletAddress);",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t328",
+  "pattern": "- **when** 上一步动作因 <x> 或等效可恢复原因被 bridge 拒绝",
+  "example": "- **WHEN** 上一步动作因 `stale_action` 或等效可恢复原因被 bridge 拒绝",
+  "tool": "openspec"
+ },
+ {
+  "id": "t329",
+  "pattern": "*one vault. two companions. one page.*",
+  "example": "*One vault. Two companions. One page.*",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t330",
+  "pattern": "- 성사: keyman <n>a accept → <n>c 통과 (drop 없음)",
+  "example": "- 성사: keyman 5a accept → 5c 통과 (drop 없음)",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t331",
+  "pattern": "- small: <n>.<n>rem (<n>px)",
+  "example": "- Small: 0.875rem (14px)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t332",
+  "pattern": "## representation",
+  "example": "## Representation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t333",
+  "pattern": "sampling rate, the same frequency axis, and the same recording regions.",
+  "example": "sampling rate, the same frequency axis, and the same recording regions.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t334",
+  "pattern": "plugins replace the old remote-skill browse/download flow for codex-backed sessions.",
+  "example": "Plugins replace the old remote-skill browse/download flow for Codex-backed sessions.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t335",
+  "pattern": "the state data returned by gnmi get against the equivalent data",
+  "example": "the state data returned by gNMI Get against the equivalent data",
+  "tool": "speckit"
+ },
+ {
+  "id": "t336",
+  "pattern": "#### scenario: successful build",
+  "example": "#### Scenario: Successful build",
+  "tool": "openspec"
+ },
+ {
+  "id": "t337",
+  "pattern": "| ---- | ------------------- | -------- | ----------------- | ---------------------------------- |",
+  "example": "| ---- | ------------------- | -------- | ----------------- | ---------------------------------- |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t338",
+  "pattern": "- **fr-<n>**: ui must remain functional at <n>% zoom",
+  "example": "- **FR-027**: UI MUST remain functional at 200% zoom",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t339",
+  "pattern": "- search bar",
+  "example": "- Search bar",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t340",
+  "pattern": "- game states: start screen, playing, game over",
+  "example": "- Game states: Start screen, Playing, Game Over",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t341",
+  "pattern": "import 'package:flutter/foundation.dart';",
+  "example": "import 'package:flutter/foundation.dart';",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t342",
+  "pattern": "<n>. **given** the session verification fails, **when** the callback is processed, **then** authentication is denied with a clear error",
+  "example": "4. **Given** the session verification fails, **When** the callback is processed, **Then** authentication is denied with a clear error",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t343",
+  "pattern": "- four minds at different directory hierarchy levels",
+  "example": "- Four minds at different directory hierarchy levels",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t344",
+  "pattern": ".pytest_cache/",
+  "example": ".pytest_cache/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t345",
+  "pattern": "| ac id | acceptance criteria | verified by |",
+  "example": "| AC ID  | Acceptance Criteria                                                         | Verified By              |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t346",
+  "pattern": "- avatar emoji options: 👨, 👩, 👧, 👦, 👴, 👵, 🧑, 👶",
+  "example": "- Avatar emoji options: 👨, 👩, 👧, 👦, 👴, 👵, 🧑, 👶",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t347",
+  "pattern": "#### scenario: view booking details",
+  "example": "#### Scenario: View booking details",
+  "tool": "openspec"
+ },
+ {
+  "id": "t348",
+  "pattern": "| <x> | basic info (always enabled): authorized user settings, currencies |",
+  "example": "| `base`                   | Basic info (always enabled): authorized user settings, currencies              |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t349",
+  "pattern": "code: string; // \"ps<n>\"",
+  "example": "code: string; // \"PS007\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t350",
+  "pattern": "- **and** no <x> row is created",
+  "example": "- **AND** no `Message` row is created",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t326","label":"not","reason":"project-specific title"},
+{"id":"t327","label":"not","reason":"code"},
+{"id":"t328","label":"not","reason":"scenario line with project content"},
+{"id":"t329","label":"not","reason":"project tagline"},
+{"id":"t330","label":"not","reason":"project-specific content"},
+{"id":"t331","label":"not","reason":"project-specific design value"},
+{"id":"t332","label":"template","reason":"generic section heading"},
+{"id":"t333","label":"not","reason":"project prose fragment"},
+{"id":"t334","label":"not","reason":"project-specific sentence"},
+{"id":"t335","label":"not","reason":"project-specific technology prose"},
+{"id":"t336","label":"not","reason":"scenario title"},
+{"id":"t337","label":"not","reason":"table formatting"},
+{"id":"t338","label":"not","reason":"numbered requirement item"},
+{"id":"t339","label":"not","reason":"project-specific list item"},
+{"id":"t340","label":"not","reason":"project-specific content"},
+{"id":"t341","label":"not","reason":"code"},
+{"id":"t342","label":"not","reason":"scenario line with project content"},
+{"id":"t343","label":"not","reason":"project-specific content"},
+{"id":"t344","label":"not","reason":"gitignore/code entry"},
+{"id":"t345","label":"template","reason":"generic acceptance criteria table header"},
+{"id":"t346","label":"not","reason":"project-specific content"},
+{"id":"t347","label":"not","reason":"scenario title"},
+{"id":"t348","label":"not","reason":"project-specific table row"},
+{"id":"t349","label":"not","reason":"code"},
+{"id":"t350","label":"not","reason":"scenario line with project content"}]

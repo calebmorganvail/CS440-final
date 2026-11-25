@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t926",
+  "pattern": "- **then** the dialog must preserve the user-provided input (trimmed during downstream usage)",
+  "example": "- **THEN** the dialog MUST preserve the user-provided input (trimmed during downstream usage)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t927",
+  "pattern": "and created_at > now() - interval '<n> minutes'",
+  "example": "AND created_at > NOW() - INTERVAL '15 minutes'",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t928",
+  "pattern": "- **dispute**：<x>、<x>、<x>、<x>、<x>。",
+  "example": "- **Dispute**：`disputeId`、`escrowId`、`status`、`ruling`、`evidenceCID`。",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t929",
+  "pattern": "// correct example",
+  "example": "// Correct example",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t930",
+  "pattern": "- ผู้ที่ต้องการระบบที่สามารถปรับแต่งได้ตามความต้องการของธุรกิจ",
+  "example": "- ผู้ที่ต้องการระบบที่สามารถปรับแต่งได้ตามความต้องการของธุรกิจ",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t931",
+  "pattern": "json-unfolded columns use <x> to reference the enclosing field:",
+  "example": "JSON-unfolded columns use `parent_id` to reference the enclosing field:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t932",
+  "pattern": "import { usemutation, usequery, usequeryclient } from '@tanstack/react-query';",
+  "example": "import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t933",
+  "pattern": "- **and** it preserves the most recent user turn unchanged",
+  "example": "- **AND** it preserves the most recent user turn unchanged",
+  "tool": "openspec"
+ },
+ {
+  "id": "t934",
+  "pattern": "the client reads line-delimited messages until the turn terminates.",
+  "example": "The client reads line-delimited messages until the turn terminates.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t935",
+  "pattern": "the system shall provide an automated installation mechanism that works on linux, macos, and windows.",
+  "example": "The system SHALL provide an automated installation mechanism that works on Linux, macOS, and Windows.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t936",
+  "pattern": "**compatibility:**",
+  "example": "**Compatibility:**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t937",
+  "pattern": "\"truncated\": false",
+  "example": "\"truncated\": false",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t938",
+  "pattern": "- name: build and push",
+  "example": "- name: Build and push",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t939",
+  "pattern": "nc_nids = set(nc.column('nid').to_pylist())",
+  "example": "nc_nids = set(nc.column('nid').to_pylist())",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t940",
+  "pattern": "| f<n> mất-dấu | stop hook + <x> | <n> |",
+  "example": "| F8 mất-dấu | Stop hook + `11-compliance` | 3 |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t941",
+  "pattern": "las labels shall respetar el cardinality budget existente del spec: <x> permitido (multi-tenant es central), <x> es alta cardinalidad pero acotada (~<n> keys totales en piloto), <x> (uuid) no se incluye como label — va a logs structlog en su lugar.",
+  "example": "Las labels SHALL respetar el cardinality budget existente del spec: `tenant_id` permitido (multi-tenant es central), `key_id` es alta cardinalidad pero acotada (~100 keys totales en piloto), `scope_id` (UUID) NO se incluye como label — va a logs structlog en su lugar.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t942",
+  "pattern": "### req-<n>: result 수집",
+  "example": "### REQ-7: Result 수집",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t943",
+  "pattern": "current superset anyway, which defeats the split. it also adds a copy/promote",
+  "example": "current superset anyway, which defeats the split. It also adds a copy/promote",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t944",
+  "pattern": "expect: # required",
+  "example": "expect:  # required",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t945",
+  "pattern": "### checks to perform",
+  "example": "### Checks to Perform",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t946",
+  "pattern": "function getalloperators() external view onlyrole(default_admin_role) returns (address<x> memory) {",
+  "example": "function getAllOperators() external view onlyRole(DEFAULT_ADMIN_ROLE) returns (address[] memory) {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t947",
+  "pattern": "<x> 映射 shall 缓存于 <x>,key 携带租户维度;启用/禁用变更触发该 <x> 维度失效,集群模式下广播。",
+  "example": "`(plugin_id, tenant_id, state_key='__tenant_enabled__') → enabled` 映射 SHALL 缓存于 `pluginruntimecache`,key 携带租户维度;启用/禁用变更触发该 `(plugin_id, tenant_id)` 维度失效,集群模式下广播。",
+  "tool": "openspec"
+ },
+ {
+  "id": "t948",
+  "pattern": "create table profiles (",
+  "example": "CREATE TABLE profiles (",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t949",
+  "pattern": "capabilities: string<x>;",
+  "example": "capabilities: string[];",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t950",
+  "pattern": "- **when** a put request is sent to <x>",
+  "example": "- **WHEN** a PUT request is sent to `/dns-query`",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t926","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t927","label":"not","reason":"code/SQL"},
+{"id":"t928","label":"not","reason":"project-specific entity fields"},
+{"id":"t929","label":"template","reason":"generic code comment label"},
+{"id":"t930","label":"not","reason":"project-specific sentence in Thai"},
+{"id":"t931","label":"not","reason":"project-specific sentence"},
+{"id":"t932","label":"not","reason":"code"},
+{"id":"t933","label":"not","reason":"scenario line with project content"},
+{"id":"t934","label":"not","reason":"project-specific sentence"},
+{"id":"t935","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t936","label":"template","reason":"generic label"},
+{"id":"t937","label":"not","reason":"code/JSON"},
+{"id":"t938","label":"not","reason":"code/YAML"},
+{"id":"t939","label":"not","reason":"code"},
+{"id":"t940","label":"not","reason":"table row with project content"},
+{"id":"t941","label":"not","reason":"project-specific requirement"},
+{"id":"t942","label":"not","reason":"numbered requirement title"},
+{"id":"t943","label":"not","reason":"prose fragment of project"},
+{"id":"t944","label":"not","reason":"code/YAML"},
+{"id":"t945","label":"template","reason":"generic section heading"},
+{"id":"t946","label":"not","reason":"code"},
+{"id":"t947","label":"not","reason":"project-specific requirement"},
+{"id":"t948","label":"not","reason":"code/SQL"},
+{"id":"t949","label":"not","reason":"code"},
+{"id":"t950","label":"not","reason":"scenario line with project content"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1551",
+  "pattern": "f(<n>) # returns none after printing \"<n>\"",
+  "example": "f(1)            # returns None after printing \"1\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1552",
+  "pattern": "- <x> **atomic task checkout** — single assignment, in_progress locking",
+  "example": "- [ ] **Atomic task checkout** — single assignment, in_progress locking",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1553",
+  "pattern": "callback.",
+  "example": "callback.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1554",
+  "pattern": "### core functionality",
+  "example": "### Core Functionality",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1555",
+  "pattern": "### helper functions",
+  "example": "### Helper Functions",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1556",
+  "pattern": "┌───────────────┼───────────────┐",
+  "example": "┌───────────────┼───────────────┐",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1557",
+  "pattern": "'.java': 'java',",
+  "example": "'.java': 'java',",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1558",
+  "pattern": "### <n>.<n> navigation architecture",
+  "example": "### 3.1 Navigation Architecture",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1559",
+  "pattern": "startdate:",
+  "example": "startDate:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1560",
+  "pattern": "<n>. **given** an authenticated user wants to edit a todo, **when** they click edit, **then** they can modify the todo details and save changes",
+  "example": "4. **Given** an authenticated user wants to edit a todo, **When** they click edit, **Then** they can modify the todo details and save changes",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1561",
+  "pattern": "tools/",
+  "example": "tools/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1562",
+  "pattern": "has.",
+  "example": "has.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1563",
+  "pattern": "│ │ ├── usercontroller.js",
+  "example": "│   │   ├── userController.js",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1564",
+  "pattern": "### <n>.<n> package structure",
+  "example": "### 3.1 Package Structure",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1565",
+  "pattern": "- **when** an authenticated user sends <x>",
+  "example": "- **WHEN** an authenticated user sends `GET /api/v1/me/searches`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1566",
+  "pattern": "- daily sync: revisar qué archivos tocan otros",
+  "example": "- Daily sync: Revisar qué archivos tocan otros",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1567",
+  "pattern": "# navigate to a view",
+  "example": "# Navigate to a view",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1568",
+  "pattern": "milestone bullet says \"new did's session\", but the new did",
+  "example": "milestone bullet says \"new DID's session\", but the new DID",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1569",
+  "pattern": "### <n>.<n> オプション一覧",
+  "example": "### 3.2 オプション一覧",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1570",
+  "pattern": "### deferred",
+  "example": "### Deferred",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1571",
+  "pattern": "## <n>. 데이터 모델",
+  "example": "## 4. 데이터 모델",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1572",
+  "pattern": "**搜索功能**:",
+  "example": "**搜索功能**:",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1573",
+  "pattern": "| 方法 | 路徑 | 說明 |",
+  "example": "| 方法 | 路徑 | 說明 |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1574",
+  "pattern": "accepted",
+  "example": "accepted",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1575",
+  "pattern": "- create <x>.",
+  "example": "- Create `packages/knowledge_graph`.",
+  "tool": "conductor"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1551","label":"not","reason":"code with project-specific comment"},
+{"id":"t1552","label":"not","reason":"project-specific checklist item"},
+{"id":"t1553","label":"not","reason":"sentence fragment, project content"},
+{"id":"t1554","label":"template","reason":"generic section heading"},
+{"id":"t1555","label":"template","reason":"generic section heading"},
+{"id":"t1556","label":"not","reason":"box-drawing formatting"},
+{"id":"t1557","label":"not","reason":"code"},
+{"id":"t1558","label":"not","reason":"project-specific architecture heading"},
+{"id":"t1559","label":"not","reason":"code/field name fragment"},
+{"id":"t1560","label":"not","reason":"scenario line with project content"},
+{"id":"t1561","label":"not","reason":"directory name in file tree"},
+{"id":"t1562","label":"not","reason":"sentence fragment"},
+{"id":"t1563","label":"not","reason":"file tree line"},
+{"id":"t1564","label":"template","reason":"generic section heading"},
+{"id":"t1565","label":"not","reason":"scenario line with project content"},
+{"id":"t1566","label":"not","reason":"project-specific sentence"},
+{"id":"t1567","label":"not","reason":"code comment"},
+{"id":"t1568","label":"not","reason":"project-specific review text"},
+{"id":"t1569","label":"template","reason":"generic heading: option list"},
+{"id":"t1570","label":"template","reason":"generic section heading"},
+{"id":"t1571","label":"template","reason":"generic heading: data model"},
+{"id":"t1572","label":"template","reason":"generic label: search functionality"},
+{"id":"t1573","label":"template","reason":"generic table header: method, path, description"},
+{"id":"t1574","label":"template","reason":"generic status value"},
+{"id":"t1575","label":"not","reason":"project-specific task"}]

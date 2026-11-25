@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t101",
+  "pattern": "subtitle?: string;",
+  "example": "subtitle?: string;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t102",
+  "pattern": "type: parallel",
+  "example": "type: parallel",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t103",
+  "pattern": "- verify refreshpermission",
+  "example": "- verify refreshPermission",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t104",
+  "pattern": "\"joblocation\": { \"@type\": \"place\", \"address\": { \"@type\": \"postaladdress\",",
+  "example": "\"jobLocation\": { \"@type\": \"Place\", \"address\": { \"@type\": \"PostalAddress\",",
+  "tool": "speckit"
+ },
+ {
+  "id": "t105",
+  "pattern": "- **当** 选择 claude code 时",
+  "example": "- **当** 选择 Claude Code 时",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t106",
+  "pattern": "- **then** the service returns a <n>xx response with an openai error envelope indicating the invalid name",
+  "example": "- **THEN** the service returns a 4xx response with an OpenAI error envelope indicating the invalid name",
+  "tool": "openspec"
+ },
+ {
+  "id": "t107",
+  "pattern": "| **anyone** | any address | <x> (if liquidatable), <x> (if liquidatable), <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, all view functions |",
+  "example": "| **Anyone** | Any address | `liquidate` (if liquidatable), `liquidateSSV` (if liquidatable), `deposit`, `updateClusterBalance`, `registerOperator`, `syncFees`, `stake`, `requestUnstake`, `withdrawUnlocked`, `claimEthRewards`, `setFeeRecipientAddress`, all view functions |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t108",
+  "pattern": "| <x> | daemon-level manager lifecycle (<n> convoy tests) |",
+  "example": "| `internal/daemon/daemon_test.go` | Daemon-level manager lifecycle (2 convoy tests) |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t109",
+  "pattern": "|-----------------------|---------|",
+  "example": "|-----------------------|---------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t110",
+  "pattern": "- **and** the entry's <x> is <x>",
+  "example": "- **AND** the entry's `revealCron` is `\"0 17 * * MON-FRI\"`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t111",
+  "pattern": "- export functionality",
+  "example": "- Export functionality",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t112",
+  "pattern": "**strategies:**",
+  "example": "**Strategies:**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t113",
+  "pattern": "### localsandbox (default)",
+  "example": "### LocalSandbox (Default)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t114",
+  "pattern": "^ ^ ^ ^ ^ ^- file size",
+  "example": "^    ^     ^    ^            ^                  ^- file size",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t115",
+  "pattern": "eslint.config.mjs",
+  "example": "eslint.config.mjs",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t116",
+  "pattern": "non-zero.",
+  "example": "non-zero.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t117",
+  "pattern": "- <x> is a module-level cache, and <x> reads capability flags written during detection. source: <x>",
+  "example": "- `agentCapabilities` is a module-level cache, and `buildArgs` reads capability flags written during detection. Source: `apps/daemon/src/agents.ts:29-35,198-217,1043-1061`",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t118",
+  "pattern": "cd ui && npm run dev",
+  "example": "cd ui && npm run dev",
+  "tool": "speckit"
+ },
+ {
+  "id": "t119",
+  "pattern": "- policyspec includes: policy name, version, validated parameters, enabled flag",
+  "example": "- PolicySpec includes: policy name, version, validated parameters, enabled flag",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t120",
+  "pattern": "## <n>. propósito y alcance",
+  "example": "## 1. Propósito y Alcance",
+  "tool": "speckit"
+ },
+ {
+  "id": "t121",
+  "pattern": "#### nfr<n>: maintainability",
+  "example": "#### NFR3: Maintainability",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t122",
+  "pattern": "- **then** an error message displays: \"chỉ hỗ trợ file pdf và docx\"",
+  "example": "- **THEN** an error message displays: \"Chỉ hỗ trợ file PDF và DOCX\"",
+  "tool": "openspec"
+ },
+ {
+  "id": "t123",
+  "pattern": "#### scenario: 返回标准错误格式",
+  "example": "#### Scenario: 返回标准错误格式",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t124",
+  "pattern": "pub replaceability: replaceabilitycomponent::storage,",
+  "example": "pub replaceability: ReplaceabilityComponent::Storage,",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t125",
+  "pattern": "### database schema",
+  "example": "### Database Schema",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t101","label":"not","reason":"code"},{"id":"t102","label":"not","reason":"config/code line specific to project"},{"id":"t103","label":"not","reason":"project-specific content"},{"id":"t104","label":"not","reason":"code/JSON"},{"id":"t105","label":"not","reason":"scenario keyword line with project content"},{"id":"t106","label":"not","reason":"scenario line with project content"},{"id":"t107","label":"not","reason":"project-specific table row"},{"id":"t108","label":"not","reason":"project-specific table row"},{"id":"t109","label":"not","reason":"table formatting only"},{"id":"t110","label":"not","reason":"scenario line with project content"},{"id":"t111","label":"not","reason":"project-specific bullet"},{"id":"t112","label":"template","reason":"generic label"},{"id":"t113","label":"not","reason":"names specific component"},{"id":"t114","label":"not","reason":"formatting/ASCII art"},{"id":"t115","label":"not","reason":"specific filename"},{"id":"t116","label":"template","reason":"generic phrase fragment"},{"id":"t117","label":"not","reason":"project-specific sentence"},{"id":"t118","label":"not","reason":"code/command"},{"id":"t119","label":"not","reason":"project-specific content"},{"id":"t120","label":"template","reason":"generic heading, purpose and scope"},{"id":"t121","label":"not","reason":"numbered requirement item title"},{"id":"t122","label":"not","reason":"scenario line with project content"},{"id":"t123","label":"not","reason":"scenario title"},{"id":"t124","label":"not","reason":"code"},{"id":"t125","label":"template","reason":"generic section heading"}]

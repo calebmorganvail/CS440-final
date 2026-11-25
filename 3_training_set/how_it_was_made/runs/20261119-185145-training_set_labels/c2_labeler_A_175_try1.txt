@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t576",
+  "pattern": "<n>. <x>(#only_operator)",
+  "example": "2. [ONLY\\_OPERATOR](#only_operator)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t577",
+  "pattern": "| <x>",
+  "example": "| `description`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t578",
+  "pattern": "bare relative names)",
+  "example": "bare relative names)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t579",
+  "pattern": "<n>. **agrees it's appropriate + can do it** → complete it directly",
+  "example": "1. **Agrees it's appropriate + can do it** → complete it directly",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t580",
+  "pattern": "- **authentication expiry**: what is the user experience when a session expires while they are active?",
+  "example": "- **Authentication Expiry**: What is the user experience when a session expires while they are active?",
+  "tool": "speckit"
+ },
+ {
+  "id": "t581",
+  "pattern": "header {",
+  "example": "header {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t582",
+  "pattern": "## 技術仕様",
+  "example": "## 技術仕様",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t583",
+  "pattern": "<x>, indicating no move, or <x> indicating the source file should",
+  "example": "`0x000`, indicating no move, or `0x4ff` indicating the source file should",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t584",
+  "pattern": "\"-crf\", \"<n>\",",
+  "example": "\"-crf\", \"23\",",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t585",
+  "pattern": "pub fn get_auth_header(&self) -> option<string> {",
+  "example": "pub fn get_auth_header(&self) -> Option<String> {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t586",
+  "pattern": "│ │ │ │ ┌──────────┐ │ │",
+  "example": "│   │                  │                    │   ┌──────────┐   │              │",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t587",
+  "pattern": "## terminology",
+  "example": "## Terminology",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t588",
+  "pattern": "### requirement: sqlite schema",
+  "example": "### Requirement: SQLite schema",
+  "tool": "openspec"
+ },
+ {
+  "id": "t589",
+  "pattern": "- **request**",
+  "example": "- **request**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t590",
+  "pattern": "# feature specification: codebase refactor",
+  "example": "# Feature Specification: Codebase Refactor",
+  "tool": "speckit"
+ },
+ {
+  "id": "t591",
+  "pattern": "| <x> | varchar(<n>) | index | policy subcategory |",
+  "example": "| `subcategory` | VARCHAR(50) | INDEX | Policy subcategory |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t592",
+  "pattern": "gh repo clone nexu-io/open-design && cd open-design",
+  "example": "gh repo clone nexu-io/open-design && cd open-design",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t593",
+  "pattern": "│ └── nexus-us-<n> (user crud)",
+  "example": "│       └── NEXUS-US-003 (user CRUD)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t594",
+  "pattern": "or storage management page",
+  "example": "or storage management page",
+  "tool": "speckit"
+ },
+ {
+  "id": "t595",
+  "pattern": "<n>. configuration options",
+  "example": "4. Configuration options",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t596",
+  "pattern": "## context / motivation",
+  "example": "## Context / Motivation",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t597",
+  "pattern": "if (isprovidercapturableendpoint(url)) {",
+  "example": "if (isProviderCapturableEndpoint(url)) {",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t598",
+  "pattern": "- **umbrella:** <x>(https://github.com/convergent-systems-co/atoms) — every conforming catalog as a git submodule.",
+  "example": "- **Umbrella:** [github.com/convergent-systems-co/atoms](https://github.com/convergent-systems-co/atoms) — every conforming catalog as a git submodule.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t599",
+  "pattern": "### requirement: test coverage",
+  "example": "### Requirement: Test Coverage",
+  "tool": "openspec"
+ },
+ {
+  "id": "t600",
+  "pattern": "### <n>.<n> principio de git worktrees",
+  "example": "### 2.2 Principio de Git Worktrees",
+  "tool": "claude_code"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t576","label":"not","reason":"Specific constant link, ID-like content"},{"id":"t577","label":"not","reason":"Table fragment, mostly hidden content"},{"id":"t578","label":"not","reason":"Sentence fragment from project prose"},{"id":"t579","label":"not","reason":"Project-specific list item sentence"},{"id":"t580","label":"template","reason":"Generic edge-case prompt from speckit template"},{"id":"t581","label":"not","reason":"Code"},{"id":"t582","label":"template","reason":"Generic heading: technical specifications"},{"id":"t583","label":"not","reason":"Project-specific prose with code"},{"id":"t584","label":"not","reason":"Code argument"},{"id":"t585","label":"not","reason":"Code"},{"id":"t586","label":"not","reason":"Box-drawing formatting"},{"id":"t587","label":"template","reason":"Generic section heading"},{"id":"t588","label":"not","reason":"Requirement title naming SQLite"},{"id":"t589","label":"template","reason":"Generic label"},{"id":"t590","label":"not","reason":"Title with project-specific feature name"},{"id":"t591","label":"not","reason":"Table row with project content"},{"id":"t592","label":"not","reason":"Shell command for specific repo"},{"id":"t593","label":"not","reason":"Project-specific tree entry"},{"id":"t594","label":"not","reason":"Sentence fragment, project content"},{"id":"t595","label":"template","reason":"Generic numbered section name"},{"id":"t596","label":"template","reason":"Generic section heading"},{"id":"t597","label":"not","reason":"Code"},{"id":"t598","label":"not","reason":"Project-specific content with link"},{"id":"t599","label":"not","reason":"Requirement title"},{"id":"t600","label":"not","reason":"Heading naming git worktrees"}]

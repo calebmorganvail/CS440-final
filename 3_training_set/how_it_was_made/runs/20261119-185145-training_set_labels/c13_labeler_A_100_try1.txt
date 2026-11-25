@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t2701",
+  "pattern": "<checklist>",
+  "example": "<checklist>",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2702",
+  "pattern": "- google rich results test",
+  "example": "- Google Rich Results Test",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2703",
+  "pattern": "payload: vec<u<n>>,",
+  "example": "payload: Vec<u8>,",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2704",
+  "pattern": "chapters unlock sequentially — completing chapter n unlocks chapter n+<n>.",
+  "example": "Chapters unlock sequentially — completing chapter N unlocks chapter N+1.",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2705",
+  "pattern": "## makefile integration",
+  "example": "## Makefile Integration",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2706",
+  "pattern": "| <x> | boolean | no | locked state |",
+  "example": "| `is_locked` | BOOLEAN | No | Locked state |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2707",
+  "pattern": "- cart page",
+  "example": "- Cart page",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2708",
+  "pattern": "- http/sse transport is supported by the netclaw mcp client infrastructure",
+  "example": "- HTTP/SSE transport is supported by the NetClaw MCP client infrastructure",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2709",
+  "pattern": "└── styles/",
+  "example": "└── styles/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2710",
+  "pattern": "**why this priority**: important but not blocking - manual planning still possible. adds intelligence layer that makes action items more actionable with suggested plans.",
+  "example": "**Why this priority**: Important but not blocking - manual planning still possible. Adds intelligence layer that makes action items more actionable with suggested plans.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2711",
+  "pattern": "- **then** the command shall exit with code <n>",
+  "example": "- **THEN** the command SHALL exit with code 0",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2712",
+  "pattern": "x.pop(\"three\", <n>) # <n>",
+  "example": "x.pop(\"three\", 0)                       # 0",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2713",
+  "pattern": "#### scenario: copy path",
+  "example": "#### Scenario: Copy path",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2714",
+  "pattern": "- admin-created user sign-in flow",
+  "example": "- Admin-created user sign-in flow",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2715",
+  "pattern": "- verify connection status is \"accepted\" before creating",
+  "example": "- Verify connection status is \"accepted\" before creating",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2716",
+  "pattern": "prurl: string | null;",
+  "example": "prUrl: string | null;",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2717",
+  "pattern": "pub fn new() -> self;",
+  "example": "pub fn new() -> Self;",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2718",
+  "pattern": "contact_name text,",
+  "example": "contact_name          TEXT,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2719",
+  "pattern": "- peer management",
+  "example": "- Peer management",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2720",
+  "pattern": "and exits with code <n>.",
+  "example": "and exits with code 1.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2721",
+  "pattern": "{ \"code\": \"<n>\", \"label\": \"oskarshamn\"},",
+  "example": "{ \"code\": \"0882\", \"label\": \"Oskarshamn\"},",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2722",
+  "pattern": "data?: record<string, unknown>;",
+  "example": "data?: Record<string, unknown>;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2723",
+  "pattern": "<n>b<n>_<n> = \"a | b | c | <n>xf<n>\"",
+  "example": "0b1111_1111 = \"A | B | C | 0xf0\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2724",
+  "pattern": "### global navigation rules",
+  "example": "### Global Navigation Rules",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2725",
+  "pattern": "metadata: {},",
+  "example": "metadata: {},",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2701","label":"template","reason":"generic template placeholder tag"},{"id":"t2702","label":"not","reason":"names specific product"},{"id":"t2703","label":"not","reason":"code"},{"id":"t2704","label":"not","reason":"project-specific sentence"},{"id":"t2705","label":"not","reason":"heading naming specific technology"},{"id":"t2706","label":"not","reason":"table row with project-specific field"},{"id":"t2707","label":"not","reason":"project-specific content"},{"id":"t2708","label":"not","reason":"project-specific sentence"},{"id":"t2709","label":"not","reason":"directory tree formatting"},{"id":"t2710","label":"template","reason":"field label with filled-in value"},{"id":"t2711","label":"not","reason":"scenario line, only keyword from tool"},{"id":"t2712","label":"not","reason":"code"},{"id":"t2713","label":"not","reason":"scenario title is project content"},{"id":"t2714","label":"not","reason":"project-specific content"},{"id":"t2715","label":"not","reason":"project-specific sentence"},{"id":"t2716","label":"not","reason":"code"},{"id":"t2717","label":"not","reason":"code"},{"id":"t2718","label":"not","reason":"code"},{"id":"t2719","label":"not","reason":"project-specific content"},{"id":"t2720","label":"not","reason":"project-specific sentence fragment"},{"id":"t2721","label":"not","reason":"code/data"},{"id":"t2722","label":"not","reason":"code"},{"id":"t2723","label":"not","reason":"code"},{"id":"t2724","label":"not","reason":"project-specific heading"},{"id":"t2725","label":"not","reason":"code"}]

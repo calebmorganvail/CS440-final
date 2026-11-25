@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t2251",
+  "pattern": "when creating a watcher, you specify an address, a blockchain network, an event type, a webhook url, and the number of confirmation blocks to wait before triggering.",
+  "example": "When creating a watcher, you specify an address, a blockchain network, an event type, a webhook URL, and the number of confirmation blocks to wait before triggering.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2252",
+  "pattern": "<x> instead of",
+  "example": "`PlaybookRepository.snapshot_then_upsert` instead of",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2253",
+  "pattern": "| tag bxc |---> xor -> tag c | tag bxc |---> xor -> tag b",
+  "example": "|      tag BxC      |---> xor -> tag C   |      tag BxC      |---> xor -> tag B",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2254",
+  "pattern": "### <n>.<n> refresh",
+  "example": "### 2.7 Refresh",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2255",
+  "pattern": "- optional http server honors cli <x> over <x>, uses a safe default bind host, and",
+  "example": "- Optional HTTP server honors CLI `--port` over `server.port`, uses a safe default bind host, and",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2256",
+  "pattern": "│ │ │ ├── widgets/",
+  "example": "│   │   │   ├── widgets/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2257",
+  "pattern": "- 桌面端 skill 详情导出支持直接导出整个本地 skill 仓库 zip。",
+  "example": "- 桌面端 Skill 详情导出支持直接导出整个本地 Skill 仓库 zip。",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2258",
+  "pattern": "uint<n> constant eth_deducted_digits = <n>_<n>;",
+  "example": "uint256 constant ETH_DEDUCTED_DIGITS = 100_000;",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2259",
+  "pattern": "| backend | typescript + express (rest api, not trpc — need non-ts clients) |",
+  "example": "| Backend  | TypeScript + Express (REST API, not tRPC — need non-TS clients) |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2260",
+  "pattern": "## ui states",
+  "example": "## UI States",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2261",
+  "pattern": "| new colors fail accessibility standards | medium | low | use contrast checker tools during design, automated accessibility audits |",
+  "example": "| New colors fail accessibility standards | Medium | Low | Use contrast checker tools during design, automated accessibility audits |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2262",
+  "pattern": "#### scenario: default log level is info",
+  "example": "#### Scenario: Default log level is info",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2263",
+  "pattern": "| exchange_closes_escrow | **verified** | <x> |",
+  "example": "| exchange_closes_escrow | **Verified** | `ExchangeStateMachine.exchange_closes_escrow` |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2264",
+  "pattern": "the chronology should be refactored in four implementation clusters:",
+  "example": "The chronology should be refactored in four implementation clusters:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2265",
+  "pattern": "this rule, combined with the invariant that all loops are iterations",
+  "example": "This rule, combined with the invariant that all loops are iterations",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2266",
+  "pattern": "# add to .gitignore",
+  "example": "# Add to .gitignore",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2267",
+  "pattern": "- stale running queue item no longer blocks capacity after reconcile,",
+  "example": "- stale running queue item no longer blocks capacity after reconcile,",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2268",
+  "pattern": "#### scenario: transcription failure",
+  "example": "#### Scenario: Transcription failure",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2269",
+  "pattern": "#### scenario: default sort is newest first",
+  "example": "#### Scenario: Default sort is newest first",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2270",
+  "pattern": "| ac-<n> | acl <x> 含合法整数 n → <x> 返回 <x>；字段缺失/非整数/超界/malformed → 返回 <x> | r-<n> |",
+  "example": "| AC-4 | ACL `AccessControlProfile.extraData` 含合法整数 N → `GetAclAllowSeconds` 返回 `N * 86400`；字段缺失/非整数/超界/malformed → 返回 `MAX_ALWAYS_ALLOW_SECONDS = 31536000` | R-4 |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2271",
+  "pattern": "line <n>:",
+  "example": "Line 103:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2272",
+  "pattern": "- **when** the app starts and <x> is absent",
+  "example": "- **WHEN** the app starts and `autokpo:session` is absent",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2273",
+  "pattern": "the variable (or variables) on the left-hand side.",
+  "example": "the variable (or variables) on the left-hand side.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2274",
+  "pattern": "<n>. **agrees it's appropriate + can't do it** → mark as blocked",
+  "example": "2. **Agrees it's appropriate + can't do it** → mark as blocked",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2275",
+  "pattern": "- **fr-<n>**: system must validate all blog post metadata against defined schemas",
+  "example": "- **FR-005**: System MUST validate all blog post metadata against defined schemas",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t2251","label":"not","reason":"project-specific descriptive sentence"},
+{"id":"t2252","label":"not","reason":"mostly code placeholder fragment"},
+{"id":"t2253","label":"not","reason":"ascii diagram formatting"},
+{"id":"t2254","label":"template","reason":"generic section heading 'Refresh'"},
+{"id":"t2255","label":"not","reason":"project-specific content with CLI flags"},
+{"id":"t2256","label":"not","reason":"tree drawing formatting"},
+{"id":"t2257","label":"not","reason":"project-specific Chinese sentence"},
+{"id":"t2258","label":"not","reason":"code"},
+{"id":"t2259","label":"not","reason":"project-specific tech choice"},
+{"id":"t2260","label":"template","reason":"generic section heading"},
+{"id":"t2261","label":"not","reason":"project-specific risk table row"},
+{"id":"t2262","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2263","label":"not","reason":"project-specific table row"},
+{"id":"t2264","label":"not","reason":"project-specific sentence"},
+{"id":"t2265","label":"not","reason":"project-specific sentence fragment"},
+{"id":"t2266","label":"not","reason":"project-specific code comment"},
+{"id":"t2267","label":"not","reason":"project-specific content"},
+{"id":"t2268","label":"not","reason":"scenario title"},
+{"id":"t2269","label":"not","reason":"scenario title"},
+{"id":"t2270","label":"not","reason":"project-specific acceptance criterion row"},
+{"id":"t2271","label":"not","reason":"line reference, project-specific"},
+{"id":"t2272","label":"not","reason":"scenario line with project content"},
+{"id":"t2273","label":"not","reason":"sentence fragment, project content"},
+{"id":"t2274","label":"not","reason":"project-specific numbered item"},
+{"id":"t2275","label":"not","reason":"numbered requirement item"}
+]

@@ -1,0 +1,97 @@
+Label these lines:
+
+[
+ {
+  "id": "t1814",
+  "pattern": "- default: implementation-defined.",
+  "example": "- Default: implementation-defined.",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic field label with value",
+  "label_B": "not",
+  "reason_B": "project-specific property statement"
+ },
+ {
+  "id": "t1834",
+  "pattern": "# feature specification: plataforma de inversiones con ia",
+  "example": "# Feature Specification: Plataforma de Inversiones con IA",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "title naming a specific project",
+  "label_B": "template",
+  "reason_B": "Spec-kit title heading with generic label"
+ },
+ {
+  "id": "t1856",
+  "pattern": "### resolution algorithm",
+  "example": "### Resolution Algorithm",
+  "tool": "adhoc_other",
+  "label_A": "not",
+  "reason_A": "Heading naming a specific project component",
+  "label_B": "template",
+  "reason_B": "Generic section heading"
+ },
+ {
+  "id": "t1863",
+  "pattern": "safe.",
+  "example": "safe.",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "Fragment of project sentence",
+  "label_B": "template",
+  "reason_B": "Generic fragment, fits any spec"
+ },
+ {
+  "id": "t1867",
+  "pattern": "- error messages should be clear and helpful",
+  "example": "- Error messages should be clear and helpful",
+  "tool": "specs_generic",
+  "label_A": "not",
+  "reason_A": "Project requirement sentence",
+  "label_B": "template",
+  "reason_B": "Generic requirement fits any spec"
+ },
+ {
+  "id": "t1925",
+  "pattern": "**document:** <x>",
+  "example": "**Document:** `PENDING → APPROVED | REJECTED`",
+  "tool": "docs_embedded",
+  "label_A": "template",
+  "reason_A": "field label with filled-in value",
+  "label_B": "not",
+  "reason_B": "field label with project-specific value"
+ },
+ {
+  "id": "t1939",
+  "pattern": "### main command",
+  "example": "### Main Command",
+  "tool": "adhoc_other",
+  "label_A": "not",
+  "reason_A": "heading naming specific component",
+  "label_B": "template",
+  "reason_B": "Generic section heading"
+ },
+ {
+  "id": "t1943",
+  "pattern": "- what happens if migration fails partway through processing posts?",
+  "example": "- What happens if migration fails partway through processing posts?",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "project-specific edge case question",
+  "label_B": "template",
+  "reason_B": "Generic edge case question template"
+ },
+ {
+  "id": "t1989",
+  "pattern": "### concurrency model",
+  "example": "### Concurrency Model",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "names specific technical component",
+  "label_B": "template",
+  "reason_B": "generic section heading"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1814","label":"not","reason":"project-specific property statement, not generic structure"},{"id":"t1834","label":"not","reason":"title names specific project (Spanish AI investment platform)"},{"id":"t1856","label":"not","reason":"names specific algorithm component, rule 7-like"},{"id":"t1863","label":"not","reason":"fragment of project sentence"},{"id":"t1867","label":"not","reason":"normal requirement sentence written for project (rule 11)"},{"id":"t1925","label":"template","reason":"field label with filled-in value (rule 2)"},{"id":"t1939","label":"not","reason":"names specific component of the project"},{"id":"t1943","label":"not","reason":"project-specific edge case question mentioning migration and posts"},{"id":"t1989","label":"not","reason":"names specific technical component"}]

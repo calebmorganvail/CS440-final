@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1301",
+  "pattern": "\"anchor\": \"start\", \"baseline\": \"alphabetic\", \"maxwidth\": <n>, \"lineheight\": <n>.<n>}",
+  "example": "\"anchor\": \"start\", \"baseline\": \"alphabetic\", \"maxWidth\": 200, \"lineHeight\": 1.2}",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1302",
+  "pattern": "└── images/",
+  "example": "└── images/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1303",
+  "pattern": "- <x> (新增)",
+  "example": "- `backend/app/services/market_data_publisher.py` (新增)",
+  "tool": "trae"
+ },
+ {
+  "id": "t1304",
+  "pattern": "### requirement: dashboard empty state",
+  "example": "### Requirement: Dashboard empty state",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1305",
+  "pattern": "## tool contract",
+  "example": "## Tool Contract",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1306",
+  "pattern": "vars: {dictionary}",
+  "example": "vars: {dictionary}",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1307",
+  "pattern": "the artifact digest must not change between environments.",
+  "example": "The artifact digest must not change between environments.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1308",
+  "pattern": "#### scenario: authenticated user higher quota",
+  "example": "#### Scenario: Authenticated user higher quota",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1309",
+  "pattern": "- mark belief dirty when evidence policy changes.",
+  "example": "- Mark belief dirty when evidence policy changes.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1310",
+  "pattern": "- **then** the system shall return <n> forbidden",
+  "example": "- **THEN** the system SHALL return 403 Forbidden",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1311",
+  "pattern": "├────────────────────────────────┴────────────────────────────────────┤",
+  "example": "├────────────────────────────────┴────────────────────────────────────┤",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1312",
+  "pattern": "| 全部记忆不可用 | 仅依赖 context engine 的 rules 和 immediate 层 | 等同无记忆模式，基础功能完整 |",
+  "example": "| 全部记忆不可用                 | 仅依赖 Context Engine 的 Rules 和 Immediate 层 | 等同无记忆模式，基础功能完整 |",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1313",
+  "pattern": "### d. glossary",
+  "example": "### D. Glossary",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1314",
+  "pattern": "├── postcss.config.js",
+  "example": "├── postcss.config.js",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1315",
+  "pattern": "- when <x> is sent",
+  "example": "- WHEN `req.Mode=\"\"` is sent",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1316",
+  "pattern": "judge_model: gpt-<n>.<n>",
+  "example": "judge_model: gpt-4.1",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1317",
+  "pattern": "| downarrowbuttonstyles | custom styles for the down arrow button. note: the buttons are in a checked state when arrow keys are used to increment/decrement the spinbutton. use rootchecked instead of rootpressed for styling when that is the case. |",
+  "example": "| downArrowButtonStyles    | Custom styles for the down arrow button. Note: The buttons are in a checked state when arrow keys are used to increment/decrement the SpinButton. Use rootChecked instead of rootPressed for styling when that is the case.                                                                                                                                                                                                                                    |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1318",
+  "pattern": "- phone",
+  "example": "- Phone",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1319",
+  "pattern": "return new;",
+  "example": "RETURN NEW;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1320",
+  "pattern": "- assignees",
+  "example": "- Assignees",
+  "tool": "dot_specs"
+ },
+ {
+  "id": "t1321",
+  "pattern": "## <n>. 产品概述",
+  "example": "## 1. 产品概述",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1322",
+  "pattern": "top-level environment are frozen. because all the global variables of",
+  "example": "top-level environment are frozen. Because all the global variables of",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1323",
+  "pattern": "- **fr-<n>**: sent messages appear immediately in chat history (optimistic ui)",
+  "example": "- **FR-004**: Sent messages appear immediately in chat history (optimistic UI)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1324",
+  "pattern": "- email sending",
+  "example": "- Email sending",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1325",
+  "pattern": "<n>. **writing memory**",
+  "example": "2. **Writing Memory**",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1301","label":"not","reason":"code/JSON fragment"},
+{"id":"t1302","label":"not","reason":"directory tree formatting"},
+{"id":"t1303","label":"not","reason":"project-specific file path"},
+{"id":"t1304","label":"not","reason":"named requirement title"},
+{"id":"t1305","label":"template","reason":"generic section heading"},
+{"id":"t1306","label":"not","reason":"code/config line"},
+{"id":"t1307","label":"not","reason":"project-specific sentence"},
+{"id":"t1308","label":"not","reason":"named scenario title"},
+{"id":"t1309","label":"not","reason":"project-specific content"},
+{"id":"t1310","label":"not","reason":"scenario line with project content"},
+{"id":"t1311","label":"not","reason":"box-drawing formatting"},
+{"id":"t1312","label":"not","reason":"project-specific table row"},
+{"id":"t1313","label":"template","reason":"generic glossary heading"},
+{"id":"t1314","label":"not","reason":"file tree entry"},
+{"id":"t1315","label":"not","reason":"scenario line with project content"},
+{"id":"t1316","label":"not","reason":"config line"},
+{"id":"t1317","label":"not","reason":"project-specific table row"},
+{"id":"t1318","label":"not","reason":"project-specific list item"},
+{"id":"t1319","label":"not","reason":"code"},
+{"id":"t1320","label":"not","reason":"project-specific list item"},
+{"id":"t1321","label":"template","reason":"generic heading: product overview"},
+{"id":"t1322","label":"not","reason":"prose fragment from project"},
+{"id":"t1323","label":"not","reason":"numbered requirement item"},
+{"id":"t1324","label":"not","reason":"project-specific list item"},
+{"id":"t1325","label":"not","reason":"project-specific list item"}]

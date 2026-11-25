@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2976",
+  "pattern": "│ └── validators.ts",
+  "example": "│       └── validators.ts",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2977",
+  "pattern": "- **when** user runs <x> in a directory without <x>",
+  "example": "- **WHEN** user runs `git vmr init` in a directory without `.gitvmr/`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2978",
+  "pattern": "| <x> | plugin registration 및 runtime schema 관리 |",
+  "example": "| `pkg/adapter/opencode/opencode_config.go` | plugin registration 및 runtime schema 관리 |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2979",
+  "pattern": "- 상태바 라인(tmux status-line 패턴) 제거",
+  "example": "- 상태바 라인(tmux status-line 패턴) 제거",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2980",
+  "pattern": "- linear, idempotent cleanup operations",
+  "example": "- Linear, idempotent cleanup operations",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2981",
+  "pattern": "├── conftest.py",
+  "example": "├── conftest.py",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2982",
+  "pattern": "**non-goals**",
+  "example": "**Non-goals**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2983",
+  "pattern": "search for journalists and reporters by name, publication, location, or coverage area. returns journalist profiles with their associated sources, locations, and publishing activity. perigon maintains a database of <n>,<n>+ journalists and systematically maps articles to their authors.",
+  "example": "Search for journalists and reporters by name, publication, location, or coverage area. Returns journalist profiles with their associated sources, locations, and publishing activity. Perigon maintains a database of 230,000+ journalists and systematically maps articles to their authors.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2984",
+  "pattern": "## <n>. 测试要点",
+  "example": "## 14. 测试要点",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2985",
+  "pattern": "// watch mode",
+  "example": "// Watch mode",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2986",
+  "pattern": "$hashstring = <x>::tostring($hashbytes) -replace '-', ''",
+  "example": "$hashString = [System.BitConverter]::ToString($hashBytes) -replace '-', ''",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2987",
+  "pattern": "# jwt 配置",
+  "example": "# JWT 配置",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2988",
+  "pattern": "- **yang module**: a yang data model supported by a gnmi target,",
+  "example": "- **YANG Module**: A YANG data model supported by a gNMI target,",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2989",
+  "pattern": "* tables with <x> will be read correctly by older readers if <x> is always null for optional fields. otherwise, old readers will default optional columns with null. old readers will fail to read required fields which are populated by <x> because that default is not supported.",
+  "example": "* Tables with `initial-default` will be read correctly by older readers if `initial-default` is always null for optional fields. Otherwise, old readers will default optional columns with null. Old readers will fail to read required fields which are populated by `initial-default` because that default is not supported.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2990",
+  "pattern": "- keep player collision consistent near edges.",
+  "example": "- Keep player collision consistent near edges.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2991",
+  "pattern": "## writing principles",
+  "example": "## Writing Principles",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2992",
+  "pattern": "<x> shall registrar cada deuda tecnica con un identificador unico (<x>) y campos minimos obligatorios: origen (<x>), clasificacion, estado, impacto, esfuerzo, prioridad, owner, fecha objetivo, trigger de pago y referencias de evidencia.",
+  "example": "`DEUDA_TECNICA.md` SHALL registrar cada deuda tecnica con un identificador unico (`DT-*`) y campos minimos obligatorios: origen (`H-*`), clasificacion, estado, impacto, esfuerzo, prioridad, owner, fecha objetivo, trigger de pago y referencias de evidencia.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2993",
+  "pattern": "\"settings\": {",
+  "example": "\"settings\": {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2994",
+  "pattern": "- <x> option c: research-focused (papers/, baselines/, experiments/, analysis/)",
+  "example": "- [ ] Option C: Research-focused (papers/, baselines/, experiments/, analysis/)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2995",
+  "pattern": "example skeleton:",
+  "example": "Example skeleton:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2996",
+  "pattern": "headers: record<string, string>;",
+  "example": "headers: Record<string, string>;",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2997",
+  "pattern": "with optional fields:",
+  "example": "With optional fields:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2998",
+  "pattern": "the backend serves a hand-written openapi <n>.<n>.<n> spec as a static json value. it is not auto-generated from route metadata. this avoids a macro or build-step dependency and keeps the spec explicit.",
+  "example": "The backend serves a hand-written OpenAPI 3.1.0 spec as a static JSON value. It is not auto-generated from route metadata. This avoids a macro or build-step dependency and keeps the spec explicit.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2999",
+  "pattern": "## 要件",
+  "example": "## 要件",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t3000",
+  "pattern": "a node using multiple extensions.",
+  "example": "A node using multiple extensions.",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2976","label":"not","reason":"file tree formatting with project filename"},
+{"id":"t2977","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t2978","label":"not","reason":"table row naming specific file path"},
+{"id":"t2979","label":"not","reason":"project-specific content line"},
+{"id":"t2980","label":"not","reason":"project-specific bullet"},
+{"id":"t2981","label":"not","reason":"file tree line"},
+{"id":"t2982","label":"template","reason":"generic non-goals label"},
+{"id":"t2983","label":"not","reason":"product-specific description"},
+{"id":"t2984","label":"template","reason":"numbered generic heading: testing points"},
+{"id":"t2985","label":"not","reason":"code comment"},
+{"id":"t2986","label":"not","reason":"code"},
+{"id":"t2987","label":"not","reason":"heading naming specific technology JWT"},
+{"id":"t2988","label":"not","reason":"project-specific entity definition"},
+{"id":"t2989","label":"not","reason":"project-specific prose"},
+{"id":"t2990","label":"not","reason":"project-specific requirement"},
+{"id":"t2991","label":"template","reason":"generic section heading"},
+{"id":"t2992","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t2993","label":"not","reason":"code/JSON"},
+{"id":"t2994","label":"not","reason":"project-specific option"},
+{"id":"t2995","label":"template","reason":"generic label"},
+{"id":"t2996","label":"not","reason":"code"},
+{"id":"t2997","label":"template","reason":"generic lead-in phrase"},
+{"id":"t2998","label":"not","reason":"project-specific prose"},
+{"id":"t2999","label":"template","reason":"generic heading: requirements"},
+{"id":"t3000","label":"not","reason":"project-specific content"}]

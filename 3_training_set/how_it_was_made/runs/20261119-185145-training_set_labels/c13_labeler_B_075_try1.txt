@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t2676",
+  "pattern": "the language.",
+  "example": "the language.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2677",
+  "pattern": "#### scenario: buffer overflow",
+  "example": "#### Scenario: Buffer overflow",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2678",
+  "pattern": "after closing modal)",
+  "example": "after closing modal)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2679",
+  "pattern": "#### scenario: sidebar hidden on mobile",
+  "example": "#### Scenario: Sidebar hidden on mobile",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2680",
+  "pattern": "teamwork supports two authentication methods:",
+  "example": "Teamwork supports two authentication methods:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2681",
+  "pattern": "- **context**: background information to help mem understand how the input relates to existing knowledge (e.g., \"this is related to my project alpha research\").",
+  "example": "- **Context**: background information to help Mem understand how the input relates to existing knowledge (e.g., \"This is related to my Project Alpha research\").",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2682",
+  "pattern": "velocity and ci/cd automation. without it, developers cannot efficiently build",
+  "example": "velocity and CI/CD automation. Without it, developers cannot efficiently build",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2683",
+  "pattern": "- users can update their name and username at any time (new username must be available)",
+  "example": "- Users can update their name and username at any time (new username must be available)",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2684",
+  "pattern": "kind: itemkind;",
+  "example": "kind: ItemKind;",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2685",
+  "pattern": "date: \"<n>-<n>-<n>\"",
+  "example": "date: \"2026-02-07\"",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2686",
+  "pattern": "│ ├── button.tsx",
+  "example": "│       ├── Button.tsx",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2687",
+  "pattern": "### user story <n> - prevent future null-salt keys (priority: p<n>)",
+  "example": "### User Story 2 - Prevent Future NULL-Salt Keys (Priority: P2)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2688",
+  "pattern": ".refine(",
+  "example": ".refine(",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2689",
+  "pattern": "- **when** <x> is called and then <x> is invoked",
+  "example": "- **WHEN** `Subscribe` is called and then `Sync` is invoked",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2690",
+  "pattern": "- **when** the worker receives an <x> and the user code raises an exception",
+  "example": "- **WHEN** the Worker receives an `ExecuteRequest` and the user code raises an exception",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2691",
+  "pattern": "- **fr-<n>**: the extension must search modified files for expected symbols, patterns, or behaviors described in the task (function names, type definitions, configuration entries, filter logic, etc.).",
+  "example": "- **FR-014**: The extension MUST search modified files for expected symbols, patterns, or behaviors described in the task (function names, type definitions, configuration entries, filter logic, etc.).",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2692",
+  "pattern": "## 인터페이스",
+  "example": "## 인터페이스",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2693",
+  "pattern": "the response message is a four-element array, shown below.",
+  "example": "The response message is a four-element array, shown below.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2694",
+  "pattern": "configuration). the filter must operate on test unit ids (not names) and must",
+  "example": "configuration). The filter MUST operate on test unit IDs (not names) and MUST",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2695",
+  "pattern": "### repository",
+  "example": "### Repository",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2696",
+  "pattern": "\"accountid\": \"acc_<n>\",",
+  "example": "\"accountId\": \"acc_001\",",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2697",
+  "pattern": "the system shall expose an adjustable similarity threshold (range <n>.<n>–<n>.<n>, default <n>.<n>) in the settings embedding block that controls the minimum cosine similarity required for a question pair to qualify as a connection card candidate.",
+  "example": "The system SHALL expose an adjustable similarity threshold (range 0.40–0.95, default 0.65) in the Settings embedding block that controls the minimum cosine similarity required for a question pair to qualify as a connection card candidate.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2698",
+  "pattern": "\"confidence\": <<n>.<n>-<n>.<n>>,",
+  "example": "\"confidence\": <0.0-1.0>,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2699",
+  "pattern": "├── definitions/",
+  "example": "├── definitions/",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2700",
+  "pattern": "src/app/",
+  "example": "src/app/",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t2676","label":"not","reason":"project-specific sentence fragment"},
+{"id":"t2677","label":"not","reason":"scenario title, rule 6"},
+{"id":"t2678","label":"not","reason":"sentence fragment of project content"},
+{"id":"t2679","label":"not","reason":"scenario title, rule 6"},
+{"id":"t2680","label":"not","reason":"project-specific prose"},
+{"id":"t2681","label":"not","reason":"product-specific content"},
+{"id":"t2682","label":"not","reason":"project prose fragment"},
+{"id":"t2683","label":"not","reason":"project-specific requirement"},
+{"id":"t2684","label":"not","reason":"code"},
+{"id":"t2685","label":"not","reason":"front matter value, code-like"},
+{"id":"t2686","label":"not","reason":"tree formatting with filename"},
+{"id":"t2687","label":"not","reason":"numbered user story with specific title"},
+{"id":"t2688","label":"not","reason":"code"},
+{"id":"t2689","label":"not","reason":"scenario line, rule 5"},
+{"id":"t2690","label":"not","reason":"scenario line, rule 5"},
+{"id":"t2691","label":"not","reason":"ID'd requirement item"},
+{"id":"t2692","label":"template","reason":"non-English generic heading: Interface"},
+{"id":"t2693","label":"not","reason":"project-specific sentence"},
+{"id":"t2694","label":"not","reason":"project prose fragment"},
+{"id":"t2695","label":"template","reason":"generic section heading"},
+{"id":"t2696","label":"not","reason":"JSON code"},
+{"id":"t2697","label":"not","reason":"project-specific requirement"},
+{"id":"t2698","label":"not","reason":"JSON code"},
+{"id":"t2699","label":"not","reason":"tree formatting with directory name"},
+{"id":"t2700","label":"not","reason":"project path"}
+]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1801",
+  "pattern": "- **deleted** (<x>): triggered when a repository is hard deleted.",
+  "example": "- **Deleted** (`repo:deleted`): Triggered when a repository is hard deleted.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1802",
+  "pattern": "│ └── health-server.js",
+  "example": "│   └── health-server.js",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1803",
+  "pattern": "| entity | description | key attributes |",
+  "example": "| Entity | Description | Key Attributes |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1804",
+  "pattern": "- e<n>e/smoke.spec.ts",
+  "example": "- e2e/smoke.spec.ts",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1805",
+  "pattern": "when a learning entry is injected into a prompt, the system shall increment its <x>.",
+  "example": "WHEN a learning entry is injected into a prompt, THE SYSTEM SHALL increment its `reuse_count`.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1806",
+  "pattern": "- **then** the downstream stream emits a <x> event for that response id",
+  "example": "- **THEN** the downstream stream emits a `response.in_progress` event for that response id",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1807",
+  "pattern": "# <n>. update constitution via /speckit.constitution",
+  "example": "# 12. Update constitution via /speckit.constitution",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1808",
+  "pattern": "the codec header contains zero or one integer. if the codec header is empty, then the encoded delta stream must be empty, and the regenerated stream is empty. otherwise, the codec header contains the first element of the regenerated stream, and the integer width of the encoded stream must be the same as the width of the integer in the codec header.",
+  "example": "The codec header contains zero or one integer. If the codec header is empty, then the encoded delta stream must be empty, and the regenerated stream is empty. Otherwise, the codec header contains the first element of the regenerated stream, and the integer width of the encoded stream must be the same as the width of the integer in the codec header.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1809",
+  "pattern": "<n>. verificar firma del webhook",
+  "example": "1. Verificar firma del webhook",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1810",
+  "pattern": "value json",
+  "example": "value     Json",
+  "tool": "moai"
+ },
+ {
+  "id": "t1811",
+  "pattern": "whether any set bits in a source flags value are also set in a target flags value.",
+  "example": "Whether any set bits in a source flags value are also set in a target flags value.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1812",
+  "pattern": "| fr-<n> | de-duplicate vacancies by <x> (<x>) within a single run. | must |",
+  "example": "| FR-4  | De-duplicate vacancies by `atsId` (`<jobdivaid>`) within a single run.                              | must     |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1813",
+  "pattern": "## ai touchpoints",
+  "example": "## AI Touchpoints",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1814",
+  "pattern": "- default: implementation-defined.",
+  "example": "- Default: implementation-defined.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1815",
+  "pattern": "- meeting point information",
+  "example": "- Meeting point information",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1816",
+  "pattern": "header: q.header,",
+  "example": "header: q.header,",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1817",
+  "pattern": "| <x> | <x> struct |",
+  "example": "| `CDriveInfo` | `DriveInfo` struct |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1818",
+  "pattern": "<n>. generate functional requirements ✓",
+  "example": "5. Generate Functional Requirements ✓",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1819",
+  "pattern": "- **security:** never written to disk, injected via dagger's secure secret api",
+  "example": "- **Security:** Never written to disk, injected via Dagger's secure secret API",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1820",
+  "pattern": "## formal verification with tla+",
+  "example": "## Formal Verification with TLA+",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1821",
+  "pattern": "│ ├── providers/",
+  "example": "│   ├── providers/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1822",
+  "pattern": "gate --> prod<x>",
+  "example": "Gate --> Prod[生产发布]",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1823",
+  "pattern": "<x> guards against corruption/accident, not a determined attacker — real integrity needs an",
+  "example": "`bundle.json` guards against corruption/accident, not a determined attacker — real integrity needs an",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1824",
+  "pattern": "### <n>.<n> partial state recovery (restart)",
+  "example": "### 14.3 Partial State Recovery (Restart)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1825",
+  "pattern": "- <x> substep <n>.<n> verify: temporarily write a default tailwind native color class in a tsx file, such as <x>, confirm <x> detects it and fails, then remove the temporary code.",
+  "example": "- [x] Substep 3.6 Verify: Temporarily write a default Tailwind native color class in a TSX file, such as `text-red-500`, confirm `pnpm guard` detects it and fails, then remove the temporary code.",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1801","label":"not","reason":"project-specific event description"},
+{"id":"t1802","label":"not","reason":"file tree formatting"},
+{"id":"t1803","label":"template","reason":"generic table header from spec template"},
+{"id":"t1804","label":"not","reason":"project-specific file path"},
+{"id":"t1805","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t1806","label":"not","reason":"scenario line with project content"},
+{"id":"t1807","label":"template","reason":"speckit template step instruction"},
+{"id":"t1808","label":"not","reason":"project-specific normative prose"},
+{"id":"t1809","label":"not","reason":"project-specific step"},
+{"id":"t1810","label":"not","reason":"code/schema field"},
+{"id":"t1811","label":"not","reason":"project-specific description sentence"},
+{"id":"t1812","label":"not","reason":"numbered requirement item"},
+{"id":"t1813","label":"not","reason":"project-specific heading about AI touchpoints"},
+{"id":"t1814","label":"template","reason":"generic field label with value"},
+{"id":"t1815","label":"not","reason":"project-specific content item"},
+{"id":"t1816","label":"not","reason":"code"},
+{"id":"t1817","label":"not","reason":"specific component mapping"},
+{"id":"t1818","label":"template","reason":"speckit generic execution flow step"},
+{"id":"t1819","label":"not","reason":"names specific technology, project content"},
+{"id":"t1820","label":"not","reason":"heading naming specific technology TLA+"},
+{"id":"t1821","label":"not","reason":"file tree formatting"},
+{"id":"t1822","label":"not","reason":"diagram code"},
+{"id":"t1823","label":"not","reason":"project-specific sentence"},
+{"id":"t1824","label":"not","reason":"project-specific numbered heading"},
+{"id":"t1825","label":"not","reason":"project-specific task item"}]

@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t1226",
+  "pattern": "- event journaling and replay",
+  "example": "- Event journaling and replay",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1227",
+  "pattern": "- <x> all existing tests still pass",
+  "example": "- [ ] All existing tests still pass",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1228",
+  "pattern": "- **nfr-<n>**: automatic retry with exponential backoff for transient failures (<n> retries max)",
+  "example": "- **NFR-016**: Automatic retry with exponential backoff for transient failures (3 retries max)",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1229",
+  "pattern": "the spec does not require any built-in vcs or repository bootstrap behavior.",
+  "example": "The spec does not require any built-in VCS or repository bootstrap behavior.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1230",
+  "pattern": "service --> repository",
+  "example": "Service --> Repository",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1231",
+  "pattern": "# build image",
+  "example": "# Build image",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1232",
+  "pattern": "- url: <x>",
+  "example": "- URL: `/students`",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1233",
+  "pattern": "**user stories**:",
+  "example": "**User Stories**:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1234",
+  "pattern": "| function | parameters | description |",
+  "example": "| Function | Parameters | Description |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1235",
+  "pattern": "/header.tsx",
+  "example": "/Header.tsx",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1236",
+  "pattern": "utilities:",
+  "example": "Utilities:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1237",
+  "pattern": "{\"type\": \"text\", \"x\": <n>, \"y\": <n>, \"text\": \"q<n> - q<n> - q<n>\", \"anchor\": \"middle\", \"baseline\": \"middle\", \"style\": {\"fill\": \"#<n>\", \"fontsize\": <n>}}",
+  "example": "{\"type\": \"text\", \"x\": 400, \"y\": 410, \"text\": \"Q1 - Q2 - Q3\", \"anchor\": \"middle\", \"baseline\": \"middle\", \"style\": {\"fill\": \"#666\", \"fontSize\": 14}}",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1238",
+  "pattern": "### feedback",
+  "example": "### Feedback",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1239",
+  "pattern": "## multi-browse",
+  "example": "## Multi-browse",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1240",
+  "pattern": "these are the main data types built in to the interpreter:",
+  "example": "These are the main data types built in to the interpreter:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1241",
+  "pattern": "- <x> **cost tracking** — agents report token usage, per-agent/task/company visibility",
+  "example": "- [ ] **Cost tracking** — Agents report token usage, per-Agent/task/Company visibility",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1242",
+  "pattern": "| confidential amounts/balances | supported | private notes |",
+  "example": "| Confidential amounts/balances         | Supported | Private notes                              |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1243",
+  "pattern": "- transitions",
+  "example": "- Transitions",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1244",
+  "pattern": "- **documentation format**: python docstrings following pep <n> conventions",
+  "example": "- **Documentation Format**: Python docstrings following PEP 257 conventions",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1245",
+  "pattern": "- **when** <x> exits with a non-zero code",
+  "example": "- **WHEN** `terraform apply` exits with a non-zero code",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1246",
+  "pattern": "│ ├── __init__.py",
+  "example": "│   ├── __init__.py",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1247",
+  "pattern": "class character {",
+  "example": "class Character {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1248",
+  "pattern": "<n>. **given** an authenticated user context, **when** the ai agent calls <x> with title \"team meeting\" and description \"discuss q<n> roadmap\", **then** both title and description are persisted and returned in the task object",
+  "example": "2. **Given** an authenticated user context, **When** the AI agent calls `add_task` with title \"Team meeting\" and description \"Discuss Q1 roadmap\", **Then** both title and description are persisted and returned in the task object",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1249",
+  "pattern": "post<x>",
+  "example": "POST[\"Postprocess\\nderived fields, projections,\\nprobes, global integrals\"]",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1250",
+  "pattern": "### repo",
+  "example": "### Repo",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1226","label":"not","reason":"project-specific feature item"},
+{"id":"t1227","label":"template","reason":"generic checklist item, fits any spec"},
+{"id":"t1228","label":"not","reason":"ID'd requirement item"},
+{"id":"t1229","label":"not","reason":"project-specific sentence"},
+{"id":"t1230","label":"not","reason":"diagram code"},
+{"id":"t1231","label":"not","reason":"code comment"},
+{"id":"t1232","label":"not","reason":"project-specific endpoint value"},
+{"id":"t1233","label":"template","reason":"generic field label"},
+{"id":"t1234","label":"template","reason":"generic table header"},
+{"id":"t1235","label":"not","reason":"project-specific file name"},
+{"id":"t1236","label":"not","reason":"project-specific list label"},
+{"id":"t1237","label":"not","reason":"code/JSON"},
+{"id":"t1238","label":"template","reason":"generic section heading"},
+{"id":"t1239","label":"not","reason":"project-specific feature heading"},
+{"id":"t1240","label":"not","reason":"project-specific sentence"},
+{"id":"t1241","label":"not","reason":"project-specific feature item"},
+{"id":"t1242","label":"not","reason":"project-specific table row"},
+{"id":"t1243","label":"not","reason":"project-specific list item"},
+{"id":"t1244","label":"not","reason":"project-specific requirement content"},
+{"id":"t1245","label":"not","reason":"scenario line with project content"},
+{"id":"t1246","label":"not","reason":"directory tree formatting"},
+{"id":"t1247","label":"not","reason":"code"},
+{"id":"t1248","label":"not","reason":"project-specific scenario"},
+{"id":"t1249","label":"not","reason":"diagram code"},
+{"id":"t1250","label":"template","reason":"generic section heading"}
+]

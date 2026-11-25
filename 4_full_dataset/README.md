@@ -19,3 +19,5 @@
 | spec_id | pattern_id | count |
 |---|---|---|
 | 00001b3c90f61e5c | 1 | 1 |
+
+How this data was made (code, intermediate files, agent logs): [how_it_was_made/](how_it_was_made/)

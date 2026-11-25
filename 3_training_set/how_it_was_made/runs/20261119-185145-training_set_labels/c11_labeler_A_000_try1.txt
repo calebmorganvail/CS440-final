@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2201",
+  "pattern": "## schemas",
+  "example": "## Schemas",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2202",
+  "pattern": "#### scenario: compact 성공 시 finalize",
+  "example": "#### Scenario: compact 성공 시 finalize",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2203",
+  "pattern": "// e<n>e/tests/forms.spec.ts",
+  "example": "// e2e/tests/forms.spec.ts",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2204",
+  "pattern": "│ ☐ acme-org/api-standards │",
+  "example": "│ ☐ acme-org/api-standards      │",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2205",
+  "pattern": "## slot assignment",
+  "example": "## Slot assignment",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2206",
+  "pattern": "<n>. derive encryption key from shared secret using hkdf: <x> with sha-<n>",
+  "example": "3. Derive encryption key from shared secret using HKDF: `crypto.subtle.deriveKey()` with SHA-256",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2207",
+  "pattern": "timestamp updated_at",
+  "example": "timestamp updated_at",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2208",
+  "pattern": "- workflow-specific success often means \"reached the next handoff state\" (for example",
+  "example": "- Workflow-specific success often means \"reached the next handoff state\" (for example",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2209",
+  "pattern": "console.error(chalk.red(<x>, error.message));",
+  "example": "console.error(chalk.red(`Failed to test ${url}:`, error.message));",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2210",
+  "pattern": "- 提案管理ページから編集できます",
+  "example": "- 提案管理ページから編集できます",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2211",
+  "pattern": "- **when** a job is submitted with <x>",
+  "example": "- **WHEN** a job is submitted with `Requirements{Tools: [\"claude_code\"], GPURequired: true}`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2212",
+  "pattern": "- what happens when a translation key is missing in one locale while present in the other?",
+  "example": "- What happens when a translation key is missing in one locale while present in the other?",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2213",
+  "pattern": "- detailed stats bars (<n> stats)",
+  "example": "- Detailed stats bars (10 stats)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2214",
+  "pattern": "## task list",
+  "example": "## Task List",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2215",
+  "pattern": "├── persistence.py # json save/load for sessions and results",
+  "example": "├── persistence.py       # JSON save/load for sessions and results",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2216",
+  "pattern": "if it's true, it evaluates <x> and yields its value;",
+  "example": "If it's true, it evaluates `a` and yields its value;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2217",
+  "pattern": "failure rate, error distribution, and predicted replacement date.",
+  "example": "failure rate, error distribution, and predicted replacement date.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2218",
+  "pattern": "### how",
+  "example": "### How",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2219",
+  "pattern": "| 命令 | 说明 |",
+  "example": "| 命令 | 说明 |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2220",
+  "pattern": "### additional dependencies",
+  "example": "### Additional Dependencies",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2221",
+  "pattern": "directories.",
+  "example": "directories.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2222",
+  "pattern": "- network timeout: <x>",
+  "example": "- Network timeout: `30000 ms`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2223",
+  "pattern": "#### scenario: header structure",
+  "example": "#### Scenario: Header structure",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2224",
+  "pattern": "- **and** the request does not contain a valid trusted proxy identity",
+  "example": "- **AND** the request does not contain a valid trusted proxy identity",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2225",
+  "pattern": "## ui 要件",
+  "example": "## UI 要件",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2201","label":"template","reason":"generic section heading"},
+{"id":"t2202","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2203","label":"not","reason":"code comment with file path"},
+{"id":"t2204","label":"not","reason":"box-drawing formatting with project content"},
+{"id":"t2205","label":"not","reason":"project-specific heading"},
+{"id":"t2206","label":"not","reason":"project-specific step with technology"},
+{"id":"t2207","label":"not","reason":"code/schema line"},
+{"id":"t2208","label":"not","reason":"project-written sentence"},
+{"id":"t2209","label":"not","reason":"code"},
+{"id":"t2210","label":"not","reason":"project-specific Japanese sentence"},
+{"id":"t2211","label":"not","reason":"scenario line with project content"},
+{"id":"t2212","label":"not","reason":"project-specific edge case question"},
+{"id":"t2213","label":"not","reason":"project-specific content"},
+{"id":"t2214","label":"template","reason":"generic section heading"},
+{"id":"t2215","label":"not","reason":"file tree with project files"},
+{"id":"t2216","label":"not","reason":"project prose with code"},
+{"id":"t2217","label":"not","reason":"project-specific sentence fragment"},
+{"id":"t2218","label":"template","reason":"generic section heading"},
+{"id":"t2219","label":"template","reason":"generic table header: command, description"},
+{"id":"t2220","label":"template","reason":"generic section heading"},
+{"id":"t2221","label":"not","reason":"sentence fragment, project content"},
+{"id":"t2222","label":"not","reason":"project-specific setting value"},
+{"id":"t2223","label":"not","reason":"scenario title"},
+{"id":"t2224","label":"not","reason":"scenario line with project content"},
+{"id":"t2225","label":"template","reason":"generic heading: UI requirements"}]

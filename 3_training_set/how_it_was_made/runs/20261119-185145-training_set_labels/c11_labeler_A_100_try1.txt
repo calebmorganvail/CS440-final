@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t2301",
+  "pattern": "eip-<n> personal_sign prefixes the message with <x> before signing.",
+  "example": "EIP-191 personal_sign prefixes the message with `\"\\x19Ethereum Signed Message:\\n\" + len(message_bytes)` before signing.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2302",
+  "pattern": "ip<n>location (via ip<n>location.io) is an ip intelligence service that provides geolocation data, proxy/vpn detection, domain whois lookups, and hosted domain lookups based on ip addresses. there are <n> types of apis: ip geolocation api, bulk ip geolocation api, domain whois api, and hosted domain api. the rest api supports both ipv<n> and ipv<n> address lookup.",
+  "example": "IP2Location (via IP2Location.io) is an IP intelligence service that provides geolocation data, proxy/VPN detection, domain WHOIS lookups, and hosted domain lookups based on IP addresses. There are 4 types of APIs: IP geolocation API, bulk IP geolocation API, Domain WHOIS API, and Hosted Domain API. The REST API supports both IPv4 and IPv6 address lookup.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2303",
+  "pattern": "| any | <x> | <x> |",
+  "example": "| any | `False` | `DataflowCreatePythonJobOperator` |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2304",
+  "pattern": "\"content\": <x>",
+  "example": "\"content\": [...]",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2305",
+  "pattern": "- <x> conversores de formato",
+  "example": "- [ ] Conversores de formato",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2306",
+  "pattern": "- and there is a <x> header",
+  "example": "- AND there is a `Chat-Version` header",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2307",
+  "pattern": "* it then determines whether to proceed with payment based on the terms (e.g., cost, asset, network).",
+  "example": "* It then determines whether to proceed with payment based on the terms (e.g., cost, asset, network).",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2308",
+  "pattern": "<n>. add keyword detection for clear-cut cases",
+  "example": "3. Add keyword detection for clear-cut cases",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2309",
+  "pattern": "<portal mountnode={customelement} /> // mounted on custom element",
+  "example": "<Portal mountNode={customElement} /> // mounted on custom element",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2310",
+  "pattern": "routes.",
+  "example": "routes.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2311",
+  "pattern": "| <x> | yes | none | exact version string returned by the runtime version probe; <x> is not allowed |",
+  "example": "| `cli_version` | yes | none | exact version string returned by the runtime version probe; `unknown` is not allowed |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2312",
+  "pattern": "- **then** the command exits <n>",
+  "example": "- **THEN** the command exits 0",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2313",
+  "pattern": "workspace root:",
+  "example": "Workspace root:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2314",
+  "pattern": "all <n> pwa tests now pass.",
+  "example": "All 12 PWA tests now pass.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2315",
+  "pattern": "### e<n>.<n> — <x> / <x>: pair mutation",
+  "example": "### E4.2 — `set-car!` / `set-cdr!`: Pair mutation",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2316",
+  "pattern": "- **fr-<n>**: system must catch and surface errors from <x> instead of silently timing out",
+  "example": "- **FR-002**: System MUST catch and surface errors from `supabase.auth.getSession()` instead of silently timing out",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2317",
+  "pattern": "\"matplotlib>=<n>.<n>\",",
+  "example": "\"matplotlib>=3.7\",",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2318",
+  "pattern": "## <n>. page specifications",
+  "example": "## 4. Page Specifications",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2319",
+  "pattern": "comments are also allowed after conditionals (see below). some older",
+  "example": "Comments are also allowed after conditionals (see below). Some older",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2320",
+  "pattern": "<x><x><x><x>...",
+  "example": "[LUINT countOrNull][element1][element2][element3]...",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2321",
+  "pattern": "**testing**:",
+  "example": "**Testing**:",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2322",
+  "pattern": "upon successful implementation, the user is able to add new properties to the json profile file, which is illustrated in the code block below:",
+  "example": "Upon successful implementation, the user is able to add new properties to the json profile file, which is illustrated in the code block below:",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2323",
+  "pattern": "<x>(http://tools.ietf.org/html/rfc<n>) formatted date-time, it will",
+  "example": "[RFC 3339](http://tools.ietf.org/html/rfc3339) formatted date-time, it will",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2324",
+  "pattern": "- **when** cpusampler 执行采样",
+  "example": "- **WHEN** CPUSampler 执行采样",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2325",
+  "pattern": "**input**: user description: \"crear un crud de empleados con los campos clave, nombre, direccion y telefono. donde clave sea el primary key y los demas campos sean de <n> espacios.\"",
+  "example": "**Input**: User description: \"Crear un crud de empleados con los campos clave, nombre, direccion y telefono. Donde clave sea el primary key y los demas campos sean de 100 espacios.\"",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t2301","label":"not","reason":"Project-specific technical sentence about EIP-191"},
+{"id":"t2302","label":"not","reason":"Product-specific description of IP2Location"},
+{"id":"t2303","label":"not","reason":"Table row with project-specific values"},
+{"id":"t2304","label":"not","reason":"Code/JSON fragment"},
+{"id":"t2305","label":"not","reason":"Project-specific checklist item"},
+{"id":"t2306","label":"not","reason":"Scenario line with project-specific header"},
+{"id":"t2307","label":"not","reason":"Normal project sentence"},
+{"id":"t2308","label":"not","reason":"Project-specific numbered step"},
+{"id":"t2309","label":"not","reason":"Code"},
+{"id":"t2310","label":"not","reason":"Sentence fragment, project content"},
+{"id":"t2311","label":"not","reason":"Table row with project-specific field"},
+{"id":"t2312","label":"not","reason":"Scenario line, only keyword from tool"},
+{"id":"t2313","label":"template","reason":"Generic label"},
+{"id":"t2314","label":"not","reason":"Project-specific status sentence"},
+{"id":"t2315","label":"not","reason":"Heading naming specific functions"},
+{"id":"t2316","label":"not","reason":"Numbered requirement item"},
+{"id":"t2317","label":"not","reason":"Code/dependency line"},
+{"id":"t2318","label":"template","reason":"Generic numbered section heading"},
+{"id":"t2319","label":"not","reason":"Project prose fragment"},
+{"id":"t2320","label":"not","reason":"Mostly placeholders, format notation"},
+{"id":"t2321","label":"template","reason":"Generic field label"},
+{"id":"t2322","label":"not","reason":"Project-specific sentence"},
+{"id":"t2323","label":"not","reason":"Prose with link, project content"},
+{"id":"t2324","label":"not","reason":"Scenario line with project content"},
+{"id":"t2325","label":"not","reason":"Field label with project-specific description"}
+]

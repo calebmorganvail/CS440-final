@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1251",
+  "pattern": "- \"file\"",
+  "example": "- \"file\"",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1252",
+  "pattern": "### <n>.<n> policy rules",
+  "example": "### 4.2 Policy Rules",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1253",
+  "pattern": "### statistical standards",
+  "example": "### Statistical Standards",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1254",
+  "pattern": "sectionid: string;",
+  "example": "sectionId: string;",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1255",
+  "pattern": "| <x> | authentication state, login/logout, role checks, auto-logout timer |",
+  "example": "| `auth`  | Authentication state, login/logout, role checks, auto-logout timer |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1256",
+  "pattern": "- 재시도 옵션 제공",
+  "example": "- 재시도 옵션 제공",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1257",
+  "pattern": "<x>, <x>, <x>, <x>),",
+  "example": "`succeeded`, `failed`, `skipped`, `succeeded-but-unmerged`),",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1258",
+  "pattern": "<div class='vacancy-subsection-details'><div class=\"trix-content\"> … html body … </div></div>",
+  "example": "<div class='vacancy-subsection-details'><div class=\"trix-content\"> … HTML body … </div></div>",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1259",
+  "pattern": "<x>: unknown;",
+  "example": "[key: string]: unknown;",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1260",
+  "pattern": "as a devops engineer, i want to deploy the containerized application components to a local minikube cluster using production-grade helm charts so that the application runs in a kubernetes environment with proper orchestration and resource management.",
+  "example": "As a DevOps engineer, I want to deploy the containerized application components to a local Minikube cluster using production-grade Helm charts so that the application runs in a Kubernetes environment with proper orchestration and resource management.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1261",
+  "pattern": "### card design",
+  "example": "### Card Design",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1262",
+  "pattern": "#### scenario: missing required fields",
+  "example": "#### Scenario: Missing required fields",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1263",
+  "pattern": "\"assistant_message\": {",
+  "example": "\"assistant_message\": {",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1264",
+  "pattern": "- handler mock <x> uses the abstract **contract execution result** fields.",
+  "example": "- Handler mock `result` uses the abstract **Contract Execution Result** fields.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1265",
+  "pattern": "### frame types",
+  "example": "### Frame types",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1266",
+  "pattern": "### 后续迭代",
+  "example": "### 后续迭代",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1267",
+  "pattern": "**status values:**",
+  "example": "**Status values:**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1268",
+  "pattern": "### user story <n> — gestionar y usar el watchlist (priority: p<n>)",
+  "example": "### User Story 2 — Gestionar y usar el Watchlist (Priority: P2)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1269",
+  "pattern": "- given all sources return no artwork",
+  "example": "- GIVEN all sources return no artwork",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1270",
+  "pattern": "- **fr-<n>**: system must display appropriate icons for each social media platform",
+  "example": "- **FR-008**: System MUST display appropriate icons for each social media platform",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1271",
+  "pattern": "value: string",
+  "example": "value: string",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1272",
+  "pattern": "- consistent design through structured approach",
+  "example": "- Consistent design through structured approach",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1273",
+  "pattern": "<x>, <x>, or <x>).",
+  "example": "`(`, `::`, or `{`).",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1274",
+  "pattern": "- **when** a developer reads architecture.md",
+  "example": "- **WHEN** a developer reads architecture.md",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1275",
+  "pattern": "- user sees “updated <n> seconds ago.”",
+  "example": "- User sees “Updated 30 seconds ago.”",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1251","label":"not","reason":"Mostly quoted fragment, no real generic content"},
+{"id":"t1252","label":"template","reason":"Generic section heading"},
+{"id":"t1253","label":"template","reason":"Generic section heading"},
+{"id":"t1254","label":"not","reason":"Code"},
+{"id":"t1255","label":"not","reason":"Project-specific table row"},
+{"id":"t1256","label":"not","reason":"Project-specific bullet content"},
+{"id":"t1257","label":"not","reason":"Mostly hidden code fragments"},
+{"id":"t1258","label":"not","reason":"HTML code"},
+{"id":"t1259","label":"not","reason":"Code"},
+{"id":"t1260","label":"not","reason":"Project-specific user story sentence"},
+{"id":"t1261","label":"not","reason":"Project-specific component heading"},
+{"id":"t1262","label":"not","reason":"Scenario title"},
+{"id":"t1263","label":"not","reason":"Code/JSON"},
+{"id":"t1264","label":"not","reason":"Project-specific sentence"},
+{"id":"t1265","label":"not","reason":"Project-specific heading"},
+{"id":"t1266","label":"template","reason":"Generic heading meaning 'future iterations'"},
+{"id":"t1267","label":"template","reason":"Generic label"},
+{"id":"t1268","label":"not","reason":"Specific user story title"},
+{"id":"t1269","label":"not","reason":"Scenario line, project content"},
+{"id":"t1270","label":"not","reason":"Numbered requirement item"},
+{"id":"t1271","label":"not","reason":"Code"},
+{"id":"t1272","label":"not","reason":"Project-specific bullet"},
+{"id":"t1273","label":"not","reason":"Mostly hidden code fragments"},
+{"id":"t1274","label":"not","reason":"Scenario line"},
+{"id":"t1275","label":"not","reason":"Project-specific sentence"}]

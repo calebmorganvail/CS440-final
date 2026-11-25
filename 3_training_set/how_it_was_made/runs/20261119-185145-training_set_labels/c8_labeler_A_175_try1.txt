@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1776",
+  "pattern": "- after: <x>",
+  "example": "- AFTER:  `.select(\"id, full_name, phone, email, unsubscribed_at, status\")`",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1777",
+  "pattern": "### <n>.<n> category inference",
+  "example": "### 1.3 Category Inference",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1778",
+  "pattern": "#### scenario: package is referenced",
+  "example": "#### Scenario: Package is referenced",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1779",
+  "pattern": "#### scenario: host-only module 拒绝插件 scope",
+  "example": "#### Scenario: Host-only module 拒绝插件 scope",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1780",
+  "pattern": "- 新規: <x> → <x>（ecs方式）",
+  "example": "- 新規: `wintf_ecs_window_class` → `ecs_wndproc`（ECS方式）",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1781",
+  "pattern": "separation.",
+  "example": "separation.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1782",
+  "pattern": "- existing blog system with post and author data structures",
+  "example": "- Existing blog system with post and author data structures",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1783",
+  "pattern": "### operator errors",
+  "example": "### Operator Errors",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1784",
+  "pattern": "create index if not exists idx_emb_hash on embeddings(source_id, content_hash);",
+  "example": "CREATE INDEX IF NOT EXISTS idx_emb_hash ON embeddings(source_id, content_hash);",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1785",
+  "pattern": "### backwards compatibility",
+  "example": "### Backwards Compatibility",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1786",
+  "pattern": "#### scenario: empty input",
+  "example": "#### Scenario: Empty input",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1787",
+  "pattern": "### <n>. release-cut full bake (authoritative snapshot)",
+  "example": "### 3. Release-cut full bake (authoritative snapshot)",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1788",
+  "pattern": "| zustand | <n>.x | 状态管理 |",
+  "example": "| Zustand | 4.x | 状态管理 |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1789",
+  "pattern": "- **when** a text-based pdf contract is provided",
+  "example": "- **WHEN** a text-based PDF contract is provided",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1790",
+  "pattern": "the <x> function must:",
+  "example": "The `countTokens(text: string): number` function MUST:",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1791",
+  "pattern": "- social login providers beyond google (facebook, github, etc.)",
+  "example": "- Social login providers beyond Google (Facebook, GitHub, etc.)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1792",
+  "pattern": "## version",
+  "example": "## Version",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1793",
+  "pattern": "sleepafter = \"<n>h\";",
+  "example": "sleepAfter = \"2h\";",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1794",
+  "pattern": "├── includes/",
+  "example": "├── includes/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1795",
+  "pattern": "# check container status",
+  "example": "# Check container status",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1796",
+  "pattern": "- error in error boundary itself (parent boundary catches)",
+  "example": "- Error in error boundary itself (parent boundary catches)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1797",
+  "pattern": "|-------------|----------|-------------|",
+  "example": "|-------------|----------|-------------|",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1798",
+  "pattern": "| lint/format | biome |",
+  "example": "| Lint/format | Biome |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1799",
+  "pattern": "<x> (or equivalent).",
+  "example": "`lib/i18n/locales.ts` (or equivalent).",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1800",
+  "pattern": "- event type (text - \"activity\", \"appointment\", \"birthday\", \"reminder\")",
+  "example": "- Event Type (Text - \"activity\", \"appointment\", \"birthday\", \"reminder\")",
+  "tool": "caffeine"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1776","label":"not","reason":"project-specific code change content"},
+{"id":"t1777","label":"not","reason":"numbered heading with project-specific topic"},
+{"id":"t1778","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1779","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1780","label":"not","reason":"project-specific content with code names"},
+{"id":"t1781","label":"not","reason":"sentence fragment from project text"},
+{"id":"t1782","label":"not","reason":"project-specific assumption sentence"},
+{"id":"t1783","label":"template","reason":"generic section heading"},
+{"id":"t1784","label":"not","reason":"SQL code"},
+{"id":"t1785","label":"template","reason":"generic section heading"},
+{"id":"t1786","label":"not","reason":"scenario title"},
+{"id":"t1787","label":"not","reason":"project-specific numbered heading"},
+{"id":"t1788","label":"not","reason":"table row naming specific technology"},
+{"id":"t1789","label":"not","reason":"scenario line with project content"},
+{"id":"t1790","label":"not","reason":"names a specific function"},
+{"id":"t1791","label":"not","reason":"project-specific out-of-scope item"},
+{"id":"t1792","label":"template","reason":"generic section heading"},
+{"id":"t1793","label":"not","reason":"code"},
+{"id":"t1794","label":"not","reason":"directory tree formatting"},
+{"id":"t1795","label":"not","reason":"code comment for specific project"},
+{"id":"t1796","label":"not","reason":"project-specific edge case"},
+{"id":"t1797","label":"not","reason":"table separator formatting"},
+{"id":"t1798","label":"not","reason":"names specific technology"},
+{"id":"t1799","label":"not","reason":"references project-specific file path"},
+{"id":"t1800","label":"not","reason":"project-specific field definition"}]

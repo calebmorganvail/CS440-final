@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1976",
+  "pattern": "memory: string;",
+  "example": "memory: string;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1977",
+  "pattern": "#### scenario: 不能删除有关联用户的部门",
+  "example": "#### Scenario: 不能删除有关联用户的部门",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1978",
+  "pattern": "\"args\": <x>,",
+  "example": "\"args\": [\"-y\", \"@modelcontextprotocol/server-github\"],",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1979",
+  "pattern": "name = \"nail\"",
+  "example": "name = \"Nail\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1980",
+  "pattern": "### modal date picker color",
+  "example": "### Modal date picker color",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1981",
+  "pattern": "- related jira epic at <x>",
+  "example": "- Related JIRA Epic at `PM_REVIEW/Resources/TASK/JIRA/Sprint-N/<Epic>/STORIES.md`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1982",
+  "pattern": "#### scenario: installing skills only during setup",
+  "example": "#### Scenario: Installing skills only during setup",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1983",
+  "pattern": "<n>. **given** security headers need to be configured, **when** deploying to production, **then** clear documentation exists for configuring headers at the hosting level",
+  "example": "2. **Given** security headers need to be configured, **When** deploying to production, **Then** clear documentation exists for configuring headers at the hosting level",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1984",
+  "pattern": "- **and** the user then runs <x>",
+  "example": "- **AND** the user then runs `fleece show abc123`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1985",
+  "pattern": "オペレーターは複数の device で admin console にアクセスする。passkey を追加・削除できることで、device 追加や紛失時に安全な鍵管理が可能になる。passkey 管理 api は admin backend が所有し、静的 frontend は server-side bff を持たずに同一 admin host の <x> を呼び出す。",
+  "example": "オペレーターは複数の device で Admin Console にアクセスする。passkey を追加・削除できることで、device 追加や紛失時に安全な鍵管理が可能になる。passkey 管理 API は Admin backend が所有し、静的 frontend は server-side BFF を持たずに同一 Admin host の `/api/v1/*` を呼び出す。",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1986",
+  "pattern": "appropriate",
+  "example": "appropriate",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1987",
+  "pattern": "### requirement: surgical removal of config file content",
+  "example": "### Requirement: Surgical removal of config file content",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1988",
+  "pattern": "echo \"strategy: $strategy\"",
+  "example": "echo \"Strategy: $STRATEGY\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1989",
+  "pattern": "### concurrency model",
+  "example": "### Concurrency Model",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1990",
+  "pattern": "- **then** card a collapses and card b expands",
+  "example": "- **THEN** card A collapses and card B expands",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1991",
+  "pattern": "## 動作環境",
+  "example": "## 動作環境",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1992",
+  "pattern": "{ \"text\": \"everything\", \"start\": <n>.<n>, \"end\": <n>.<n> },",
+  "example": "{ \"text\": \"everything\", \"start\": 6.82, \"end\": 7.14 },",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1993",
+  "pattern": "### user story <n> - basic navigation via header (priority: p<n>)",
+  "example": "### User Story 1 - Basic Navigation via Header (Priority: P1)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1994",
+  "pattern": "themselves.",
+  "example": "themselves.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1995",
+  "pattern": "ops: number;",
+  "example": "ops: number;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1996",
+  "pattern": "- multi-language documentation support",
+  "example": "- Multi-language documentation support",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1997",
+  "pattern": "- network access only to specified hosts",
+  "example": "- Network access only to specified hosts",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1998",
+  "pattern": "#### scenario: wrong current password is rejected",
+  "example": "#### Scenario: Wrong current password is rejected",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1999",
+  "pattern": "| prerequisite | status | evidence |",
+  "example": "| Prerequisite | Status | Evidence |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2000",
+  "pattern": "{ field: 'name', type: 'keep' },",
+  "example": "{ field: 'name', type: 'keep' },",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1976","label":"not","reason":"code"},
+{"id":"t1977","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1978","label":"not","reason":"code/config"},
+{"id":"t1979","label":"not","reason":"code/config"},
+{"id":"t1980","label":"not","reason":"specific UI component heading"},
+{"id":"t1981","label":"not","reason":"project-specific path reference"},
+{"id":"t1982","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1983","label":"not","reason":"scenario line with project content"},
+{"id":"t1984","label":"not","reason":"scenario line with project command"},
+{"id":"t1985","label":"not","reason":"project-specific sentence"},
+{"id":"t1986","label":"not","reason":"single word fragment, no structure"},
+{"id":"t1987","label":"not","reason":"requirement title, project-specific"},
+{"id":"t1988","label":"not","reason":"code"},
+{"id":"t1989","label":"template","reason":"generic section heading"},
+{"id":"t1990","label":"not","reason":"scenario line with project content"},
+{"id":"t1991","label":"template","reason":"generic heading: operating environment"},
+{"id":"t1992","label":"not","reason":"code/data"},
+{"id":"t1993","label":"not","reason":"user story title, project-specific"},
+{"id":"t1994","label":"not","reason":"sentence fragment"},
+{"id":"t1995","label":"not","reason":"code"},
+{"id":"t1996","label":"not","reason":"project-specific list item"},
+{"id":"t1997","label":"not","reason":"project-specific list item"},
+{"id":"t1998","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1999","label":"template","reason":"generic table header"},
+{"id":"t2000","label":"not","reason":"code"}]

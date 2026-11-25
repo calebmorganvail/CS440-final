@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2776",
+  "pattern": "string.",
+  "example": "string.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2777",
+  "pattern": "|----------|-------------|--------|---------------------|",
+  "example": "|----------|-------------|--------|---------------------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2778",
+  "pattern": "- must respect <x> directives — if <x> or <x> is disallowed, do not fetch skill files.",
+  "example": "- MUST respect `robots.txt` directives — if `/skills/` or `/agents/` is disallowed, do not fetch skill files.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2779",
+  "pattern": "### r<n>: cmux 감지 및 모드 분기 (p<n>)",
+  "example": "### R1: cmux 감지 및 모드 분기 (P0)",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2780",
+  "pattern": "#### scenario: unit structure",
+  "example": "#### Scenario: Unit Structure",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2781",
+  "pattern": "max_tokens: <n>",
+  "example": "max_tokens: 4096",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2782",
+  "pattern": "### project configuration",
+  "example": "### Project Configuration",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2783",
+  "pattern": "### dict·get",
+  "example": "### dict·get",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2784",
+  "pattern": "- keep changes minimal and focused",
+  "example": "- Keep changes minimal and focused",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2785",
+  "pattern": "| metric | type | description |",
+  "example": "| Metric | Type | Description |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2786",
+  "pattern": "el sistema shall exponer <x> con funciones puras <x> y <x>. la master key shall leerse del env var <x> (<n> bytes base<n>). el helper shall ser usado por todos los servicios que tocan byok keys — sin duplicar la lógica.",
+  "example": "El sistema SHALL exponer `packages/platform-ops/src/platform_ops/crypto.py` con funciones puras `encrypt(plaintext: bytes, master_key: bytes) -> tuple[ciphertext, nonce, auth_tag]` y `decrypt(ciphertext, nonce, auth_tag, master_key) -> plaintext`. La master key SHALL leerse del env var `BYOK_MASTER_KEY` (32 bytes base64). El helper SHALL ser usado por TODOS los servicios que tocan BYOK keys — sin duplicar la lógica.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2787",
+  "pattern": "│ ├── readme.md",
+  "example": "│   ├── README.md",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2788",
+  "pattern": ".await",
+  "example": ".await",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2789",
+  "pattern": "- ¿qué ocurre si el correo llega vacío, con formato inválido o con espacios no permitidos? el sistema debe rechazar la autenticación o actualización de credenciales según corresponda.",
+  "example": "- ¿Qué ocurre si el correo llega vacío, con formato inválido o con espacios no permitidos? El sistema debe rechazar la autenticación o actualización de credenciales según corresponda.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2790",
+  "pattern": "- **authentication utility**: create a utility (e.g., <x> or <x>) in <x> (or similar).",
+  "example": "- **Authentication Utility**: Create a utility (e.g., `validateAuth` or `requireSession`) in `lib/api/auth-utils.ts` (or similar).",
+  "tool": "conductor"
+ },
+ {
+  "id": "t2791",
+  "pattern": "print version.",
+  "example": "Print version.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2792",
+  "pattern": "text prompt",
+  "example": "text prompt",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2793",
+  "pattern": "- **and** the response contains work order numbers present in the database",
+  "example": "- **AND** the response contains work order numbers present in the database",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2794",
+  "pattern": "description?: string | null;",
+  "example": "description?: string | null;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2795",
+  "pattern": "embedding blob not null, -- l<n>-normalized float<n>array as buffer (gh-<n>)",
+  "example": "embedding BLOB NOT NULL,                    -- L2-normalized Float32Array as Buffer (GH-3)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2796",
+  "pattern": "<n>. **v<n> — calculator move to core:** create <x> with the pure <x> function. update <x> to import from core. deprecate or re-export from <x>.",
+  "example": "2. **V2 — Calculator move to core:** Create `src/core/entities/calculator.ts` with the pure `calculate()` function. Update `CalculatorTool.ts` to import from core. Deprecate or re-export from `lib/calculator.ts`.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2797",
+  "pattern": "## architecture (proposal)",
+  "example": "## Architecture (proposal)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2798",
+  "pattern": "- \"get started\"",
+  "example": "- \"Get Started\"",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t2799",
+  "pattern": "### benchmarks",
+  "example": "### Benchmarks",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2800",
+  "pattern": "<x> gains <x>",
+  "example": "`ProfileUpdateRequest` gains `transcript_size: Optional[Literal[\"S\",\"M\",\"L\"]]`",
+  "tool": "dot_specs"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2776","label":"template","reason":"generic label word, fits any spec"},
+{"id":"t2777","label":"not","reason":"table formatting, no words"},
+{"id":"t2778","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t2779","label":"not","reason":"numbered requirement with specific title"},
+{"id":"t2780","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2781","label":"not","reason":"config/code line"},
+{"id":"t2782","label":"template","reason":"generic section heading"},
+{"id":"t2783","label":"not","reason":"specific function name heading"},
+{"id":"t2784","label":"not","reason":"project-written guideline sentence"},
+{"id":"t2785","label":"not","reason":"table header row of project content"},
+{"id":"t2786","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t2787","label":"not","reason":"tree drawing formatting"},
+{"id":"t2788","label":"not","reason":"code fragment"},
+{"id":"t2789","label":"not","reason":"project-specific edge case sentence"},
+{"id":"t2790","label":"not","reason":"project-specific requirement content"},
+{"id":"t2791","label":"template","reason":"generic CLI option description"},
+{"id":"t2792","label":"not","reason":"project-specific fragment"},
+{"id":"t2793","label":"not","reason":"scenario line with project content"},
+{"id":"t2794","label":"not","reason":"code"},
+{"id":"t2795","label":"not","reason":"code"},
+{"id":"t2796","label":"not","reason":"project-specific numbered step"},
+{"id":"t2797","label":"template","reason":"generic section heading"},
+{"id":"t2798","label":"not","reason":"project-specific quoted text"},
+{"id":"t2799","label":"template","reason":"generic section heading"},
+{"id":"t2800","label":"not","reason":"mostly hidden project-specific content"}]

@@ -1,0 +1,67 @@
+Label these lines:
+
+[
+ {
+  "id": "t2807",
+  "pattern": "// constructors",
+  "example": "// Constructors",
+  "tool": "speckit",
+  "label_A": "template",
+  "reason_A": "generic code section comment",
+  "label_B": "not",
+  "reason_B": "Code comment"
+ },
+ {
+  "id": "t2878",
+  "pattern": "## security and signing",
+  "example": "## Security and Signing",
+  "tool": "docs_embedded",
+  "label_A": "not",
+  "reason_A": "names specific security/signing topic heading",
+  "label_B": "template",
+  "reason_B": "Generic section heading"
+ },
+ {
+  "id": "t2901",
+  "pattern": "the below samples do not represent the definitive props of the final implemented component, but represent the ideal final implementations. can be subject to change during the implementation phase.",
+  "example": "The below samples do not represent the definitive props of the final implemented component, but represent the ideal final implementations. Can be subject to change during the implementation phase.",
+  "tool": "docs_embedded",
+  "label_A": "not",
+  "reason_A": "project-specific component note, not tool template",
+  "label_B": "template",
+  "reason_B": "generic disclaimer, fits any spec"
+ },
+ {
+  "id": "t2910",
+  "pattern": "- タスク分解とバックログ作成",
+  "example": "- タスク分解とバックログ作成",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic heading-like task breakdown item",
+  "label_B": "not",
+  "reason_B": "project-specific content bullet"
+ },
+ {
+  "id": "t2911",
+  "pattern": "- e<n>e tests for critical user flows",
+  "example": "- E2E tests for critical user flows",
+  "tool": "docs_embedded",
+  "label_A": "template",
+  "reason_A": "generic testing statement fits any spec",
+  "label_B": "not",
+  "reason_B": "project-specific bullet content"
+ },
+ {
+  "id": "t2963",
+  "pattern": "templates:",
+  "example": "templates:",
+  "tool": "docs_embedded",
+  "label_A": "template",
+  "reason_A": "generic label",
+  "label_B": "not",
+  "reason_B": "config key, not generic structure"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2807","label":"not","reason":"Code comment (rule 10)"},{"id":"t2878","label":"template","reason":"Generic section heading, no specific technology (rule 1)"},{"id":"t2901","label":"not","reason":"Project-specific prose about component props (rule 11)"},{"id":"t2910","label":"not","reason":"Project's own bullet content, not a heading (rule 11)"},{"id":"t2911","label":"not","reason":"Project-written bullet sentence (rule 11)"},{"id":"t2963","label":"template","reason":"Generic label (rule 3)"}]

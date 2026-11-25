@@ -1,0 +1,37 @@
+Label these lines:
+
+[
+ {
+  "id": "t406",
+  "pattern": "### <n>.<n> control blocks",
+  "example": "### 4.2 Control Blocks",
+  "tool": "adhoc_other",
+  "label_A": "not",
+  "reason_A": "specific component heading",
+  "label_B": "template",
+  "reason_B": "generic numbered section heading"
+ },
+ {
+  "id": "t485",
+  "pattern": "### requirement: performance",
+  "example": "### Requirement: Performance",
+  "tool": "openspec",
+  "label_A": "not",
+  "reason_A": "requirement title per rule 6",
+  "label_B": "template",
+  "reason_B": "generic requirement heading 'Performance'"
+ },
+ {
+  "id": "t512",
+  "pattern": "fix: bug fix",
+  "example": "fix: Bug fix",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "Commit type convention line, content-like",
+  "label_B": "template",
+  "reason_B": "Generic commit type description"
+ }
+]
+
+=== ANSWER ===
+[{"id": "t406", "label": "not", "reason": "Names a specific component ('control blocks'), rule 7; not generic."}, {"id": "t485", "label": "not", "reason": "Requirement title with ID-style heading, rule 6."}, {"id": "t512", "label": "template", "reason": "Generic conventional-commit type description, valid in any spec."}]

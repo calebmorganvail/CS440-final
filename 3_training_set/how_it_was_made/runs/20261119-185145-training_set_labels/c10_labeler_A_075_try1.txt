@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2076",
+  "pattern": "\"text\": \"källa: scb\"",
+  "example": "\"text\": \"Källa: SCB\"",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2077",
+  "pattern": "└──────────────┬──────────────────────┘",
+  "example": "└──────────────┬──────────────────────┘",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2078",
+  "pattern": "**why this priority**: icons enhance recognition for common categories but would create noise for custom tags. this balances visual clarity with utility.",
+  "example": "**Why this priority**: Icons enhance recognition for common categories but would create noise for custom tags. This balances visual clarity with utility.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2079",
+  "pattern": "- execution",
+  "example": "- execution",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2080",
+  "pattern": "### system flow",
+  "example": "### System Flow",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2081",
+  "pattern": "<n>. **given** manifestmanager module requires hashutils and githubapiclient, **when** orchestrator imports modules, **then** dependency order is documented and enforced in orchestrator only",
+  "example": "2. **Given** ManifestManager module requires HashUtils and GitHubApiClient, **When** orchestrator imports modules, **Then** dependency order is documented and enforced in orchestrator only",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2082",
+  "pattern": "- gemini generates draft: \"your order #<n> is en route and will arrive on may <n>th. tracking: <x>\"",
+  "example": "- Gemini generates draft: \"Your order #12345 is en route and will arrive on May 15th. Tracking: [link]\"",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2083",
+  "pattern": "- **then** the account is included in the matching results",
+  "example": "- **THEN** the account is included in the matching results",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2084",
+  "pattern": "specs required for discovery by the targeted app-server version",
+  "example": "specs required for discovery by the targeted app-server version",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2085",
+  "pattern": "## ui",
+  "example": "## UI",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2086",
+  "pattern": "- <x> mode",
+  "example": "- `--diff` mode",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2087",
+  "pattern": "**background:**",
+  "example": "**Background:**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2088",
+  "pattern": "path",
+  "example": "path",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2089",
+  "pattern": "#### scenario: win rate calculation",
+  "example": "#### Scenario: Win rate calculation",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2090",
+  "pattern": "- **when** the system starts up",
+  "example": "- **WHEN** the system starts up",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2091",
+  "pattern": "total_volume_wei: string;",
+  "example": "total_volume_wei: string;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2092",
+  "pattern": "but when not called immediately, the dot expression evaluates to a",
+  "example": "But when not called immediately, the dot expression evaluates to a",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2093",
+  "pattern": "- <x> at least <n> pages use asymmetric <n>/<n> splits (reversed from <n>/<n>)",
+  "example": "- [ ] At least 3 pages use asymmetric 5/7 splits (reversed from 7/5)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2094",
+  "pattern": "- **when** the table is displayed",
+  "example": "- **WHEN** the table is displayed",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2095",
+  "pattern": "\"text\": str,",
+  "example": "\"text\":  str,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2096",
+  "pattern": "\"mappings\": [",
+  "example": "\"mappings\": [",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2097",
+  "pattern": "|--------|------------|---------------------|",
+  "example": "|--------|------------|---------------------|",
+  "tool": "moai"
+ },
+ {
+  "id": "t2098",
+  "pattern": "integer file_size",
+  "example": "INTEGER file_size",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2099",
+  "pattern": "- **then** 返回 <x> 的角色",
+  "example": "- **THEN** 返回 `tenant_id = A` 的角色",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2100",
+  "pattern": "app = fastapi()",
+  "example": "app = FastAPI()",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2076","label":"not","reason":"JSON code with project-specific content"},
+{"id":"t2077","label":"not","reason":"Box-drawing formatting, no words"},
+{"id":"t2078","label":"template","reason":"Field label with filled-in value (rule 2)"},
+{"id":"t2079","label":"not","reason":"Bare list item, project content"},
+{"id":"t2080","label":"template","reason":"Generic section heading"},
+{"id":"t2081","label":"not","reason":"Scenario line with project content"},
+{"id":"t2082","label":"not","reason":"Project-specific example content"},
+{"id":"t2083","label":"not","reason":"Scenario line, project content"},
+{"id":"t2084","label":"not","reason":"Project-specific sentence"},
+{"id":"t2085","label":"not","reason":"Names a specific component, UI"},
+{"id":"t2086","label":"not","reason":"Mostly hidden placeholder, project content"},
+{"id":"t2087","label":"template","reason":"Generic label"},
+{"id":"t2088","label":"not","reason":"Bare word, no template meaning"},
+{"id":"t2089","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t2090","label":"not","reason":"Scenario line, project content"},
+{"id":"t2091","label":"not","reason":"Code"},
+{"id":"t2092","label":"not","reason":"Project prose sentence"},
+{"id":"t2093","label":"not","reason":"Project-specific checklist item"},
+{"id":"t2094","label":"not","reason":"Scenario line, project content"},
+{"id":"t2095","label":"not","reason":"Code"},
+{"id":"t2096","label":"not","reason":"Code"},
+{"id":"t2097","label":"not","reason":"Table formatting, no words"},
+{"id":"t2098","label":"not","reason":"Code/schema"},
+{"id":"t2099","label":"not","reason":"Scenario line, project content"},
+{"id":"t2100","label":"not","reason":"Code"}]

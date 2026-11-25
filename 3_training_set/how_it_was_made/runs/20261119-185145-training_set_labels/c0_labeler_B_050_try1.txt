@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t51",
+  "pattern": "summary: str",
+  "example": "summary: str",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t52",
+  "pattern": "- spikes (<x>): contact triggers death (no invuln bypass).",
+  "example": "- Spikes (`^`): contact triggers death (no invuln bypass).",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t53",
+  "pattern": "- folder existence checks before file/folder placement",
+  "example": "- Folder existence checks before file/folder placement",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t54",
+  "pattern": "<n>. **use named frameworks precisely**",
+  "example": "5. **Use Named Frameworks Precisely**",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t55",
+  "pattern": "the <x>(#type) of a tuple is <x>.",
+  "example": "The [type](#type) of a tuple is `\"tuple\"`.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t56",
+  "pattern": "#### scenario: type badge display",
+  "example": "#### Scenario: Type badge display",
+  "tool": "openspec"
+ },
+ {
+  "id": "t57",
+  "pattern": "- if live availability fails, clearly show “last updated” timestamp",
+  "example": "- If live availability fails, clearly show “Last updated” timestamp",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t58",
+  "pattern": "- composition constraints",
+  "example": "- composition constraints",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t59",
+  "pattern": "- perform one exact current-state revalidation attempt on that account by executing the same local state transition as <x> on the already-accrued instruction state, namely the logic of §<n>.<n> steps <n>–<n> in the same order; this local keeper helper must not call <x> again",
+  "example": "- perform one exact current-state revalidation attempt on that account by executing the same local state transition as `touch_account_full` on the already-accrued instruction state, namely the logic of §10.1 steps 7–13 in the same order; this local keeper helper MUST NOT call `accrue_market_to` again",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t60",
+  "pattern": "### <n>.<n> iconography contract",
+  "example": "### 4.6 Iconography Contract",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t61",
+  "pattern": "- <x> - absolute path to your nanoclaw installation",
+  "example": "- `{{PROJECT_ROOT}}` - Absolute path to your nanoclaw installation",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t62",
+  "pattern": "### <n>. riscos e débito técnico (arc<n> capítulo <n>)",
+  "example": "### 11. Riscos e Débito Técnico (Arc42 Capítulo 11)",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t63",
+  "pattern": "> as an **aggregation operator**, i want to point the beamery plugin at a tenant's career",
+  "example": "> As an **aggregation operator**, I want to point the Beamery plugin at a tenant's career",
+  "tool": "speckit"
+ },
+ {
+  "id": "t64",
+  "pattern": "interface toolcallinfo {",
+  "example": "interface ToolCallInfo {",
+  "tool": "speckit"
+ },
+ {
+  "id": "t65",
+  "pattern": "type output struct {",
+  "example": "type Output struct {",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t66",
+  "pattern": "from fastapi.responses import jsonresponse",
+  "example": "from fastapi.responses import JSONResponse",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t67",
+  "pattern": "## 新增需求",
+  "example": "## 新增需求",
+  "tool": "openspec"
+ },
+ {
+  "id": "t68",
+  "pattern": "chat-voice-message: <n>",
+  "example": "Chat-Voice-Message: 1",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t69",
+  "pattern": "- documint only stores the pdf link for <n> hours. uploading to cloud storage is recommended.",
+  "example": "- Documint only stores the PDF link for 24 hours. Uploading to cloud storage is recommended.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t70",
+  "pattern": "├── whisper/",
+  "example": "├── whisper/",
+  "tool": "openspec"
+ },
+ {
+  "id": "t71",
+  "pattern": "<n>. allocate deposit based on rules.",
+  "example": "3. Allocate deposit based on rules.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t72",
+  "pattern": "assignment statements. if the values are references, the caller and",
+  "example": "assignment statements.  If the values are references, the caller and",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t73",
+  "pattern": "#### scenario: no token logged when env var is set",
+  "example": "#### Scenario: No token logged when env var is set",
+  "tool": "openspec"
+ },
+ {
+  "id": "t74",
+  "pattern": "\"params\": <x>,",
+  "example": "\"params\": [\"0x...\", \"pending\"],",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t75",
+  "pattern": "#### equality",
+  "example": "#### Equality",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t51","label":"not","reason":"code-like field declaration"},
+{"id":"t52","label":"not","reason":"project-specific game content"},
+{"id":"t53","label":"not","reason":"project-specific bullet"},
+{"id":"t54","label":"not","reason":"specific guidance item, numbered"},
+{"id":"t55","label":"not","reason":"project-specific sentence"},
+{"id":"t56","label":"not","reason":"scenario title is project-specific"},
+{"id":"t57","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t58","label":"not","reason":"project-specific bullet"},
+{"id":"t59","label":"not","reason":"project-specific logic with code names"},
+{"id":"t60","label":"not","reason":"heading naming specific component"},
+{"id":"t61","label":"not","reason":"names specific product, nanoclaw"},
+{"id":"t62","label":"template","reason":"generic Arc42 chapter heading, non-English"},
+{"id":"t63","label":"not","reason":"project-specific user story"},
+{"id":"t64","label":"not","reason":"code"},
+{"id":"t65","label":"not","reason":"code"},
+{"id":"t66","label":"not","reason":"code import"},
+{"id":"t67","label":"template","reason":"generic heading 'added requirements'"},
+{"id":"t68","label":"not","reason":"project-specific header value"},
+{"id":"t69","label":"not","reason":"names specific product"},
+{"id":"t70","label":"not","reason":"directory tree formatting"},
+{"id":"t71","label":"not","reason":"project-specific step"},
+{"id":"t72","label":"not","reason":"project-specific prose"},
+{"id":"t73","label":"not","reason":"scenario title is project-specific"},
+{"id":"t74","label":"not","reason":"code/JSON"},
+{"id":"t75","label":"not","reason":"heading for specific topic, not generic structure"}]

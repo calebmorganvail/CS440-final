@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t551",
+  "pattern": "## product overview",
+  "example": "## Product Overview",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t552",
+  "pattern": "the following capabilities are explicitly excluded from this feature:",
+  "example": "The following capabilities are explicitly excluded from this feature:",
+  "tool": "speckit"
+ },
+ {
+  "id": "t553",
+  "pattern": "<n>. **mobile network drop:** queue position cached locally; resumes when connection restored",
+  "example": "6. **Mobile network drop:** Queue position cached locally; resumes when connection restored",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t554",
+  "pattern": "manage contacts — the people you are actively trying to sell to — along with related sub-resources like actions, deals, notes, calls, and meetings. contacts include fields such as name, emails, phones, urls, addresses, tags, status, lead source, company association, and custom fields.",
+  "example": "Manage contacts — the people you are actively trying to sell to — along with related sub-resources like Actions, Deals, Notes, Calls, and Meetings. Contacts include fields such as name, emails, phones, URLs, addresses, tags, status, lead source, company association, and custom fields.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t555",
+  "pattern": "createdat: date",
+  "example": "createdAt: Date",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t556",
+  "pattern": "#### scenario: timeout handling",
+  "example": "#### Scenario: Timeout handling",
+  "tool": "openspec"
+ },
+ {
+  "id": "t557",
+  "pattern": "### implementation strategy",
+  "example": "### Implementation Strategy",
+  "tool": "speckit"
+ },
+ {
+  "id": "t558",
+  "pattern": "### <n>.<n>. informative references",
+  "example": "### 11.2.  Informative References",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t559",
+  "pattern": "- **desktop**: <n>px+ (full enhancement)",
+  "example": "- **Desktop**: 1024px+ (full enhancement)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t560",
+  "pattern": "<n>. **given** the <x> component, **when** i enter an unsupported command like \"ls\", **then** i see a \"command not found\" message.",
+  "example": "3.  **Given** the `<RosTerminal />` component, **When** I enter an unsupported command like \"ls\", **Then** I see a \"Command not found\" message.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t561",
+  "pattern": "when a canonical spec file contains a bracketed identifier-looking token inside an inline code span, the spec-traceability utility shall ignore that token during catalog discovery.",
+  "example": "WHEN a canonical spec file contains a bracketed identifier-looking token inside an inline code span, THE spec-traceability utility SHALL ignore that token during catalog discovery.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t562",
+  "pattern": "|----------|---------------------|-----------|",
+  "example": "|----------|---------------------|-----------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t563",
+  "pattern": "- **假设** 文件树中有文档「未命名章节」",
+  "example": "- **假设** 文件树中有文档「未命名章节」",
+  "tool": "openspec"
+ },
+ {
+  "id": "t564",
+  "pattern": "#### scenario: badge visible",
+  "example": "#### Scenario: Badge visible",
+  "tool": "openspec"
+ },
+ {
+  "id": "t565",
+  "pattern": "#### scenario: same password produces different hashes",
+  "example": "#### Scenario: Same password produces different hashes",
+  "tool": "openspec"
+ },
+ {
+  "id": "t566",
+  "pattern": "extract.ts",
+  "example": "extract.ts",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t567",
+  "pattern": "## appendix b — glossary",
+  "example": "## Appendix B — Glossary",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t568",
+  "pattern": "|------|-------|-------------|---------|",
+  "example": "|------|-------|-------------|---------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t569",
+  "pattern": "- on confirm:",
+  "example": "- On confirm:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t570",
+  "pattern": "## step",
+  "example": "## Step",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t571",
+  "pattern": "## descripción",
+  "example": "## Descripción",
+  "tool": "openspec"
+ },
+ {
+  "id": "t572",
+  "pattern": "- <x>: same.",
+  "example": "- `Resume()`: same.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t573",
+  "pattern": "- the site url as **origin only**",
+  "example": "- the site URL as **origin only**",
+  "tool": "openspec"
+ },
+ {
+  "id": "t574",
+  "pattern": "### startup",
+  "example": "### Startup",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t575",
+  "pattern": "there is no per-tenant sub-domain for the feed. the public job-detail page url",
+  "example": "there is no per-tenant sub-domain for the feed. The public job-detail page URL",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t551","label":"template","reason":"generic section heading"},
+{"id":"t552","label":"template","reason":"generic out-of-scope intro sentence"},
+{"id":"t553","label":"not","reason":"project-specific numbered edge case"},
+{"id":"t554","label":"not","reason":"project-specific description sentence"},
+{"id":"t555","label":"not","reason":"code field"},
+{"id":"t556","label":"not","reason":"scenario title, project-specific"},
+{"id":"t557","label":"template","reason":"generic template heading"},
+{"id":"t558","label":"template","reason":"generic RFC section heading"},
+{"id":"t559","label":"not","reason":"project-specific content"},
+{"id":"t560","label":"not","reason":"scenario line with project content"},
+{"id":"t561","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t562","label":"not","reason":"table separator formatting"},
+{"id":"t563","label":"not","reason":"scenario line with project content"},
+{"id":"t564","label":"not","reason":"scenario title, project-specific"},
+{"id":"t565","label":"not","reason":"scenario title, project-specific"},
+{"id":"t566","label":"not","reason":"filename, project content"},
+{"id":"t567","label":"template","reason":"generic appendix glossary heading"},
+{"id":"t568","label":"not","reason":"table separator formatting"},
+{"id":"t569","label":"not","reason":"project-specific behavior label"},
+{"id":"t570","label":"template","reason":"generic section heading"},
+{"id":"t571","label":"template","reason":"Spanish 'description' heading"},
+{"id":"t572","label":"not","reason":"project-specific code reference"},
+{"id":"t573","label":"not","reason":"project-specific content"},
+{"id":"t574","label":"not","reason":"project-specific heading"},
+{"id":"t575","label":"not","reason":"project-specific sentence"}]

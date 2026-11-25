@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2376",
+  "pattern": "byte-for-byte and byte-distinct from the slug",
+  "example": "byte-for-byte AND byte-distinct from the slug",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2377",
+  "pattern": "- **then** 每个子包对外只依赖<x>，不互相依赖",
+  "example": "- **THEN** 每个子包对外只依赖`internal/agents/common`，不互相依赖",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2378",
+  "pattern": "- main app: <x>",
+  "example": "- Main app: `ai-assignment-system/`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2379",
+  "pattern": "| <x> | <x> | openai adapter |",
+  "example": "| `POST` | `/v1/chat/completions` | OpenAI Adapter |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2380",
+  "pattern": "<n>. calculate chunk range:",
+  "example": "3. Calculate chunk range:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2381",
+  "pattern": "#### scenario: interactive demo shows simulated result",
+  "example": "#### Scenario: Interactive demo shows simulated result",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2382",
+  "pattern": "updatedat time.time <x>",
+  "example": "UpdatedAt time.Time `json:\"updated_at\"`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2383",
+  "pattern": "serde = { version = \"<n>.<n>\", features = <x> }",
+  "example": "serde = { version = \"1.0\", features = [\"derive\"] }",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2384",
+  "pattern": "the plugin emits <x> byte-for-byte without a",
+  "example": "the plugin emits `listing.title` byte-for-byte without a",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2385",
+  "pattern": "- **then**:",
+  "example": "- **Then**:",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2386",
+  "pattern": "## <n>. 风险点",
+  "example": "## 8. 风险点",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2387",
+  "pattern": "name: pdf--processing # consecutive hyphens not allowed",
+  "example": "name: pdf--processing  # consecutive hyphens not allowed",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2388",
+  "pattern": "\"files\": <x>,",
+  "example": "\"files\": [\"dist\"],",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2389",
+  "pattern": "**步骤 <n>：任务拆解**",
+  "example": "**步骤 3：任务拆解**",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2390",
+  "pattern": "**q: can i use both at once?**",
+  "example": "**Q: Can I use both at once?**",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2391",
+  "pattern": "per-state limit:",
+  "example": "Per-state limit:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2392",
+  "pattern": "## cli",
+  "example": "## CLI",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2393",
+  "pattern": "#### scenario: production deployment",
+  "example": "#### Scenario: Production deployment",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2394",
+  "pattern": "├── lib/",
+  "example": "├── lib/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2395",
+  "pattern": "- given unauthenticated user",
+  "example": "- GIVEN unauthenticated user",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2396",
+  "pattern": "| class definitions | e<n> | error | <x> |",
+  "example": "| Class definitions | E001 | Error | `class Foo: ...` |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2397",
+  "pattern": "| fr-<n> | return empty <x> when neither <x> nor <x> is provided (or the pair is unresolvable). | must |",
+  "example": "| FR-9  | Return empty `JobResponseDto` when neither `companySlug` nor `companyUrl` is provided (or the pair is unresolvable). | must |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2398",
+  "pattern": "each component has a set of properties that are themselves design tokens:",
+  "example": "Each component has a set of properties that are themselves design tokens:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2399",
+  "pattern": "### <n>.<n> componentes principais",
+  "example": "### 2.2 Componentes Principais",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2400",
+  "pattern": "- **when** a required section is missing",
+  "example": "- **WHEN** a required section is missing",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2376","label":"not","reason":"project-specific prose fragment"},
+{"id":"t2377","label":"not","reason":"scenario line with project content"},
+{"id":"t2378","label":"not","reason":"project-specific path value"},
+{"id":"t2379","label":"not","reason":"table row naming specific endpoint/adapter"},
+{"id":"t2380","label":"not","reason":"project-specific step"},
+{"id":"t2381","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2382","label":"not","reason":"code"},
+{"id":"t2383","label":"not","reason":"code/config"},
+{"id":"t2384","label":"not","reason":"project-specific sentence"},
+{"id":"t2385","label":"template","reason":"bare generic scenario keyword label"},
+{"id":"t2386","label":"template","reason":"generic heading: risks"},
+{"id":"t2387","label":"not","reason":"code/config"},
+{"id":"t2388","label":"not","reason":"code/JSON"},
+{"id":"t2389","label":"not","reason":"project-specific step title"},
+{"id":"t2390","label":"not","reason":"project-specific question"},
+{"id":"t2391","label":"not","reason":"project-specific label"},
+{"id":"t2392","label":"not","reason":"names specific component"},
+{"id":"t2393","label":"not","reason":"scenario title"},
+{"id":"t2394","label":"not","reason":"directory tree formatting"},
+{"id":"t2395","label":"not","reason":"scenario line with project content"},
+{"id":"t2396","label":"not","reason":"project-specific table row"},
+{"id":"t2397","label":"not","reason":"numbered requirement"},
+{"id":"t2398","label":"not","reason":"project-specific sentence"},
+{"id":"t2399","label":"template","reason":"generic heading: main components"},
+{"id":"t2400","label":"not","reason":"scenario line with project content"}]

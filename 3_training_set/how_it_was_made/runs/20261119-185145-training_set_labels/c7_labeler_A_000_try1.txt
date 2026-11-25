@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t1401",
+  "pattern": "today.",
+  "example": "today.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1402",
+  "pattern": "|-------------------| |-------------------| ^",
+  "example": "|-------------------|                    |-------------------|      ^",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1403",
+  "pattern": "- projekt-auswahl aus config",
+  "example": "- Projekt-Auswahl aus Config",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t1404",
+  "pattern": "- image candidate discovery",
+  "example": "- image candidate discovery",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1405",
+  "pattern": "- chatbot",
+  "example": "- Chatbot",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1406",
+  "pattern": "| id | string (cuid) | primary key |",
+  "example": "| id | String (cuid) | Primary key |",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1407",
+  "pattern": "- when data is loading",
+  "example": "- WHEN data is loading",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1408",
+  "pattern": "- screen reader compatibility",
+  "example": "- Screen reader compatibility",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1409",
+  "pattern": "### image system",
+  "example": "### Image System",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1410",
+  "pattern": "- **when** the component mounts",
+  "example": "- **When** the component mounts",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1411",
+  "pattern": "performance targets:",
+  "example": "Performance targets:",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1412",
+  "pattern": "- editable vs. non-editable: editable comboboxes have a textbox and allow the user to type, which optionally filters the listbox",
+  "example": "- Editable vs. non-editable: editable comboboxes have a textbox and allow the user to type, which optionally filters the listbox",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1413",
+  "pattern": "## <n>. testing",
+  "example": "## 5. Testing",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1414",
+  "pattern": "- inspector",
+  "example": "- inspector",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1415",
+  "pattern": "\"version\": <n>,",
+  "example": "\"version\": 1,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1416",
+  "pattern": "#### scenario: api returns error status",
+  "example": "#### Scenario: API returns error status",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1417",
+  "pattern": "- **sc-<n>**: layout permanece funcional e visualmente coerente em telas de <n>px até <n>px de largura",
+  "example": "- **SC-006**: Layout permanece funcional e visualmente coerente em telas de 320px até 1920px de largura",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1418",
+  "pattern": "- given <x> does not contain <x>",
+  "example": "- GIVEN `accounts/work.env` does not contain `AI_FRAMEWORK=`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1419",
+  "pattern": "## related components",
+  "example": "## Related Components",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1420",
+  "pattern": "onpressed: () {",
+  "example": "onPressed: () {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1421",
+  "pattern": "### timeout handling",
+  "example": "### Timeout Handling",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1422",
+  "pattern": "### metadata object",
+  "example": "### Metadata Object",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1423",
+  "pattern": "## constitution compliance verification",
+  "example": "## Constitution Compliance Verification",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1424",
+  "pattern": "- **and** file path shall follow pattern <x>",
+  "example": "- **AND** file path SHALL follow pattern `.claude/commands/opsx/<id>.md`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1425",
+  "pattern": "- previous/next buttons",
+  "example": "- Previous/Next buttons",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1401","label":"not","reason":"Fragment of project prose"},{"id":"t1402","label":"not","reason":"ASCII diagram formatting"},{"id":"t1403","label":"not","reason":"Project-specific content, German bullet"},{"id":"t1404","label":"not","reason":"Project-specific feature item"},{"id":"t1405","label":"not","reason":"Project-specific component item"},{"id":"t1406","label":"not","reason":"Project-specific table row for schema"},{"id":"t1407","label":"not","reason":"Scenario line, project-specific condition"},{"id":"t1408","label":"not","reason":"Project-specific bullet item"},{"id":"t1409","label":"not","reason":"Heading naming specific system component"},{"id":"t1410","label":"not","reason":"Scenario line, keyword only from tool"},{"id":"t1411","label":"template","reason":"Generic label that fits any spec"},{"id":"t1412","label":"not","reason":"Project-specific sentence"},{"id":"t1413","label":"template","reason":"Generic numbered section heading"},{"id":"t1414","label":"not","reason":"Project-specific component name"},{"id":"t1415","label":"not","reason":"Code/JSON"},{"id":"t1416","label":"not","reason":"Scenario title, project-specific"},{"id":"t1417","label":"not","reason":"Numbered success criterion item"},{"id":"t1418","label":"not","reason":"Scenario line with project content"},{"id":"t1419","label":"template","reason":"Generic section heading"},{"id":"t1420","label":"not","reason":"Code"},{"id":"t1421","label":"template","reason":"Generic heading for any spec"},{"id":"t1422","label":"not","reason":"Heading naming specific object type"},{"id":"t1423","label":"template","reason":"Speckit generic compliance heading"},{"id":"t1424","label":"not","reason":"Scenario line with project-specific path"},{"id":"t1425","label":"not","reason":"Project-specific UI bullet"}]

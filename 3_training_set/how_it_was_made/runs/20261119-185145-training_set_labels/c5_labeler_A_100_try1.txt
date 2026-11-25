@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t1101",
+  "pattern": "**核心功能：**",
+  "example": "**核心功能：**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1102",
+  "pattern": "- <x> is an optional shared per-host cap across configured ssh",
+  "example": "- `worker.max_concurrent_agents_per_host` is an OPTIONAL shared per-host cap across configured SSH",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1103",
+  "pattern": "// before",
+  "example": "// Before",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1104",
+  "pattern": "- touch-friendly button sizes",
+  "example": "- Touch-friendly button sizes",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1105",
+  "pattern": "- **backend**: vercel serverless functions",
+  "example": "- **Backend**: Vercel Serverless Functions",
+  "tool": "zenflow"
+ },
+ {
+  "id": "t1106",
+  "pattern": "|----------|--------|-----------|---------------|-------|",
+  "example": "|----------|--------|-----------|---------------|-------|",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1107",
+  "pattern": "### connection management",
+  "example": "### Connection Management",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1108",
+  "pattern": "python<n> distillery/scripts/distiller.py dspy-eval ia-simplifying-code",
+  "example": "python3 distillery/scripts/distiller.py dspy-eval ia-simplifying-code",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1109",
+  "pattern": "\"estimatedduration\": <n>,",
+  "example": "\"estimatedDuration\": 0,",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1110",
+  "pattern": "<n>. functional requirements",
+  "example": "2. Functional Requirements",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1111",
+  "pattern": "### requirement: archive process",
+  "example": "### Requirement: Archive Process",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1112",
+  "pattern": "marketplace.json",
+  "example": "marketplace.json",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1113",
+  "pattern": "- 等幅フォント（モノスペースフォント）を使用している前提で、<n>文字あたりの幅は一定",
+  "example": "- 等幅フォント（モノスペースフォント）を使用している前提で、1文字あたりの幅は一定",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1114",
+  "pattern": "# expressions",
+  "example": "# Expressions",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1115",
+  "pattern": "**端點**: <x>",
+  "example": "**端點**: `POST /api/auth/signup`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1116",
+  "pattern": "│ └────────────┘ │",
+  "example": "│ └────────────┘   │",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1117",
+  "pattern": "## <n>. positioning against anthropic's <x><x>",
+  "example": "## 8. Positioning against Anthropic's [Claude Design][cd]",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1118",
+  "pattern": "| form | example | behaviour |",
+  "example": "| Form         | Example                                                          | Behaviour                                              |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1119",
+  "pattern": "@column(name = \"updated_at\")",
+  "example": "@Column(name = \"updated_at\")",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1120",
+  "pattern": "- <x> — launcher activity (main/launcher intent filter)",
+  "example": "- `LoginActivity` — launcher activity (MAIN/LAUNCHER intent filter)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1121",
+  "pattern": ".vscode/",
+  "example": ".vscode/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1122",
+  "pattern": "# technical specification – note taking web app",
+  "example": "# Technical Specification – Note Taking Web App",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1123",
+  "pattern": "- **fr-<n>**: the system must expose a <x> endpoint.",
+  "example": "- **FR-005**: The system MUST expose a `POST /api/chat` endpoint.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1124",
+  "pattern": "- when <x> changes to <x>",
+  "example": "- WHEN `SCANNER_UNIVERSE` changes to `\"sp500\"`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1125",
+  "pattern": "\"resources\": [",
+  "example": "\"resources\": [",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1101","label":"not","reason":"Chinese bold label 'core features' with project-specific usage; formatting-like"},
+{"id":"t1102","label":"not","reason":"project-specific config sentence"},
+{"id":"t1103","label":"not","reason":"code comment"},
+{"id":"t1104","label":"not","reason":"project-specific feature bullet"},
+{"id":"t1105","label":"not","reason":"names specific technology"},
+{"id":"t1106","label":"not","reason":"table separator formatting"},
+{"id":"t1107","label":"not","reason":"names specific component area, project content"},
+{"id":"t1108","label":"not","reason":"shell command code"},
+{"id":"t1109","label":"not","reason":"JSON code"},
+{"id":"t1110","label":"template","reason":"generic numbered section heading"},
+{"id":"t1111","label":"not","reason":"requirement title"},
+{"id":"t1112","label":"not","reason":"bare filename"},
+{"id":"t1113","label":"not","reason":"project-specific sentence"},
+{"id":"t1114","label":"not","reason":"heading in code/doc content, not spec structure"},
+{"id":"t1115","label":"template","reason":"field label with filled-in value"},
+{"id":"t1116","label":"not","reason":"box-drawing formatting"},
+{"id":"t1117","label":"not","reason":"names specific product"},
+{"id":"t1118","label":"not","reason":"table header specific to project"},
+{"id":"t1119","label":"not","reason":"code"},
+{"id":"t1120","label":"not","reason":"project-specific component"},
+{"id":"t1121","label":"not","reason":"bare path"},
+{"id":"t1122","label":"not","reason":"project-specific title"},
+{"id":"t1123","label":"not","reason":"ID'd requirement item"},
+{"id":"t1124","label":"not","reason":"scenario line with project content"},
+{"id":"t1125","label":"not","reason":"JSON code"}
+]

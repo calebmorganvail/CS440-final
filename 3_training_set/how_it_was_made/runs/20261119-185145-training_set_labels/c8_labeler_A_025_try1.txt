@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t1626",
+  "pattern": "- **when** workflow completes",
+  "example": "- **WHEN** workflow completes",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1627",
+  "pattern": "- **则** 硬删除指定 id 的操作日志记录，返回删除记录数",
+  "example": "- **则** 硬删除指定 ID 的操作日志记录，返回删除记录数",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1628",
+  "pattern": "| surface hover | <x> | card hover state |",
+  "example": "| Surface Hover        | `#F8F9FA` | Card hover state                      |",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1629",
+  "pattern": "#### scenario: websocket connection management",
+  "example": "#### Scenario: WebSocket connection management",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1630",
+  "pattern": "## contexto",
+  "example": "## Contexto",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1631",
+  "pattern": "workflow:",
+  "example": "Workflow:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1632",
+  "pattern": "- **fr-<n>**: system must use lazy key derivation for admin - derive and store admin public key only when first welcome message is attempted",
+  "example": "- **FR-011**: System MUST use lazy key derivation for admin - derive and store admin public key only when first welcome message is attempted",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1633",
+  "pattern": "#### scenario: manifest creation",
+  "example": "#### Scenario: Manifest creation",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1634",
+  "pattern": "│ ┌──────────────────┐ │",
+  "example": "│  ┌──────────────────┐  │",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1635",
+  "pattern": "- **fr-<n>**: system must prevent duplicate tags on a single task",
+  "example": "- **FR-009**: System MUST prevent duplicate tags on a single task",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1636",
+  "pattern": "## <n>. experiment design",
+  "example": "## 5. Experiment Design",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1637",
+  "pattern": "const transport = new stdioservertransport()",
+  "example": "const transport = new StdioServerTransport()",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1638",
+  "pattern": "\"@storybook/react\": \"^<n>.<n>.<n>\",",
+  "example": "\"@storybook/react\": \"^10.2.8\",",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1639",
+  "pattern": "**current state:** user registration and login functional. jwt validation via auth-microservice operational. email verification flow implemented. deliveryaddress crud operational.",
+  "example": "**Current State:** User registration and login functional. JWT validation via auth-microservice operational. Email verification flow implemented. DeliveryAddress CRUD operational.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1640",
+  "pattern": "### user story <n> - workshop exercise continuity (priority: p<n>)",
+  "example": "### User Story 5 - Workshop Exercise Continuity (Priority: P2)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1641",
+  "pattern": "- **操作** 利用者が言語を <x> から <x> に更新する",
+  "example": "- **操作** 利用者が言語を `ja` から `en` に更新する",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1642",
+  "pattern": "- fewer than <x> solutions have already been",
+  "example": "- Fewer than `MAX_SOLUTIONS` solutions have already been",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1643",
+  "pattern": "**status**: complete",
+  "example": "**Status**: Complete",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1644",
+  "pattern": "- **and** calls <x>",
+  "example": "- **AND** calls `bffService.dashboard()`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1645",
+  "pattern": "retrieve bookmarks filtered by tag, date, url, or url hash (md<n>). supports fetching recent bookmarks (up to <n>), bookmarks for a specific day, or all bookmarks with date range filters. a change detection endpoint returns md<n> hashes and meta signatures for all bookmarks, enabling efficient sync without downloading full data.",
+  "example": "Retrieve bookmarks filtered by tag, date, URL, or URL hash (MD5). Supports fetching recent bookmarks (up to 100), bookmarks for a specific day, or all bookmarks with date range filters. A change detection endpoint returns MD5 hashes and meta signatures for all bookmarks, enabling efficient sync without downloading full data.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1646",
+  "pattern": "### files created",
+  "example": "### Files Created",
+  "tool": "moai"
+ },
+ {
+  "id": "t1647",
+  "pattern": "<n>. **given** the user views interactive elements, **when** they scan buttons and links, **then** all colors meet wcag aa contrast requirements (<n>.<n>:<n> minimum)",
+  "example": "2. **Given** the user views interactive elements, **When** they scan buttons and links, **Then** all colors meet WCAG AA contrast requirements (4.5:1 minimum)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1648",
+  "pattern": "generate natural-sounding multi-speaker dialogue from text scripts.",
+  "example": "Generate natural-sounding multi-speaker dialogue from text scripts.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1649",
+  "pattern": "interface usage {",
+  "example": "interface Usage {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1650",
+  "pattern": "- **when** <x> runs and <x> does not exist",
+  "example": "- **WHEN** `build:pools` runs and `.env.pool` does not exist",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1626","label":"not","reason":"scenario line with project-specific content"},{"id":"t1627","label":"not","reason":"scenario line with project-specific content"},{"id":"t1628","label":"not","reason":"table row with project-specific design token"},{"id":"t1629","label":"not","reason":"scenario title is project-specific"},{"id":"t1630","label":"template","reason":"generic heading 'Context' in Portuguese/Spanish"},{"id":"t1631","label":"template","reason":"generic label"},{"id":"t1632","label":"not","reason":"numbered requirement item"},{"id":"t1633","label":"not","reason":"scenario title is project-specific"},{"id":"t1634","label":"not","reason":"box-drawing formatting, no words"},{"id":"t1635","label":"not","reason":"numbered requirement item"},{"id":"t1636","label":"template","reason":"generic numbered section heading"},{"id":"t1637","label":"not","reason":"code"},{"id":"t1638","label":"not","reason":"code/JSON dependency"},{"id":"t1639","label":"not","reason":"project-specific sentence"},{"id":"t1640","label":"not","reason":"user story title is project-specific"},{"id":"t1641","label":"not","reason":"scenario line with project content"},{"id":"t1642","label":"not","reason":"project-specific sentence"},{"id":"t1643","label":"template","reason":"field label with filled-in value"},{"id":"t1644","label":"not","reason":"scenario line with project-specific code"},{"id":"t1645","label":"not","reason":"project-specific description"},{"id":"t1646","label":"template","reason":"generic section heading"},{"id":"t1647","label":"not","reason":"scenario with project-specific content"},{"id":"t1648","label":"not","reason":"project-specific sentence"},{"id":"t1649","label":"not","reason":"code"},{"id":"t1650","label":"not","reason":"scenario line with project-specific content"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2226",
+  "pattern": "### accessibility",
+  "example": "### Accessibility",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2227",
+  "pattern": "│ │ ┌───────────────┐ │ │",
+  "example": "│                     │  ┌───────────────┐  │                     │",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2228",
+  "pattern": "**transferring ownership**",
+  "example": "**Transferring Ownership**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2229",
+  "pattern": "<scale-level>: <dimension | number>",
+  "example": "<scale-level>: <Dimension | number>",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2230",
+  "pattern": "- **content**:",
+  "example": "- **Content**:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2231",
+  "pattern": "complete locate-and-move workflow that addresses the core operational pain",
+  "example": "complete locate-and-move workflow that addresses the core operational pain",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2232",
+  "pattern": "- <x> — caller is not the cssv token contract",
+  "example": "- `NotCSSV` — caller is not the cSSV token contract",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2233",
+  "pattern": "- typical queue size will be small (< <n> items for most users)",
+  "example": "- Typical queue size will be small (< 10 items for most users)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2234",
+  "pattern": "various checks required to evaluate a transaction against the solana protocol",
+  "example": "various checks required to evaluate a transaction against the Solana protocol",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2235",
+  "pattern": "- create database schema: node labels, relationship types, property types",
+  "example": "- Create database schema: node labels, relationship types, property types",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2236",
+  "pattern": "| sentinel != <n>^(<n> * w_v) - <n> | varint(sentinel) |",
+  "example": "| sentinel != 2^(8 * W_v) - 1      | varint(sentinel) |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2237",
+  "pattern": "### <n>.<n> cost-aware depth control",
+  "example": "### 2.5 Cost-Aware Depth Control",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2238",
+  "pattern": "\"userid\": \"usr_abc<n>\",",
+  "example": "\"userId\": \"usr_abc123\",",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2239",
+  "pattern": "- pie menus son más eficientes (equidistantes)",
+  "example": "- Pie menus son más eficientes (equidistantes)",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t2240",
+  "pattern": "interval.",
+  "example": "interval.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2241",
+  "pattern": "| pat lacks <x> write scope | med | med | agent surfaces a clear error message in the stream; user is informed |",
+  "example": "| PAT lacks `issues` write scope | Med | Med | Agent surfaces a clear error message in the stream; user is informed |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2242",
+  "pattern": "params?: record<string, string>",
+  "example": "params?: Record<string, string>",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2243",
+  "pattern": "- **and** include parsed metadata and structure",
+  "example": "- **AND** include parsed metadata and structure",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2244",
+  "pattern": "| ------------- | ------- | --------------------------------------------------------------------------------------------- |",
+  "example": "| ------------- | ------- | --------------------------------------------------------------------------------------------- |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2245",
+  "pattern": "### <n>.<n> authentication endpoints",
+  "example": "### 7.1 Authentication Endpoints",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2246",
+  "pattern": "<n>. create core ports: <x> (with <x> union), <x>, <x>, <x>, <x>, <x>",
+  "example": "1. Create core ports: `Chunker` (with `ChunkMetadata` union), `Embedder`, `VectorStore`, `BM25IndexStore`, `SearchHandler`, `QueryProcessingStep`",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2247",
+  "pattern": "- all account stakeholders must have access to the full merkle tree.",
+  "example": "- All account stakeholders MUST have access to the full Merkle tree.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2248",
+  "pattern": "### requirement: state management",
+  "example": "### Requirement: State Management",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2249",
+  "pattern": "**server tier**: no identity state. <x> and <x> are explicit parameters on every call. validate reserved ids but don't manage transitions.",
+  "example": "**Server tier**: No identity state. `distinct_id` and `anonymous_id` are explicit parameters on every call. Validate reserved IDs but don't manage transitions.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2250",
+  "pattern": "- 额外提供前向迁移，把已存在数据库从 task-target / task-backed worker 模型迁到新的 project-target worker 模型。",
+  "example": "- 额外提供前向迁移，把已存在数据库从 task-target / task-backed worker 模型迁到新的 project-target worker 模型。",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2226","label":"template","reason":"generic section heading"},
+{"id":"t2227","label":"not","reason":"box-drawing formatting, no words"},
+{"id":"t2228","label":"not","reason":"project-specific topic heading in bold"},
+{"id":"t2229","label":"not","reason":"code/type syntax"},
+{"id":"t2230","label":"template","reason":"generic field label"},
+{"id":"t2231","label":"not","reason":"project-specific sentence fragment"},
+{"id":"t2232","label":"not","reason":"project-specific error description"},
+{"id":"t2233","label":"not","reason":"project-specific assumption sentence"},
+{"id":"t2234","label":"not","reason":"project-specific description"},
+{"id":"t2235","label":"not","reason":"project-specific task item"},
+{"id":"t2236","label":"not","reason":"table row with project content"},
+{"id":"t2237","label":"not","reason":"specific numbered project heading"},
+{"id":"t2238","label":"not","reason":"code/JSON"},
+{"id":"t2239","label":"not","reason":"project-specific sentence"},
+{"id":"t2240","label":"not","reason":"sentence fragment, project content"},
+{"id":"t2241","label":"not","reason":"project-specific risk table row"},
+{"id":"t2242","label":"not","reason":"code"},
+{"id":"t2243","label":"not","reason":"scenario line, project content"},
+{"id":"t2244","label":"not","reason":"table separator formatting"},
+{"id":"t2245","label":"not","reason":"numbered heading specific to API"},
+{"id":"t2246","label":"not","reason":"project-specific task item"},
+{"id":"t2247","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t2248","label":"not","reason":"requirement title, per rule 6"},
+{"id":"t2249","label":"not","reason":"project-specific sentence"},
+{"id":"t2250","label":"not","reason":"project-specific sentence"}]

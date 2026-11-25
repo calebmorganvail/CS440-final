@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1751",
+  "pattern": "### requirement: model versioning",
+  "example": "### Requirement: Model Versioning",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1752",
+  "pattern": "- transaction fees",
+  "example": "- transaction fees",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1753",
+  "pattern": "when a node's <x> bind expression evaluates to <x> (or when any",
+  "example": "When a node's `relevant` Bind expression evaluates to `false` (or when any",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1754",
+  "pattern": "<n>. **given** any focused element, **when** visible, **then** focus indicator meets visibility requirements",
+  "example": "4. **Given** any focused element, **When** visible, **Then** focus indicator meets visibility requirements",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1755",
+  "pattern": "- **when** the user reaches the bottom of the page",
+  "example": "- **WHEN** the user reaches the bottom of the page",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1756",
+  "pattern": "| m<n> | fr-<n> (userrepo) — medium | same session |",
+  "example": "| M2 | FR-004 (UserRepo) — medium | Same session |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1757",
+  "pattern": "trades.append({",
+  "example": "trades.append({",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1758",
+  "pattern": "## primary users",
+  "example": "## Primary users",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1759",
+  "pattern": "**independent test**: test by running the full test suite and verifying all tests pass.",
+  "example": "**Independent Test**: Test by running the full test suite and verifying all tests pass.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1760",
+  "pattern": "_id: string;",
+  "example": "_id: string;",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1761",
+  "pattern": "* **chips**: covers selection chips, filter chips, and action chips.",
+  "example": "* **Chips**: Covers selection chips, filter chips, and action chips.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1762",
+  "pattern": "- <x> **default agent** — basic claude code/codex loop with paperclip skill",
+  "example": "- [ ] **Default agent** — basic Claude Code/Codex loop with Paperclip skill",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1763",
+  "pattern": "el admin may asignar una mesa (<x>) al confirmar la reserva.",
+  "example": "El admin MAY asignar una mesa (`table_id`) al confirmar la reserva.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1764",
+  "pattern": "- **then** system uses <x> as <x> in the creatematchrequest",
+  "example": "- **THEN** system uses `authService.playerId()` as `player1Id` in the CreateMatchRequest",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1765",
+  "pattern": "#### scenario: authentication failure recovery escalation",
+  "example": "#### Scenario: Authentication Failure Recovery Escalation",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1766",
+  "pattern": "## 关键设计决策",
+  "example": "## 关键设计决策",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1767",
+  "pattern": "### requirement: environment configuration",
+  "example": "### Requirement: Environment configuration",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1768",
+  "pattern": "| package | version | purpose |",
+  "example": "| Package | Version | Purpose |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1769",
+  "pattern": "#### scenario: 战斗结束进入奖励界面",
+  "example": "#### Scenario: 战斗结束进入奖励界面",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1770",
+  "pattern": "> {",
+  "example": ">     {",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1771",
+  "pattern": "| <x> | get | get project details |",
+  "example": "| `/api/projects/:id` | GET | Get project details |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1772",
+  "pattern": "### requirement: subscription persistence",
+  "example": "### Requirement: Subscription persistence",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1773",
+  "pattern": "#### summaries",
+  "example": "#### Summaries",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1774",
+  "pattern": "│ │ └── schemas.ts",
+  "example": "│   │   └── schemas.ts",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1775",
+  "pattern": ";; and - all predicates must pass",
+  "example": ";; and - all predicates must pass",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1751","label":"not","reason":"Numbered requirement title, project-specific"},
+{"id":"t1752","label":"not","reason":"Project-specific list item"},
+{"id":"t1753","label":"not","reason":"Project-specific sentence"},
+{"id":"t1754","label":"not","reason":"Scenario line with project content"},
+{"id":"t1755","label":"not","reason":"Scenario line, project-specific"},
+{"id":"t1756","label":"not","reason":"Project-specific table row"},
+{"id":"t1757","label":"not","reason":"Code"},
+{"id":"t1758","label":"template","reason":"Generic section heading"},
+{"id":"t1759","label":"template","reason":"Spec-kit template label with generic text"},
+{"id":"t1760","label":"not","reason":"Code"},
+{"id":"t1761","label":"not","reason":"Project-specific content"},
+{"id":"t1762","label":"not","reason":"Project-specific checklist item"},
+{"id":"t1763","label":"not","reason":"Project-specific sentence"},
+{"id":"t1764","label":"not","reason":"Scenario line, project-specific"},
+{"id":"t1765","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t1766","label":"template","reason":"Generic heading: key design decisions"},
+{"id":"t1767","label":"not","reason":"Requirement title, project-specific"},
+{"id":"t1768","label":"template","reason":"Generic table header"},
+{"id":"t1769","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t1770","label":"not","reason":"Formatting/code, no real words"},
+{"id":"t1771","label":"not","reason":"Project-specific API row"},
+{"id":"t1772","label":"not","reason":"Requirement title, project-specific"},
+{"id":"t1773","label":"template","reason":"Generic section heading"},
+{"id":"t1774","label":"not","reason":"File tree formatting"},
+{"id":"t1775","label":"not","reason":"Code comment, project-specific"}]

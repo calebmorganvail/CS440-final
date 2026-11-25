@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1426",
+  "pattern": "- **difficulty tiers:** adjusts sentence complexity, similarity of distractors, time limit.",
+  "example": "- **Difficulty tiers:** Adjusts sentence complexity, similarity of distractors, time limit.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1427",
+  "pattern": "- 任务 id",
+  "example": "- 任务 ID",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1428",
+  "pattern": "### token efficiency",
+  "example": "### Token Efficiency",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1429",
+  "pattern": "- **build tool**: maven",
+  "example": "- **Build Tool**: Maven",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1430",
+  "pattern": "## success signal",
+  "example": "## Success signal",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1431",
+  "pattern": "init(",
+  "example": "init(",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1432",
+  "pattern": "# the described code is on main:",
+  "example": "# the described code is on main:",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1433",
+  "pattern": "<n>. **power words / named frameworks**",
+  "example": "5. **Power Words / Named Frameworks**",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1434",
+  "pattern": "└── locales/",
+  "example": "└── locales/",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1435",
+  "pattern": "<n>. **prompt config:** <x>",
+  "example": "3. **Prompt Config:** `charts/ai-platform-engineering/data/prompt_config.deep_agent.yaml`",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1436",
+  "pattern": "### phase <n>: api 层实现 (drpy-node)",
+  "example": "### Phase 1: API 层实现 (drpy-node)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1437",
+  "pattern": "// - request.path (string)",
+  "example": "//     - request.Path       (string)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1438",
+  "pattern": "#### scenario: keyboard navigation",
+  "example": "#### Scenario: Keyboard navigation",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1439",
+  "pattern": "\"clsx\": \"^<n>.<n>.<n>\",",
+  "example": "\"clsx\": \"^2.1.0\",",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1440",
+  "pattern": "**independent test**: can be tested by completing installation (including sudo exclude and run-as-admin steps), then enabling tun and verifying it works. delivers value by unblocking tun.",
+  "example": "**Independent Test**: Can be tested by completing installation (including sudo exclude and run-as-admin steps), then enabling TUN and verifying it works. Delivers value by unblocking TUN.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1441",
+  "pattern": "uint<n>_t timestamp_ms;",
+  "example": "uint32_t timestamp_ms;",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1442",
+  "pattern": "| <x> | <x> stub raising <x> until user code supplies the body |",
+  "example": "| `runtime` | `@tool` stub raising `NotImplementedError` until user code supplies the body |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1443",
+  "pattern": "change report.",
+  "example": "change report.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1444",
+  "pattern": "### issue <n>: python version mismatch",
+  "example": "### Issue 4: Python version mismatch",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1445",
+  "pattern": "# mongodb chat history migration guide",
+  "example": "# MongoDB Chat History Migration Guide",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1446",
+  "pattern": "- **then** it includes <x>, <x>, and <x>",
+  "example": "- **THEN** it includes `\"create_note\"`, `\"list_notes\"`, and `\"update_note\"`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1447",
+  "pattern": "<x> to <x>:",
+  "example": "`base + 1` to `base * 2`:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1448",
+  "pattern": "- then <x> is set to the current timestamp",
+  "example": "- THEN `deleted_at` is set to the current timestamp",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1449",
+  "pattern": "**jwt payload:**",
+  "example": "**JWT Payload:**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1450",
+  "pattern": "<n>. 无项目级匹配时回退到全局级",
+  "example": "2. 无项目级匹配时回退到全局级",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1426","label":"not","reason":"project-specific feature description"},
+{"id":"t1427","label":"template","reason":"generic field heading 'task ID' in Chinese"},
+{"id":"t1428","label":"template","reason":"generic heading, token efficiency"},
+{"id":"t1429","label":"template","reason":"field label with filled-in value"},
+{"id":"t1430","label":"template","reason":"generic section heading"},
+{"id":"t1431","label":"not","reason":"code fragment"},
+{"id":"t1432","label":"not","reason":"project-specific comment line"},
+{"id":"t1433","label":"not","reason":"numbered item, project-specific content"},
+{"id":"t1434","label":"not","reason":"directory tree formatting"},
+{"id":"t1435","label":"not","reason":"numbered item with project path"},
+{"id":"t1436","label":"not","reason":"phase heading with project-specific content"},
+{"id":"t1437","label":"not","reason":"code comment"},
+{"id":"t1438","label":"not","reason":"scenario title"},
+{"id":"t1439","label":"not","reason":"code/JSON dependency"},
+{"id":"t1440","label":"not","reason":"project-specific sentence"},
+{"id":"t1441","label":"not","reason":"code"},
+{"id":"t1442","label":"not","reason":"table row with project content"},
+{"id":"t1443","label":"not","reason":"sentence fragment, project content"},
+{"id":"t1444","label":"not","reason":"numbered issue, project-specific"},
+{"id":"t1445","label":"not","reason":"names specific technology"},
+{"id":"t1446","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1447","label":"not","reason":"mostly hidden content"},
+{"id":"t1448","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1449","label":"not","reason":"specific technology label"},
+{"id":"t1450","label":"not","reason":"numbered project-specific rule"}]

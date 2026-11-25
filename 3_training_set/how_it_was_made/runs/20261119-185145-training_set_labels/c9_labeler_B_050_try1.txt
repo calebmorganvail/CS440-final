@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t1851",
+  "pattern": "**why this priority**: automates the release process, reducing human error and enabling consistent deployments.",
+  "example": "**Why this priority**: Automates the release process, reducing human error and enabling consistent deployments.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1852",
+  "pattern": "| boundary | meaning |",
+  "example": "| Boundary | Meaning |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1853",
+  "pattern": "- frontend: create tasks via form, verify backend api calls made correctly",
+  "example": "- Frontend: Create tasks via form, verify backend API calls made correctly",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1854",
+  "pattern": "userid: v.string(),",
+  "example": "userId: v.string(),",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t1855",
+  "pattern": "- **when** the slider renders",
+  "example": "- **WHEN** the slider renders",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1856",
+  "pattern": "### resolution algorithm",
+  "example": "### Resolution Algorithm",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1857",
+  "pattern": "- **an app roast is submitted → notify app creator**",
+  "example": "- **An App Roast is submitted → notify app creator**",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1858",
+  "pattern": "<n>. **given** i attempt to return an item from an order belonging to another user, **when** the system processes my request, **then** i receive http <n> forbidden",
+  "example": "7. **Given** I attempt to return an item from an order belonging to another user, **When** the system processes my request, **Then** I receive HTTP 403 Forbidden",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1859",
+  "pattern": "## <n>. 技术方案",
+  "example": "## 6. 技术方案",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1860",
+  "pattern": "#### scenario: feignclient extraction",
+  "example": "#### Scenario: FeignClient extraction",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1861",
+  "pattern": "└──────────────────────────────────────────────────────┘",
+  "example": "└──────────────────────────────────────────────────────┘",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1862",
+  "pattern": "* interfaces",
+  "example": "* interfaces",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1863",
+  "pattern": "safe.",
+  "example": "safe.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1864",
+  "pattern": "expect(array.isarray(result)).tobe(true);",
+  "example": "expect(Array.isArray(result)).toBe(true);",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1865",
+  "pattern": "- <x> = <x> or <x>",
+  "example": "- `{long}` = `--` or `/`",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1866",
+  "pattern": "**so that** i can block fraudulent activity",
+  "example": "**So that** I can block fraudulent activity",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1867",
+  "pattern": "- error messages should be clear and helpful",
+  "example": "- Error messages should be clear and helpful",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1868",
+  "pattern": "// terminal handler — returns empty results with error diagnostics",
+  "example": "// Terminal handler — returns empty results with error diagnostics",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1869",
+  "pattern": "<n>. the number of nestings should be minimized. thus, for example,",
+  "example": "13. The number of nestings should be minimized. Thus, for example,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1870",
+  "pattern": "> <x>`markdown",
+  "example": "> ```markdown",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1871",
+  "pattern": "from node:<n>-slim",
+  "example": "FROM node:20-slim",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1872",
+  "pattern": "- progress tracking file path (if <x> is set)",
+  "example": "- Progress tracking file path (if `apply.tracks` is set)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1873",
+  "pattern": "you: i'm a task management assistant, so i can't check the weather. but i can help you add a reminder to check the weather forecast if you'd like!",
+  "example": "You: I'm a task management assistant, so I can't check the weather. But I can help you add a reminder to check the weather forecast if you'd like!",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1874",
+  "pattern": "**mood entry:**",
+  "example": "**Mood Entry:**",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1875",
+  "pattern": "# project structure specification",
+  "example": "# Project Structure Specification",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1851","label":"template","reason":"Speckit template field label; generic rationale"},{"id":"t1852","label":"not","reason":"Table header specific to project content"},{"id":"t1853","label":"not","reason":"Project-specific testing content"},{"id":"t1854","label":"not","reason":"Code"},{"id":"t1855","label":"not","reason":"Scenario line with project content"},{"id":"t1856","label":"template","reason":"Generic section heading"},{"id":"t1857","label":"not","reason":"Project-specific content"},{"id":"t1858","label":"not","reason":"Scenario line with project content"},{"id":"t1859","label":"template","reason":"Generic heading 'technical solution' in Chinese"},{"id":"t1860","label":"not","reason":"Scenario title naming specific technology"},{"id":"t1861","label":"not","reason":"Box-drawing formatting, no words"},{"id":"t1862","label":"template","reason":"Generic section name"},{"id":"t1863","label":"template","reason":"Generic fragment, fits any spec"},{"id":"t1864","label":"not","reason":"Code"},{"id":"t1865","label":"not","reason":"Mostly placeholders, content hidden"},{"id":"t1866","label":"not","reason":"User story line with project content"},{"id":"t1867","label":"template","reason":"Generic requirement fits any spec"},{"id":"t1868","label":"not","reason":"Code comment"},{"id":"t1869","label":"not","reason":"Project-specific sentence"},{"id":"t1870","label":"not","reason":"Code fence opener"},{"id":"t1871","label":"not","reason":"Code, Dockerfile line"},{"id":"t1872","label":"not","reason":"Project-specific content with config key"},{"id":"t1873","label":"not","reason":"Project-specific dialogue example"},{"id":"t1874","label":"not","reason":"Names project-specific entity"},{"id":"t1875","label":"template","reason":"Generic spec title heading"}]

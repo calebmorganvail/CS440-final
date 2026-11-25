@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t276",
+  "pattern": "relacionados:",
+  "example": "relacionados:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t277",
+  "pattern": "navigation:",
+  "example": "Navigation:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t278",
+  "pattern": "- project name",
+  "example": "- Project name",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t279",
+  "pattern": "**in**",
+  "example": "**In**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t280",
+  "pattern": "- desktop main already has a centralized native menu builder in",
+  "example": "- Desktop main already has a centralized native menu builder in",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t281",
+  "pattern": "interface frontendtoastpayload {",
+  "example": "interface FrontendToastPayload {",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t282",
+  "pattern": "#### scenario: bearer token injection",
+  "example": "#### Scenario: Bearer token injection",
+  "tool": "openspec"
+ },
+ {
+  "id": "t283",
+  "pattern": "- <x>: enforced by orchestrator based on event inactivity",
+  "example": "- `codex.stall_timeout_ms`: enforced by orchestrator based on event inactivity",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t284",
+  "pattern": "## <n>. engineering practices",
+  "example": "## 10. Engineering Practices",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t285",
+  "pattern": "### requirement: key bash commands shall require user approval",
+  "example": "### Requirement: Key bash commands SHALL require user approval",
+  "tool": "openspec"
+ },
+ {
+  "id": "t286",
+  "pattern": "**map interaction**",
+  "example": "**Map Interaction**",
+  "tool": "speckit"
+ },
+ {
+  "id": "t287",
+  "pattern": "### workflow management",
+  "example": "### Workflow Management",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t288",
+  "pattern": "/// load balancer settings",
+  "example": "/// Load balancer settings",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t289",
+  "pattern": "### what is not in scope",
+  "example": "### What is NOT in scope",
+  "tool": "openspec"
+ },
+ {
+  "id": "t290",
+  "pattern": "\"signals\": {",
+  "example": "\"signals\": {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t291",
+  "pattern": "interview/",
+  "example": "interview/",
+  "tool": "kitty_specs"
+ },
+ {
+  "id": "t292",
+  "pattern": "## <n>. 実装順序",
+  "example": "## 7. 実装順序",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t293",
+  "pattern": "guardrails:",
+  "example": "Guardrails:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t294",
+  "pattern": "│ ├── backend.py # embedderbackend abc, localbackend, remotebackend",
+  "example": "│   ├── backend.py           # EmbedderBackend ABC, LocalBackend, RemoteBackend",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t295",
+  "pattern": "- <x>: enum <x>",
+  "example": "- `Action`: enum `Read | Write | Publish | Admin`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t296",
+  "pattern": "# app shell spec",
+  "example": "# App Shell Spec",
+  "tool": "openspec"
+ },
+ {
+  "id": "t297",
+  "pattern": "create, retrieve, update, and delete proposals. proposals can be created from scratch for a specific client or generated from a saved template. configurable options include:",
+  "example": "Create, retrieve, update, and delete proposals. Proposals can be created from scratch for a specific client or generated from a saved template. Configurable options include:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t298",
+  "pattern": "- **when** <x> is called with a valid token",
+  "example": "- **WHEN** `GET /api/v1/sessions/:token` is called with a valid token",
+  "tool": "openspec"
+ },
+ {
+  "id": "t299",
+  "pattern": "│ ├── claude.md # group-specific memory",
+  "example": "│       ├── CLAUDE.md              # Group-specific memory",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t300",
+  "pattern": "page_title: document.title,",
+  "example": "page_title: document.title,",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t276","label":"template","reason":"generic 'related' label in Portuguese"},
+{"id":"t277","label":"template","reason":"generic navigation label"},
+{"id":"t278","label":"template","reason":"generic field label"},
+{"id":"t279","label":"template","reason":"generic scope label"},
+{"id":"t280","label":"not","reason":"project-specific sentence"},
+{"id":"t281","label":"not","reason":"code"},
+{"id":"t282","label":"not","reason":"scenario title, project-specific"},
+{"id":"t283","label":"not","reason":"specific config field description"},
+{"id":"t284","label":"template","reason":"generic numbered section heading"},
+{"id":"t285","label":"not","reason":"specific requirement title"},
+{"id":"t286","label":"not","reason":"specific feature label"},
+{"id":"t287","label":"not","reason":"project-specific feature heading"},
+{"id":"t288","label":"not","reason":"code comment about specific component"},
+{"id":"t289","label":"template","reason":"generic out-of-scope heading"},
+{"id":"t290","label":"not","reason":"code/JSON"},
+{"id":"t291","label":"not","reason":"directory name in tree"},
+{"id":"t292","label":"template","reason":"generic heading: implementation order"},
+{"id":"t293","label":"template","reason":"generic label"},
+{"id":"t294","label":"not","reason":"file tree with project content"},
+{"id":"t295","label":"not","reason":"specific type definition"},
+{"id":"t296","label":"not","reason":"names specific component"},
+{"id":"t297","label":"not","reason":"project-specific sentence"},
+{"id":"t298","label":"not","reason":"scenario line with specific endpoint"},
+{"id":"t299","label":"not","reason":"file tree with project content"},
+{"id":"t300","label":"not","reason":"code"}]

@@ -1,0 +1,87 @@
+Label these lines:
+
+[
+ {
+  "id": "t2403",
+  "pattern": "the following invariants must hold:",
+  "example": "The following invariants MUST hold:",
+  "tool": "moai",
+  "label_A": "not",
+  "reason_A": "project-specific normative sentence",
+  "label_B": "template",
+  "reason_B": "generic invariant lead-in sentence"
+ },
+ {
+  "id": "t2439",
+  "pattern": "| operation | target | notes |",
+  "example": "| Operation | Target | Notes |",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic table header",
+  "label_B": "not",
+  "reason_B": "table header specific to project content"
+ },
+ {
+  "id": "t2477",
+  "pattern": "# settings spec delta",
+  "example": "# Settings Spec Delta",
+  "tool": "specs_generic",
+  "label_A": "not",
+  "reason_A": "project-specific title",
+  "label_B": "template",
+  "reason_B": "generic spec delta heading"
+ },
+ {
+  "id": "t2494",
+  "pattern": "**independent test**: with a valid user session, a user can load the page and see a list of articles",
+  "example": "**Independent Test**: With a valid user session, a user can load the page and see a list of articles",
+  "tool": "speckit",
+  "label_A": "template",
+  "reason_A": "field label with filled value",
+  "label_B": "not",
+  "reason_B": "filled-in project-specific test description"
+ },
+ {
+  "id": "t2498",
+  "pattern": "new project, no existing code.",
+  "example": "New project, no existing code.",
+  "tool": "caffeine",
+  "label_A": "not",
+  "reason_A": "project-written sentence",
+  "label_B": "template",
+  "reason_B": "generic statement fits any new project"
+ },
+ {
+  "id": "t2513",
+  "pattern": "- delete",
+  "example": "- Delete",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "generic item 'delete'",
+  "label_B": "not",
+  "reason_B": "bare project-specific item"
+ },
+ {
+  "id": "t2559",
+  "pattern": "**query params:** <x>, <x>, <x>",
+  "example": "**Query params:** `collection_id`, `from`, `to`",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic field label with placeholder values",
+  "label_B": "not",
+  "reason_B": "project-specific API params"
+ },
+ {
+  "id": "t2567",
+  "pattern": "### high-level pipeline",
+  "example": "### High-Level Pipeline",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic section heading",
+  "label_B": "not",
+  "reason_B": "names project-specific pipeline"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2403","label":"template","reason":"generic invariant lead-in sentence fits any spec"},{"id":"t2439","label":"not","reason":"table header with project-specific columns, no filled template meaning"},{"id":"t2477","label":"template","reason":"generic spec delta title from tool structure"},{"id":"t2494","label":"not","reason":"field label with project-specific test description"},{"id":"t2498","label":"template","reason":"generic statement fits any new project"},{"id":"t2513","label":"not","reason":"bare list item, project content"},{"id":"t2559","label":"not","reason":"project-specific API parameter names"},{"id":"t2567","label":"template","reason":"generic section heading fits any spec"}]

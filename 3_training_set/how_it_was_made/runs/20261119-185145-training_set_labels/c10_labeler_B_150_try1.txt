@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t2151",
+  "pattern": "<n>. cannot make pricing decisions",
+  "example": "3. Cannot make pricing decisions",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2152",
+  "pattern": "|-------------|-----------|-------------|------|",
+  "example": "|-------------|-----------|-------------|------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2153",
+  "pattern": "- container max-width: <n>px",
+  "example": "- Container max-width: 1200px",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2154",
+  "pattern": "from <x> which receives a batch of",
+  "example": "from `load_execute_and_commit_transactions` which receives a batch of",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2155",
+  "pattern": "- **fr-<n> (plan structure)**: each generated plan must include actionable checkbox steps and a clear done condition.",
+  "example": "- **FR-011 (Plan structure)**: Each generated plan MUST include actionable checkbox steps and a clear done condition.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2156",
+  "pattern": "#### scenario: invalid provider value",
+  "example": "#### Scenario: Invalid provider value",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2157",
+  "pattern": "- suggested names: carry-on, checked, personal, backpack, daypack",
+  "example": "- Suggested names: Carry-on, Checked, Personal, Backpack, Daypack",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2158",
+  "pattern": "\"content\": \"string\"",
+  "example": "\"content\": \"string\"",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2159",
+  "pattern": "- **and** shall not create additional log tables",
+  "example": "- **AND** SHALL NOT create additional log tables",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2160",
+  "pattern": "- **sc-<n>**: users can distinguish task completion status at a glance from across the room (visual scanning test).",
+  "example": "- **SC-004**: Users can distinguish task completion status at a glance from across the room (visual scanning test).",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2161",
+  "pattern": "- a dead or overloaded host should reduce available capacity, not cause duplicate execution or an",
+  "example": "- A dead or overloaded host SHOULD reduce available capacity, not cause duplicate execution or an",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2162",
+  "pattern": "- there is no explicit repository contract yet for guide callouts, sourced",
+  "example": "- There is no explicit repository contract yet for guide callouts, sourced",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2163",
+  "pattern": "#### scenario: crear cohorte",
+  "example": "#### Scenario: Crear cohorte",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2164",
+  "pattern": "├── <concept>.md",
+  "example": "├── <concept>.md",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2165",
+  "pattern": "- **when** <x> is",
+  "example": "- **WHEN** `transitionToInvalid(change.changeId, \"<reason>\")` is",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2166",
+  "pattern": "on every interaction and serialize all responses in toon format.",
+  "example": "on every interaction and serialize all responses in TOON format.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2167",
+  "pattern": "- **when** a <x> tag is pushed to the repository",
+  "example": "- **WHEN** a `v*` tag is pushed to the repository",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2168",
+  "pattern": "<n>. loads the most recent <x> register, checks if it is equal to",
+  "example": "1.  Loads the most recent `Field` register, checks if it is equal to",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2169",
+  "pattern": "\"uri\": \"https://spec.canvasprotocol.org/v<n>.<n>.<n>/extensions/canvas-viewport.json\"",
+  "example": "\"uri\": \"https://spec.canvasprotocol.org/v0.7.0/extensions/canvas-viewport.json\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2170",
+  "pattern": "ok(config)",
+  "example": "Ok(config)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2171",
+  "pattern": "state. location follows project convention (<x>, <x>, or",
+  "example": "state. Location follows project convention (`tests/`, `specs/`, or",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t2172",
+  "pattern": "description: number identifying a specific property on a public street",
+  "example": "description: Number identifying a specific property on a public street",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2173",
+  "pattern": "- what happens to counterfactual types that are used outside the feature (e.g., <x> interface)? types are exported from the feature's public api (<x>) as they are tree-shakeable and safe to export.",
+  "example": "- What happens to counterfactual types that are used outside the feature (e.g., `UndeployedSafe` interface)? Types are exported from the feature's public API (`index.ts`) as they are tree-shakeable and safe to export.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2174",
+  "pattern": "# environment setup",
+  "example": "# Environment setup",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2175",
+  "pattern": "- name: run chromatic",
+  "example": "- name: Run Chromatic",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t2151","label":"not","reason":"project-specific constraint sentence"},
+{"id":"t2152","label":"not","reason":"table separator formatting"},
+{"id":"t2153","label":"not","reason":"project-specific design value"},
+{"id":"t2154","label":"not","reason":"project-specific prose fragment"},
+{"id":"t2155","label":"not","reason":"numbered requirement item"},
+{"id":"t2156","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2157","label":"not","reason":"project-specific content"},
+{"id":"t2158","label":"not","reason":"code/JSON"},
+{"id":"t2159","label":"not","reason":"scenario line with project content"},
+{"id":"t2160","label":"not","reason":"numbered success criterion"},
+{"id":"t2161","label":"not","reason":"project-specific sentence"},
+{"id":"t2162","label":"not","reason":"project-specific sentence"},
+{"id":"t2163","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2164","label":"not","reason":"directory tree formatting"},
+{"id":"t2165","label":"not","reason":"scenario line with project code"},
+{"id":"t2166","label":"not","reason":"project-specific sentence"},
+{"id":"t2167","label":"not","reason":"scenario line with project content"},
+{"id":"t2168","label":"not","reason":"project-specific step"},
+{"id":"t2169","label":"not","reason":"code/JSON with project URL"},
+{"id":"t2170","label":"not","reason":"code"},
+{"id":"t2171","label":"not","reason":"project-specific sentence fragment"},
+{"id":"t2172","label":"not","reason":"project-specific schema description"},
+{"id":"t2173","label":"not","reason":"project-specific question and answer"},
+{"id":"t2174","label":"template","reason":"generic section heading"},
+{"id":"t2175","label":"not","reason":"CI config code"}
+]

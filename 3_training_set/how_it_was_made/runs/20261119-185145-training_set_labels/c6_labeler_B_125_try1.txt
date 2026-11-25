@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1326",
+  "pattern": "| **google andromeda** | distributed vm scheduling | multi-node nanovms |",
+  "example": "| **Google Andromeda** | Distributed VM scheduling | Multi-node NanoVMS |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1327",
+  "pattern": "- **when** a client sends a get request",
+  "example": "- **WHEN** a client sends a GET request",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1328",
+  "pattern": "│ │ └── schema.sql",
+  "example": "│   │   └── schema.sql",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1329",
+  "pattern": "- addtwin: food_order_twin",
+  "example": "- addTwin: food_order_twin",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1330",
+  "pattern": "<n>. **project framing**",
+  "example": "1. **Project Framing**",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1331",
+  "pattern": "- github epic issue: <x>(https://github.com/microsoft/fluentui/issues/<n>)",
+  "example": "- GitHub Epic issue: [Tooltip Convergence #16735](https://github.com/microsoft/fluentui/issues/16735)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1332",
+  "pattern": "## reading order",
+  "example": "## Reading order",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1333",
+  "pattern": "when tokens are displayed in aggregated mode, per-token actions (copy, export, edit, delete) must operate on the token’s owning account.",
+  "example": "When tokens are displayed in aggregated mode, per-token actions (copy, export, edit, delete) MUST operate on the token’s owning account.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1334",
+  "pattern": "### domain layer",
+  "example": "### Domain Layer",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1335",
+  "pattern": "k = <n>",
+  "example": "k = 1",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1336",
+  "pattern": "{liste des features du features.md}",
+  "example": "{liste des features du FEATURES.md}",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1337",
+  "pattern": "#### 步骤 <n>.<n>: vite 配置调整",
+  "example": "#### 步骤 2.2: Vite 配置调整",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1338",
+  "pattern": "<n>. 同一个 run 也可能带一个或多个 agent execution",
+  "example": "3. 同一个 run 也可能带一个或多个 agent execution",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1339",
+  "pattern": "beforeeach(() => {",
+  "example": "beforeEach(() => {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1340",
+  "pattern": "**verification:**",
+  "example": "**Verification:**",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1341",
+  "pattern": "- <x> tests",
+  "example": "- [ ] Tests",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1342",
+  "pattern": "- local only; no network calls during transcription.",
+  "example": "- Local only; no network calls during transcription.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1343",
+  "pattern": "└────────────────────────────────────────────────────────┘",
+  "example": "└────────────────────────────────────────────────────────┘",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1344",
+  "pattern": "created_by varchar(<n>) not null,",
+  "example": "created_by      VARCHAR(255)    NOT NULL,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1345",
+  "pattern": "- azure storage: 画像、静的コンテンツ、バックアップ",
+  "example": "- Azure Storage: 画像、静的コンテンツ、バックアップ",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1346",
+  "pattern": "- average participants (nat)",
+  "example": "- Average Participants (Nat)",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1347",
+  "pattern": "- deep learning",
+  "example": "- deep learning",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1348",
+  "pattern": "### requisitos funcionais",
+  "example": "### Requisitos Funcionais",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1349",
+  "pattern": "littlefs on the device. must be the string \"littlefs\".",
+  "example": "littlefs on the device. Must be the string \"littlefs\".",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1350",
+  "pattern": "┌─────────────────────▼───────────────────────────────────────┐",
+  "example": "┌─────────────────────▼───────────────────────────────────────┐",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1326","label":"not","reason":"table row naming specific technologies"},
+{"id":"t1327","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t1328","label":"not","reason":"directory tree formatting with filename"},
+{"id":"t1329","label":"not","reason":"project-specific config value"},
+{"id":"t1330","label":"template","reason":"generic section heading about project framing"},
+{"id":"t1331","label":"not","reason":"project-specific issue link"},
+{"id":"t1332","label":"template","reason":"generic section heading"},
+{"id":"t1333","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t1334","label":"template","reason":"generic architecture section heading"},
+{"id":"t1335","label":"not","reason":"code/assignment, project content"},
+{"id":"t1336","label":"template","reason":"template placeholder instruction"},
+{"id":"t1337","label":"not","reason":"heading naming specific technology (Vite)"},
+{"id":"t1338","label":"not","reason":"project-specific sentence"},
+{"id":"t1339","label":"not","reason":"code"},
+{"id":"t1340","label":"template","reason":"generic label"},
+{"id":"t1341","label":"template","reason":"generic checklist item"},
+{"id":"t1342","label":"not","reason":"project-specific constraint sentence"},
+{"id":"t1343","label":"not","reason":"box-drawing formatting only"},
+{"id":"t1344","label":"not","reason":"SQL code"},
+{"id":"t1345","label":"not","reason":"names specific product with project content"},
+{"id":"t1346","label":"not","reason":"project-specific item"},
+{"id":"t1347","label":"not","reason":"project-specific content item"},
+{"id":"t1348","label":"template","reason":"generic heading, functional requirements (Portuguese)"},
+{"id":"t1349","label":"not","reason":"project-specific field description"},
+{"id":"t1350","label":"not","reason":"box-drawing formatting only"}]

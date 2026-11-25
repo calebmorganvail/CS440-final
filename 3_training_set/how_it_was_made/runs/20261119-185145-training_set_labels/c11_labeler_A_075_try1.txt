@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2276",
+  "pattern": "review.md",
+  "example": "review.md",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2277",
+  "pattern": "\"log\": {",
+  "example": "\"log\": {",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2278",
+  "pattern": "- checkout experiences memorables",
+  "example": "- Checkout experiences memorables",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t2279",
+  "pattern": "- <x> — acknowledging stops escalation",
+  "example": "- `pd_incident_ack` — acknowledging stops escalation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2280",
+  "pattern": "#### scenario: generating slash commands for crush",
+  "example": "#### Scenario: Generating slash commands for Crush",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2281",
+  "pattern": "- **and** <x> includes <x>",
+  "example": "- **AND** `ALLOWED_COMMANDS` includes `npm`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2282",
+  "pattern": "## api specification",
+  "example": "## API Specification",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2283",
+  "pattern": "#### scenario: 能力依赖不进入插件清单模型",
+  "example": "#### Scenario: 能力依赖不进入插件清单模型",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2284",
+  "pattern": "- **link clicked** — triggered when a recipient clicks a link in a sequence email.",
+  "example": "- **Link Clicked** — Triggered when a recipient clicks a link in a sequence email.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2285",
+  "pattern": "- active filter count displayed as badge on filter button",
+  "example": "- Active filter count displayed as badge on filter button",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2286",
+  "pattern": "#### scenario: initial load",
+  "example": "#### Scenario: Initial load",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2287",
+  "pattern": "#### scenario: change with no tasks.md",
+  "example": "#### Scenario: Change with no tasks.md",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2288",
+  "pattern": "- 自定义域名的实际域名暂未写入仓库，因此首版不提交 <x>。",
+  "example": "- 自定义域名的实际域名暂未写入仓库，因此首版不提交 `CNAME`。",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2289",
+  "pattern": "<n>. select components: authorization, blob-storage",
+  "example": "2. Select components: authorization, blob-storage",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2290",
+  "pattern": "- **r<n> - orchestra doctor surface**",
+  "example": "- **R17 - Orchestra Doctor Surface**",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2291",
+  "pattern": "caution:",
+  "example": "Caution:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2292",
+  "pattern": "- <x> - admin dashboard",
+  "example": "- `/admin` - Admin dashboard",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2293",
+  "pattern": "**when** checking git status",
+  "example": "**When** checking git status",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2294",
+  "pattern": "error handling:",
+  "example": "Error handling:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2295",
+  "pattern": "private cache = new map<string, weakref<schema<unknown, unknown>>>();",
+  "example": "private cache = new Map<string, WeakRef<Schema<unknown, unknown>>>();",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2296",
+  "pattern": "- add <x>",
+  "example": "- add `sym:failed`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2297",
+  "pattern": "candidates: list<x> = <x>",
+  "example": "candidates: list[Candidate] = []",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2298",
+  "pattern": "koan <n> shall implement a generic event emitter where <x> and <x> are both type-safe: the handler's parameter type must match the event's payload type.",
+  "example": "Koan 039 SHALL implement a generic event emitter where `.on(event, handler)` and `.emit(event, payload)` are both type-safe: the handler's parameter type must match the event's payload type.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2299",
+  "pattern": "reuseexistingserver: !process.env.ci,",
+  "example": "reuseExistingServer: !process.env.CI,",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2300",
+  "pattern": "- issue resolution time",
+  "example": "- Issue resolution time",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2276","label":"not","reason":"bare filename, project-specific"},
+{"id":"t2277","label":"not","reason":"code/JSON"},
+{"id":"t2278","label":"not","reason":"project-specific content"},
+{"id":"t2279","label":"not","reason":"project-specific identifier content"},
+{"id":"t2280","label":"not","reason":"scenario title"},
+{"id":"t2281","label":"not","reason":"scenario line with project content"},
+{"id":"t2282","label":"template","reason":"generic section heading"},
+{"id":"t2283","label":"not","reason":"scenario title"},
+{"id":"t2284","label":"not","reason":"project-specific event description"},
+{"id":"t2285","label":"not","reason":"project-specific content"},
+{"id":"t2286","label":"not","reason":"scenario title"},
+{"id":"t2287","label":"not","reason":"scenario title"},
+{"id":"t2288","label":"not","reason":"project-specific sentence"},
+{"id":"t2289","label":"not","reason":"project-specific step"},
+{"id":"t2290","label":"not","reason":"ID'd requirement item"},
+{"id":"t2291","label":"template","reason":"generic label"},
+{"id":"t2292","label":"not","reason":"project-specific route"},
+{"id":"t2293","label":"not","reason":"scenario line"},
+{"id":"t2294","label":"template","reason":"generic label"},
+{"id":"t2295","label":"not","reason":"code"},
+{"id":"t2296","label":"not","reason":"mostly hidden content"},
+{"id":"t2297","label":"not","reason":"code"},
+{"id":"t2298","label":"not","reason":"project-specific requirement"},
+{"id":"t2299","label":"not","reason":"code"},
+{"id":"t2300","label":"not","reason":"project-specific content"}]

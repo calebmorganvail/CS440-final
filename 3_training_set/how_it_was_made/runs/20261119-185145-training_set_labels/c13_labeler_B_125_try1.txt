@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2726",
+  "pattern": "### functional requirements coverage",
+  "example": "### Functional Requirements Coverage",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2727",
+  "pattern": "<x>. for the time being, we will not concern ourselves",
+  "example": "`\\*FEATURES\\*`.  For the time being, we will not concern ourselves",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2728",
+  "pattern": "\"pandas>=<n>.<n>.<n>\",",
+  "example": "\"pandas>=2.0.0\",",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2729",
+  "pattern": "| -- | -- |",
+  "example": "| --          | --                                            |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2730",
+  "pattern": "- **when** a player plays a new stadium while <x> is already set",
+  "example": "- **WHEN** a player plays a new Stadium while `stadiumCardInstanceId` is already set",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2731",
+  "pattern": "input,",
+  "example": "input,",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2732",
+  "pattern": "**why this priority**: this is a core function that allows users to see all their tasks at once in a readable format.",
+  "example": "**Why this priority**: This is a core function that allows users to see all their tasks at once in a readable format.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2733",
+  "pattern": "## <n>. goals & success metrics",
+  "example": "## 2. Goals & Success Metrics",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2734",
+  "pattern": "collected once at sign-up. this is the ai's baseline — without it, pattern detection has no context.",
+  "example": "Collected once at sign-up. This is the AI's baseline — without it, pattern detection has no context.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2735",
+  "pattern": "- dropdown menu - can be added by a partner using jsx composition.",
+  "example": "- Dropdown menu - can be added by a partner using JSX composition.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2736",
+  "pattern": "#### scenario: command completes",
+  "example": "#### Scenario: Command completes",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2737",
+  "pattern": "> to an llm during grading and verify that the generated code passes the user",
+  "example": "> to an LLM during grading and verify that the generated code passes the user",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2738",
+  "pattern": "--shadow-card: <n> <n>px <n>px rgba(<n>, <n>, <n>, <n>.<n>);",
+  "example": "--shadow-card:        0 1px 3px rgba(32, 26, 37, 0.08);",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2739",
+  "pattern": "#include <stdlib.h>",
+  "example": "#include <stdlib.h>",
+  "tool": "trae"
+ },
+ {
+  "id": "t2740",
+  "pattern": "### asynchronous processing",
+  "example": "### Asynchronous Processing",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2741",
+  "pattern": "### <n>.<n> optional integrations",
+  "example": "### 4.3 Optional Integrations",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2742",
+  "pattern": "- **when** <x> is constructed with no overrides",
+  "example": "- **WHEN** `OpenAIChatClient()` is constructed with no overrides",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2743",
+  "pattern": "- as a returning user, i want to update my configuration without re-entering everything",
+  "example": "- As a returning user, I want to update my configuration without re-entering everything",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2744",
+  "pattern": "### <n>.<n> state management",
+  "example": "### 2.2 State Management",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2745",
+  "pattern": "manager\" roles (e.g., \"global administrator\", \"user account administrator\")",
+  "example": "Manager\" roles (e.g., \"Global Administrator\", \"User Account Administrator\")",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2746",
+  "pattern": "this document represents the svm specification. it covers the api",
+  "example": "This document represents the SVM specification. It covers the API",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2747",
+  "pattern": "- **then** 当前节点执行任务",
+  "example": "- **THEN** 当前节点执行任务",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2748",
+  "pattern": "- **fr-<n>**: system must cache subscription data locally for performance",
+  "example": "- **FR-025**: System MUST cache subscription data locally for performance",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2749",
+  "pattern": "- the bitten state persists until the mouse enters the mouth region again, at which point the open-bite sequence repeats",
+  "example": "- The bitten state persists until the mouse enters the mouth region again, at which point the open-bite sequence repeats",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2750",
+  "pattern": "- **theme customisation:** configure colour schemes, typography, and spacing to match project requirements",
+  "example": "- **Theme Customisation:** Configure colour schemes, typography, and spacing to match project requirements",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2726","label":"template","reason":"generic section heading"},
+{"id":"t2727","label":"not","reason":"project-specific prose sentence"},
+{"id":"t2728","label":"not","reason":"code/dependency string"},
+{"id":"t2729","label":"not","reason":"table formatting, no real words"},
+{"id":"t2730","label":"not","reason":"scenario line with project content"},
+{"id":"t2731","label":"not","reason":"code fragment"},
+{"id":"t2732","label":"template","reason":"template field label with filled value"},
+{"id":"t2733","label":"template","reason":"generic numbered section heading"},
+{"id":"t2734","label":"not","reason":"project-specific prose"},
+{"id":"t2735","label":"not","reason":"project-specific list item"},
+{"id":"t2736","label":"not","reason":"scenario title is project content"},
+{"id":"t2737","label":"not","reason":"project-specific prose"},
+{"id":"t2738","label":"not","reason":"CSS code"},
+{"id":"t2739","label":"not","reason":"code"},
+{"id":"t2740","label":"not","reason":"names specific technical topic"},
+{"id":"t2741","label":"template","reason":"generic numbered section heading"},
+{"id":"t2742","label":"not","reason":"scenario line with project content"},
+{"id":"t2743","label":"not","reason":"project-specific user story"},
+{"id":"t2744","label":"not","reason":"heading about specific technical component"},
+{"id":"t2745","label":"not","reason":"project-specific prose fragment"},
+{"id":"t2746","label":"not","reason":"project-specific sentence"},
+{"id":"t2747","label":"not","reason":"scenario line with project content"},
+{"id":"t2748","label":"not","reason":"numbered requirement item"},
+{"id":"t2749","label":"not","reason":"project-specific behavior description"},
+{"id":"t2750","label":"not","reason":"project-specific feature bullet"}]

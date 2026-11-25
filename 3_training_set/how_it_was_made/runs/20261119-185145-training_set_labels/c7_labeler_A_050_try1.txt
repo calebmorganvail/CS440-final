@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1451",
+  "pattern": "normalize an openai-compatible base url.",
+  "example": "Normalize an OpenAI-compatible base URL.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1452",
+  "pattern": "#### scenario: fresh cache is reused",
+  "example": "#### Scenario: Fresh cache is reused",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1453",
+  "pattern": "given the default configuration",
+  "example": "Given the default configuration",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1454",
+  "pattern": "- **when** an operator opens <x>",
+  "example": "- **WHEN** an operator opens `.env.example`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1455",
+  "pattern": "│ │ • session lifecycle methods │ │",
+  "example": "│  │ • Session lifecycle methods                          │   │",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1456",
+  "pattern": "# ai-enrichment",
+  "example": "# ai-enrichment",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1457",
+  "pattern": "| parameter | description |",
+  "example": "| Parameter | Description |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1458",
+  "pattern": "- fine: emerald green",
+  "example": "- Fine: emerald green",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1459",
+  "pattern": "│ ├── experience/",
+  "example": "│   ├── experience/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1460",
+  "pattern": "- <x>(https://w<n>c.github.io/aria/#aria-modal)",
+  "example": "- [`aria-modal=true`](https://w3c.github.io/aria/#aria-modal)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1461",
+  "pattern": "| v<n> control | v<n> control |",
+  "example": "| v8 control                          | v9 control           |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1462",
+  "pattern": "- **nfr-<n>**: test user factory must successfully create users <n>%+ of the time when admin client available",
+  "example": "- **NFR-001**: Test user factory MUST successfully create users 99%+ of the time when admin client available",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1463",
+  "pattern": "| library | purpose |",
+  "example": "| Library | Purpose |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1464",
+  "pattern": "<x>, <x>, and a <x>",
+  "example": "`RunnerKind`, `Context`, and a `Classify(error, Context) QueueFailureKind`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1465",
+  "pattern": "- answer tiles are large, full-width, and color-coded for easy mobile tapping.",
+  "example": "- Answer tiles are large, full-width, and color-coded for easy mobile tapping.",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1466",
+  "pattern": "source: <x> (<x>),",
+  "example": "Source: `apps/web/src/providers/daemon.ts:127-136` (`scopeHistoryToAgent`),",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1467",
+  "pattern": "<key>processtype</key>",
+  "example": "<key>ProcessType</key>",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1468",
+  "pattern": "|<n>/<n>|imul_r|r|r|<x>|<x>|",
+  "example": "|16/256|IMUL_R|R|R|`src = imm32`|`dst = dst * src`|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1469",
+  "pattern": "### implementation tradeoffs <x>",
+  "example": "### Implementation Tradeoffs     [owner: technical]",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1470",
+  "pattern": "the skill operates in three modes depending on available api keys: **reddit-only** (openai key), **x-only** (xai key), or **both** (full cross-validation). it uses automatic model selection to stay current with the latest models from both providers, with optional pinning for stability.",
+  "example": "The skill operates in three modes depending on available API keys: **reddit-only** (OpenAI key), **x-only** (xAI key), or **both** (full cross-validation). It uses automatic model selection to stay current with the latest models from both providers, with optional pinning for stability.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1471",
+  "pattern": "to access. this approach enables dynamic menu configuration without frontend",
+  "example": "to access. This approach enables dynamic menu configuration without frontend",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1472",
+  "pattern": "- cart sidebar/drawer",
+  "example": "- Cart sidebar/drawer",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1473",
+  "pattern": "| large (baseline) | available | not recommended. use **large flexible** |",
+  "example": "| Large (baseline) | Available | Not recommended. Use **large flexible** |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1474",
+  "pattern": "- **when** <x> is mounted",
+  "example": "- **When** `useCampaignContext(campaignId)` is mounted",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1475",
+  "pattern": "- voice/phone channel support",
+  "example": "- Voice/phone channel support",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1451","label":"not","reason":"project-specific docstring sentence"},
+{"id":"t1452","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1453","label":"not","reason":"scenario line with project content"},
+{"id":"t1454","label":"not","reason":"scenario line with project content"},
+{"id":"t1455","label":"not","reason":"box-drawing diagram content"},
+{"id":"t1456","label":"not","reason":"heading naming specific component"},
+{"id":"t1457","label":"template","reason":"generic table header"},
+{"id":"t1458","label":"not","reason":"project-specific content"},
+{"id":"t1459","label":"not","reason":"directory tree formatting"},
+{"id":"t1460","label":"not","reason":"mostly hidden link content"},
+{"id":"t1461","label":"not","reason":"project-specific table row"},
+{"id":"t1462","label":"not","reason":"numbered requirement item"},
+{"id":"t1463","label":"template","reason":"generic table header"},
+{"id":"t1464","label":"not","reason":"mostly hidden code content"},
+{"id":"t1465","label":"not","reason":"project-specific sentence"},
+{"id":"t1466","label":"not","reason":"project-specific source reference"},
+{"id":"t1467","label":"not","reason":"code/plist XML"},
+{"id":"t1468","label":"not","reason":"table row of project data"},
+{"id":"t1469","label":"template","reason":"generic section heading"},
+{"id":"t1470","label":"not","reason":"project-specific prose"},
+{"id":"t1471","label":"not","reason":"project-specific prose fragment"},
+{"id":"t1472","label":"not","reason":"project-specific list item"},
+{"id":"t1473","label":"not","reason":"project-specific table row"},
+{"id":"t1474","label":"not","reason":"scenario line with project content"},
+{"id":"t1475","label":"not","reason":"project-specific list item"}]

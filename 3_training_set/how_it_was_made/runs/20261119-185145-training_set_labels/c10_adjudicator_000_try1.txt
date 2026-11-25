@@ -1,0 +1,77 @@
+Label these lines:
+
+[
+ {
+  "id": "t2049",
+  "pattern": "- configuration integration",
+  "example": "- Configuration integration",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "Project-specific item",
+  "label_B": "template",
+  "reason_B": "Generic item that fits any spec"
+ },
+ {
+  "id": "t2064",
+  "pattern": "id: spec-auth-<n>",
+  "example": "id: SPEC-AUTH-001",
+  "tool": "moai",
+  "label_A": "template",
+  "reason_A": "field label with filled-in value",
+  "label_B": "not",
+  "reason_B": "specific ID value"
+ },
+ {
+  "id": "t2065",
+  "pattern": "done.",
+  "example": "Done.",
+  "tool": "docs_embedded",
+  "label_A": "not",
+  "reason_A": "ordinary word, not template structure",
+  "label_B": "template",
+  "reason_B": "generic word, fits any spec"
+ },
+ {
+  "id": "t2085",
+  "pattern": "## ui",
+  "example": "## UI",
+  "tool": "docs_embedded",
+  "label_A": "not",
+  "reason_A": "Names a specific component, UI",
+  "label_B": "template",
+  "reason_B": "generic section heading"
+ },
+ {
+  "id": "t2088",
+  "pattern": "path",
+  "example": "path",
+  "tool": "openspec",
+  "label_A": "not",
+  "reason_A": "Bare word, no template meaning",
+  "label_B": "template",
+  "reason_B": "generic label word"
+ },
+ {
+  "id": "t2104",
+  "pattern": "### <n>.<n> humanized agent event summaries (optional)",
+  "example": "### 13.6 Humanized Agent Event Summaries (Optional)",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic numbered section heading",
+  "label_B": "not",
+  "reason_B": "Specific feature heading with project content"
+ },
+ {
+  "id": "t2105",
+  "pattern": "- <x> 所有 ac 使用 when/then 格式，可独立测试",
+  "example": "- [x] 所有 AC 使用 WHEN/THEN 格式，可独立测试",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "generic checklist item about AC format",
+  "label_B": "not",
+  "reason_B": "Project-specific checklist sentence"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2049","label":"not","reason":"Specific project item 'Configuration integration', not generic structure"},{"id":"t2064","label":"not","reason":"Specific spec ID value, project-specific (SPEC-AUTH)"},{"id":"t2065","label":"template","reason":"Generic word that fits any spec"},{"id":"t2085","label":"not","reason":"Heading naming a specific component (UI), rule 7"},{"id":"t2088","label":"template","reason":"Generic label word fits any spec"},{"id":"t2104","label":"not","reason":"Specific feature heading with project content"},{"id":"t2105","label":"not","reason":"Normal sentence with project-specific checklist content"}]

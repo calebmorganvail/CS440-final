@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t801",
+  "pattern": "- do not add external dependencies.",
+  "example": "- Do not add external dependencies.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t802",
+  "pattern": "#### scenario: home adapts after a learning check-in",
+  "example": "#### Scenario: Home adapts after a learning check-in",
+  "tool": "openspec"
+ },
+ {
+  "id": "t803",
+  "pattern": "- use package-manager-native override mechanisms only when the direct owner",
+  "example": "- use package-manager-native override mechanisms only when the direct owner",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t804",
+  "pattern": "import yaml",
+  "example": "import yaml",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t805",
+  "pattern": "- visual progress indicators",
+  "example": "- Visual progress indicators",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t806",
+  "pattern": "downstream implementations should declare atlas version compatibility in",
+  "example": "Downstream implementations SHOULD declare ATLAS version compatibility in",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t807",
+  "pattern": "- **fr-<n>**: system must default <x> to the current working directory when not provided by caller input. <x>",
+  "example": "- **FR-002**: System MUST default `start` to the current working directory when not provided by caller input. [SA-002]",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t808",
+  "pattern": "locks:",
+  "example": "locks:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t809",
+  "pattern": "├─ spec.md",
+  "example": "├─ SPEC.md",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t810",
+  "pattern": "**required frontmatter fields:**",
+  "example": "**Required frontmatter fields:**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t811",
+  "pattern": "## frontend architecture",
+  "example": "## Frontend Architecture",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t812",
+  "pattern": "<p><a href=\"/url\">foo</a></p>",
+  "example": "<p><a href=\"/url\">foo</a></p>",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t813",
+  "pattern": "!<x>(./assets/alpha-slider-anatomy.jpg)",
+  "example": "![AlphaSlider Anatomy](./assets/alpha-slider-anatomy.jpg)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t814",
+  "pattern": "requirement.",
+  "example": "requirement.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t815",
+  "pattern": "#### scenario: 连接测试失败",
+  "example": "#### Scenario: 连接测试失败",
+  "tool": "openspec"
+ },
+ {
+  "id": "t816",
+  "pattern": "- **then** 应分级显示：优 (<<n>ms)、良 (<n>-<n>ms)、差 (><n>ms)",
+  "example": "- **THEN** 应分级显示：优 (<100ms)、良 (100-500ms)、差 (>500ms)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t817",
+  "pattern": "#### scenario: invalid message rejected",
+  "example": "#### Scenario: Invalid message rejected",
+  "tool": "openspec"
+ },
+ {
+  "id": "t818",
+  "pattern": "#### scenario: terminal response.completed with empty output is backfilled from streamed items",
+  "example": "#### Scenario: Terminal response.completed with empty output is backfilled from streamed items",
+  "tool": "openspec"
+ },
+ {
+  "id": "t819",
+  "pattern": "- then: vitest checks related runtime tests or affected unit test files without running unrelated unit tests when that is safe",
+  "example": "- Then: Vitest checks related runtime tests or affected unit test files without running unrelated unit tests when that is safe",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t820",
+  "pattern": "the disk organization layout is automatically determined by the scope type:",
+  "example": "The disk organization layout is automatically determined by the scope type:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t821",
+  "pattern": "## criterios de aceptación visual",
+  "example": "## Criterios de Aceptación Visual",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t822",
+  "pattern": "\"schema\": \"analytics\",",
+  "example": "\"schema\": \"analytics\",",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t823",
+  "pattern": "### input model",
+  "example": "### Input model",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t824",
+  "pattern": "diff?: string;",
+  "example": "diff?: string;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t825",
+  "pattern": "### page titles",
+  "example": "### Page titles",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t801","label":"not","reason":"project-specific constraint sentence"},{"id":"t802","label":"not","reason":"scenario title, project-specific"},{"id":"t803","label":"not","reason":"project-specific sentence"},{"id":"t804","label":"not","reason":"code"},{"id":"t805","label":"not","reason":"project-specific bullet content"},{"id":"t806","label":"not","reason":"project-specific sentence"},{"id":"t807","label":"not","reason":"ID'd requirement item"},{"id":"t808","label":"not","reason":"code/config"},{"id":"t809","label":"not","reason":"file tree formatting"},{"id":"t810","label":"template","reason":"generic label"},{"id":"t811","label":"not","reason":"heading naming specific component"},{"id":"t812","label":"not","reason":"HTML code"},{"id":"t813","label":"not","reason":"image markup, project-specific"},{"id":"t814","label":"template","reason":"generic template fragment"},{"id":"t815","label":"not","reason":"scenario title"},{"id":"t816","label":"not","reason":"scenario line with project content"},{"id":"t817","label":"not","reason":"scenario title"},{"id":"t818","label":"not","reason":"scenario title"},{"id":"t819","label":"not","reason":"scenario line with project content"},{"id":"t820","label":"not","reason":"project-specific sentence"},{"id":"t821","label":"template","reason":"generic heading: visual acceptance criteria"},{"id":"t822","label":"not","reason":"code/JSON"},{"id":"t823","label":"template","reason":"generic section heading"},{"id":"t824","label":"not","reason":"code"},{"id":"t825","label":"template","reason":"generic section heading"}]

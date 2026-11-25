@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t1951",
+  "pattern": "|-------|----------|----------|",
+  "example": "|-------|----------|----------|",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1952",
+  "pattern": "### working directory",
+  "example": "### Working Directory",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1953",
+  "pattern": "validation must fail closed when a value exceeds any limit. persisted files and create/update inputs must use the same limits so valid agent input remains valid after storage round-trips. future connector-specific limits may be stricter, but must not exceed this shared envelope for values persisted into live artifact files.",
+  "example": "Validation must fail closed when a value exceeds any limit. Persisted files and create/update inputs must use the same limits so valid agent input remains valid after storage round-trips. Future connector-specific limits may be stricter, but must not exceed this shared envelope for values persisted into live artifact files.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1954",
+  "pattern": "**eighty-first** plugin in the cohort to use variant <n>.",
+  "example": "**Eighty-first** plugin in the cohort to use variant 2.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1955",
+  "pattern": "#### scenario: path traversal prevented",
+  "example": "#### Scenario: Path traversal prevented",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1956",
+  "pattern": "equipment utilization report",
+  "example": "Equipment utilization report",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1957",
+  "pattern": "→ authentication: yes, support required",
+  "example": "→ Authentication: Yes, support required",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1958",
+  "pattern": "\" \".isspace() # true",
+  "example": "\"    \".isspace()                # True",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1959",
+  "pattern": "│ └── .env.example",
+  "example": "│   └── .env.example",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1960",
+  "pattern": "<n>. **version (<n>-bits)** - the version of littlefs at format time. the version",
+  "example": "2. **Version (32-bits)** - The version of littlefs at format time. The version",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1961",
+  "pattern": "- **product**: look up specific products by asin with variant selection support.",
+  "example": "- **Product**: Look up specific products by ASIN with variant selection support.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1962",
+  "pattern": "| shortcut | action |",
+  "example": "| Shortcut | Action |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1963",
+  "pattern": "- <x> is removed.",
+  "example": "- `@SerialName(\"is_editors_pick\") val isEditorsPick: Boolean` is removed.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1964",
+  "pattern": "- each postcard displays:",
+  "example": "- Each postcard displays:",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1965",
+  "pattern": "threshold). run #<n> picks up the **twelfth** live hit",
+  "example": "threshold). Run #327 picks up the **twelfth** live hit",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1966",
+  "pattern": "- **when** tab key is pressed",
+  "example": "- **WHEN** Tab key is pressed",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1967",
+  "pattern": "### <n>. testing",
+  "example": "### 4. Testing",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1968",
+  "pattern": "### dpll netlink command structure",
+  "example": "### DPLL netlink command structure",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1969",
+  "pattern": "maxconsecutiveerrors?: number; // default: <n>. stops agent after n consecutive errors.",
+  "example": "maxConsecutiveErrors?: number;           // Default: 10. Stops agent after N consecutive errors.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1970",
+  "pattern": "#### scenario: 进度展示",
+  "example": "#### Scenario: 进度展示",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1971",
+  "pattern": "#### scenario: empty search results",
+  "example": "#### Scenario: Empty search results",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1972",
+  "pattern": "since terminal now has a command palette, it would be amazing to reuse that ui and simply fill it with the names of a user's currently open tabs!",
+  "example": "Since Terminal now has a command palette, it would be amazing to reuse that UI and simply fill it with the names of a user's currently open tabs!",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1973",
+  "pattern": "- **main content:** fluid, padding <n>px",
+  "example": "- **Main Content:** Fluid, padding 24px",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1974",
+  "pattern": "multi-hundred-employee engineering, brand, sales, and partnerships hiring",
+  "example": "multi-hundred-employee engineering, brand, sales, and partnerships hiring",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1975",
+  "pattern": "- **and** direct <x> websocket tests or codex client websocket tests cover the changed behavior",
+  "example": "- **AND** direct `/backend-api/codex/responses` WebSocket tests or Codex client WebSocket tests cover the changed behavior",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1951","label":"not","reason":"table separator formatting"},
+{"id":"t1952","label":"template","reason":"generic section heading"},
+{"id":"t1953","label":"not","reason":"project-specific sentences"},
+{"id":"t1954","label":"not","reason":"project's own content"},
+{"id":"t1955","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1956","label":"not","reason":"project-specific title"},
+{"id":"t1957","label":"not","reason":"project-specific content"},
+{"id":"t1958","label":"not","reason":"code"},
+{"id":"t1959","label":"not","reason":"file tree formatting"},
+{"id":"t1960","label":"not","reason":"project-specific field description"},
+{"id":"t1961","label":"not","reason":"project-specific description"},
+{"id":"t1962","label":"template","reason":"generic table header"},
+{"id":"t1963","label":"not","reason":"mostly hidden project content"},
+{"id":"t1964","label":"not","reason":"project-specific sentence"},
+{"id":"t1965","label":"not","reason":"project-specific content"},
+{"id":"t1966","label":"not","reason":"scenario line, project content"},
+{"id":"t1967","label":"template","reason":"generic numbered heading"},
+{"id":"t1968","label":"not","reason":"heading naming specific technology"},
+{"id":"t1969","label":"not","reason":"code"},
+{"id":"t1970","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1971","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1972","label":"not","reason":"project-specific sentence"},
+{"id":"t1973","label":"not","reason":"project-specific design value"},
+{"id":"t1974","label":"not","reason":"project's own content"},
+{"id":"t1975","label":"not","reason":"scenario line, project content"}
+]

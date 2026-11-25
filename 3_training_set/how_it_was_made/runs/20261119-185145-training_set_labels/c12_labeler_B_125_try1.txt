@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t2526",
+  "pattern": "$ mv *.sh ~/tmp",
+  "example": "$ mv *.sh ~/tmp",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2527",
+  "pattern": "#### scenario: push to main triggers ci",
+  "example": "#### Scenario: Push to main triggers CI",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2528",
+  "pattern": "- <x>: url of qdrant instance.",
+  "example": "-   `QDRANT_URL`: URL of Qdrant instance.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2529",
+  "pattern": "| risk | severity | likelihood | mitigation |",
+  "example": "| Risk | Severity | Likelihood | Mitigation |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2530",
+  "pattern": "应用层与 service worker 之间 shall 使用 postmessage-duplex 库建立双工通信通道。",
+  "example": "应用层与 Service Worker 之间 SHALL 使用 postmessage-duplex 库建立双工通信通道。",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2531",
+  "pattern": "if file write fails then let the error bubble up naturally with file path.",
+  "example": "IF file write fails THEN let the error bubble up naturally with file path.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2532",
+  "pattern": "└── readme.md # usage documentation",
+  "example": "└── README.md                       # Usage documentation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2533",
+  "pattern": "<n>. **confirm completion (user, on-chain tx):**",
+  "example": "4.  **Confirm completion (User, on-chain tx):**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2534",
+  "pattern": "fields: <x>, <x>, <x>, <x>, <x>,",
+  "example": "Fields: `repo`, `pr_number`, `title`, `body`, `base_commit`,",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2535",
+  "pattern": "* **memory hash cache**: avoids loading the full sqlite index on each debounce tick (~<n>ms savings)",
+  "example": "* **Memory hash cache**: avoids loading the full SQLite index on each debounce tick (~57ms savings)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2536",
+  "pattern": "| <x> | timestamp | when the customer submitted the order. |",
+  "example": "| `placed_at`   | TIMESTAMP | When the customer submitted the order.   |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2537",
+  "pattern": "- the authenticated rest api at <x> (candidate creation, vacancy",
+  "example": "- The authenticated REST API at `api.flatchr.io` (candidate creation, vacancy",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2538",
+  "pattern": "- **then** the store layer shall update the transaction record with the proof data and set state to include proof availability",
+  "example": "- **THEN** the store layer SHALL update the transaction record with the proof data and set state to include proof availability",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2539",
+  "pattern": "| <n> (blue) | <n> | <n> |",
+  "example": "| 1 (Blue) | 34 | 44 |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2540",
+  "pattern": "\"from\": {",
+  "example": "\"from\": {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2541",
+  "pattern": "pool_amount: u<n> - total pool amount after addition.",
+  "example": "pool_amount: u128 - total pool amount after addition.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2542",
+  "pattern": "- tailwindcss for styling",
+  "example": "- TailwindCSS for styling",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2543",
+  "pattern": "### <n>.<n> validator conformance checklist",
+  "example": "### 13.3 Validator Conformance Checklist",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2544",
+  "pattern": "blackbaud's sky api uses **oauth <n>.<n> authorization code flow** for authentication. this is the only supported flow for sky api and requires a server-side component to store the client secret securely.",
+  "example": "Blackbaud's SKY API uses **OAuth 2.0 Authorization Code Flow** for authentication. This is the only supported flow for SKY API and requires a server-side component to store the client secret securely.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2545",
+  "pattern": "\"evidence\": <x>,",
+  "example": "\"evidence\": [],",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2546",
+  "pattern": "### dict·update",
+  "example": "### dict·update",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2547",
+  "pattern": "as <x> *inside* the commonmark paragraph. (because",
+  "example": "as [raw HTML] *inside* the CommonMark paragraph.  (Because",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2548",
+  "pattern": ".skill(codeexec::new())",
+  "example": ".skill(CodeExec::new())",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2549",
+  "pattern": "| <x> | <x>, <x>, <x> | distillation output access |",
+  "example": "| `distills.ts` | `/v1/distills/list`, `/v1/distills/:id`, `/v1/distills/:id/stream` | Distillation output access |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2550",
+  "pattern": "- contact form",
+  "example": "- Contact form",
+  "tool": "caffeine"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2526","label":"not","reason":"shell command code"},{"id":"t2527","label":"not","reason":"scenario title specific to project"},{"id":"t2528","label":"not","reason":"specific config variable description"},{"id":"t2529","label":"template","reason":"generic risk table header"},{"id":"t2530","label":"not","reason":"project-specific requirement sentence"},{"id":"t2531","label":"not","reason":"project-specific requirement sentence"},{"id":"t2532","label":"not","reason":"file tree formatting with project content"},{"id":"t2533","label":"not","reason":"project-specific numbered step"},{"id":"t2534","label":"not","reason":"mostly hidden fields, project content"},{"id":"t2535","label":"not","reason":"project-specific technical content"},{"id":"t2536","label":"not","reason":"table row for specific column"},{"id":"t2537","label":"not","reason":"project-specific sentence"},{"id":"t2538","label":"not","reason":"scenario line with project content"},{"id":"t2539","label":"not","reason":"data table row"},{"id":"t2540","label":"not","reason":"code/JSON"},{"id":"t2541","label":"not","reason":"project-specific field description"},{"id":"t2542","label":"not","reason":"names specific technology"},{"id":"t2543","label":"template","reason":"generic conformance checklist heading"},{"id":"t2544","label":"not","reason":"project-specific sentence about SKY API"},{"id":"t2545","label":"not","reason":"JSON code"},{"id":"t2546","label":"not","reason":"specific API heading"},{"id":"t2547","label":"not","reason":"prose fragment from project content"},{"id":"t2548","label":"not","reason":"code"},{"id":"t2549","label":"not","reason":"table row with specific endpoints"},{"id":"t2550","label":"not","reason":"project-specific feature item"}]

@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t2051",
+  "pattern": "check).",
+  "example": "check).",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2052",
+  "pattern": "#### difference",
+  "example": "#### Difference",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2053",
+  "pattern": "- name: customer_id",
+  "example": "- name: customer_id",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2054",
+  "pattern": "- **when** an authenticated user visits <x>",
+  "example": "- **WHEN** an authenticated user visits `/`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2055",
+  "pattern": "**nice to have:**",
+  "example": "**Nice to Have:**",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2056",
+  "pattern": "\"lasterror\": null,",
+  "example": "\"lastError\": null,",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2057",
+  "pattern": ".set('authorization', <x>)",
+  "example": ".set('Authorization', `Bearer ${validToken}`)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2058",
+  "pattern": "requiring modifications to the audit framework itself.",
+  "example": "requiring modifications to the audit framework itself.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2059",
+  "pattern": "- **when** loading decks fails",
+  "example": "- **WHEN** loading decks fails",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2060",
+  "pattern": "\"components\": \"@/components\",",
+  "example": "\"components\": \"@/components\",",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2061",
+  "pattern": "schema: 'public',",
+  "example": "schema: 'public',",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2062",
+  "pattern": "- **when** the user submits a music generation request",
+  "example": "- **WHEN** the user submits a music generation request",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2063",
+  "pattern": "#### scenario: verification commands present",
+  "example": "#### Scenario: Verification commands present",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2064",
+  "pattern": "id: spec-auth-<n>",
+  "example": "id: SPEC-AUTH-001",
+  "tool": "moai"
+ },
+ {
+  "id": "t2065",
+  "pattern": "done.",
+  "example": "Done.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2066",
+  "pattern": "border: <n>px #e<n>c<n>a",
+  "example": "Border: 1px #E05C3A",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2067",
+  "pattern": "- generated: <n>-<n>-<n>",
+  "example": "- Generated: 2026-05-23",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2068",
+  "pattern": "- **then** el sistema muestra una bienvenida orientada a configuracion y supervision",
+  "example": "- **THEN** el sistema muestra una bienvenida orientada a configuracion y supervision",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2069",
+  "pattern": "workflow: str # e.g., \"research_workflow\"",
+  "example": "workflow: str                # e.g., \"research_workflow\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2070",
+  "pattern": "│ └── dockerfile",
+  "example": "│   └── Dockerfile",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2071",
+  "pattern": "- **when** <x> is <n> or <n>",
+  "example": "- **WHEN** `Life` is 0 or 1",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2072",
+  "pattern": "- **when** <x> is removed or has its execute bit cleared, and <x> runs",
+  "example": "- **WHEN** `scripts/detect.sh` is removed or has its execute bit cleared, and `/claudboard-workflow` runs",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2073",
+  "pattern": "- tailwind css v<n>",
+  "example": "- Tailwind CSS v4",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2074",
+  "pattern": "- **when** <x> has entries",
+  "example": "- **WHEN** `policy.Filesystem.WritePaths` has entries",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2075",
+  "pattern": "base.",
+  "example": "base.",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2051","label":"not","reason":"sentence fragment, project content"},{"id":"t2052","label":"template","reason":"generic heading"},{"id":"t2053","label":"not","reason":"project-specific field name"},{"id":"t2054","label":"not","reason":"scenario line with project content"},{"id":"t2055","label":"template","reason":"generic label"},{"id":"t2056","label":"not","reason":"code/JSON"},{"id":"t2057","label":"not","reason":"code"},{"id":"t2058","label":"not","reason":"project-specific sentence fragment"},{"id":"t2059","label":"not","reason":"scenario line with project content"},{"id":"t2060","label":"not","reason":"JSON config code"},{"id":"t2061","label":"not","reason":"code"},{"id":"t2062","label":"not","reason":"scenario line with project content"},{"id":"t2063","label":"not","reason":"scenario title, project-specific"},{"id":"t2064","label":"not","reason":"specific ID value"},{"id":"t2065","label":"template","reason":"generic word, fits any spec"},{"id":"t2066","label":"not","reason":"project-specific style value"},{"id":"t2067","label":"template","reason":"field label with filled-in value"},{"id":"t2068","label":"not","reason":"scenario line with project content"},{"id":"t2069","label":"not","reason":"code"},{"id":"t2070","label":"not","reason":"tree formatting/file listing"},{"id":"t2071","label":"not","reason":"scenario line with project content"},{"id":"t2072","label":"not","reason":"scenario line with project content"},{"id":"t2073","label":"not","reason":"names specific technology"},{"id":"t2074","label":"not","reason":"scenario line with project content"},{"id":"t2075","label":"not","reason":"sentence fragment, project content"}]

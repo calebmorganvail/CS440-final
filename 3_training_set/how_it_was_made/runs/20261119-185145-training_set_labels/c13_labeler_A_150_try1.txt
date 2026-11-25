@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2751",
+  "pattern": "- **then** the function returns only the successfully parsed json lines, silently skipping markdown headers and blank lines",
+  "example": "- **THEN** the function returns only the successfully parsed JSON lines, silently skipping markdown headers and blank lines",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2752",
+  "pattern": "- **nfr-<n>**: mobile drawer must use full viewport width",
+  "example": "- **NFR-009**: Mobile drawer MUST use full viewport width",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2753",
+  "pattern": "│ └── util/",
+  "example": "│   └── util/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2754",
+  "pattern": "sessionid string",
+  "example": "SessionID   string",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2755",
+  "pattern": "- attributes: post slug, score, metrics breakdown, suggestions list",
+  "example": "- Attributes: post slug, score, metrics breakdown, suggestions list",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2756",
+  "pattern": "### requirement: learning rate scheduling",
+  "example": "### Requirement: Learning Rate Scheduling",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2757",
+  "pattern": "- apigroups: <x>",
+  "example": "- apiGroups: [\"\"]",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2758",
+  "pattern": "- <x> property",
+  "example": "- `LivePhotoVideoIndex` property",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2759",
+  "pattern": "<n>. for each unclear aspect:",
+  "example": "3. For each unclear aspect:",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2760",
+  "pattern": "- connection pooling",
+  "example": "- Connection pooling",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2761",
+  "pattern": "implemented.",
+  "example": "implemented.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2762",
+  "pattern": "updated_at datetime not null default current_timestamp",
+  "example": "updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2763",
+  "pattern": "- **when** the user manually inserts that result onto the canvas",
+  "example": "- **WHEN** the user manually inserts that result onto the canvas",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2764",
+  "pattern": "<n>음절: 은, 는, 이, 가, 을, 를, 에, 의, 와, 과, 도, 로, 서, 만",
+  "example": "1음절: 은, 는, 이, 가, 을, 를, 에, 의, 와, 과, 도, 로, 서, 만",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2765",
+  "pattern": "## <n>. proposed project structure",
+  "example": "## 12. Proposed Project Structure",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2766",
+  "pattern": "- jwt",
+  "example": "- JWT",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2767",
+  "pattern": "|'--- most recent c",
+  "example": "|'--- most recent C",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2768",
+  "pattern": "│ metadata: │",
+  "example": "│  Metadata:                                                      │",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2769",
+  "pattern": "<n>. <x> (typed getters)",
+  "example": "2. `Configuration Layer` (typed getters)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2770",
+  "pattern": "df = pl.read_parquet('comments.parquet')",
+  "example": "df = pl.read_parquet('comments.parquet')",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2771",
+  "pattern": "- custom webhook url endpoint",
+  "example": "- Custom webhook URL endpoint",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2772",
+  "pattern": "────────────────────────",
+  "example": "────────────────────────",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2773",
+  "pattern": "- cargo tarpaulin --out xml",
+  "example": "- cargo tarpaulin --out Xml",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2774",
+  "pattern": "- <x> update changelog.md",
+  "example": "- [ ] Update CHANGELOG.md",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2775",
+  "pattern": "copies with <n> or <n> byte offset can contain up to <n> literals in their encoding.",
+  "example": "Copies with 2 or 3 byte offset can contain up to 4 literals in their encoding.",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2751","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t2752","label":"not","reason":"numbered requirement item"},
+{"id":"t2753","label":"not","reason":"directory tree formatting"},
+{"id":"t2754","label":"not","reason":"code field"},
+{"id":"t2755","label":"not","reason":"project-specific content"},
+{"id":"t2756","label":"not","reason":"requirement title"},
+{"id":"t2757","label":"not","reason":"code/config"},
+{"id":"t2758","label":"not","reason":"mostly hidden content, project-specific"},
+{"id":"t2759","label":"template","reason":"generic template instruction"},
+{"id":"t2760","label":"not","reason":"project-specific technology content"},
+{"id":"t2761","label":"template","reason":"generic template fragment"},
+{"id":"t2762","label":"not","reason":"SQL code"},
+{"id":"t2763","label":"not","reason":"scenario line with project content"},
+{"id":"t2764","label":"not","reason":"project-specific Korean content"},
+{"id":"t2765","label":"template","reason":"generic section heading"},
+{"id":"t2766","label":"not","reason":"specific technology"},
+{"id":"t2767","label":"not","reason":"diagram formatting"},
+{"id":"t2768","label":"not","reason":"diagram box formatting"},
+{"id":"t2769","label":"not","reason":"project-specific component"},
+{"id":"t2770","label":"not","reason":"code"},
+{"id":"t2771","label":"not","reason":"project-specific content"},
+{"id":"t2772","label":"not","reason":"formatting with no words"},
+{"id":"t2773","label":"not","reason":"command, project-specific"},
+{"id":"t2774","label":"not","reason":"task naming specific file"},
+{"id":"t2775","label":"not","reason":"project-specific sentence"}]

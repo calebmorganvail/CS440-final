@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t351",
+  "pattern": "\"tool\": {",
+  "example": "\"tool\": {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t352",
+  "pattern": "- preserve <x> content within articles (tables of fees, schedules)",
+  "example": "- Preserve `<table>` content within articles (tables of fees, schedules)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t353",
+  "pattern": "</li>",
+  "example": "</li>",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t354",
+  "pattern": "│ │ ├── env.py",
+  "example": "│   │   ├── env.py",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t355",
+  "pattern": "├── contributing.md",
+  "example": "├── CONTRIBUTING.md",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t356",
+  "pattern": "* **<x>**",
+  "example": "*   **`/// context: <symbol_or_file>`**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t357",
+  "pattern": "- <x> — type checking",
+  "example": "- `typeof(x)` — type checking",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t358",
+  "pattern": "| <x> endpoint | internal | already exists; used to fetch available spaces |",
+  "example": "| `GET /api/backend/kdb/spaces` endpoint | Internal | Already exists; used to fetch available spaces |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t359",
+  "pattern": "- **then** the function creates the parent directories before writing",
+  "example": "- **THEN** the function creates the parent directories before writing",
+  "tool": "openspec"
+ },
+ {
+  "id": "t360",
+  "pattern": "#### scenario: multipart forwarding ignores inbound content-type case",
+  "example": "#### Scenario: Multipart forwarding ignores inbound Content-Type case",
+  "tool": "openspec"
+ },
+ {
+  "id": "t361",
+  "pattern": "### requirement: data persistence",
+  "example": "### Requirement: Data Persistence",
+  "tool": "openspec"
+ },
+ {
+  "id": "t362",
+  "pattern": "generic concepts).",
+  "example": "generic concepts).",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t363",
+  "pattern": "### user story <n> - gestionar departamentos (priority: p<n>)",
+  "example": "### User Story 1 - Gestionar departamentos (Priority: P1)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t364",
+  "pattern": "#### adding user who blocks adder (chk<n>)",
+  "example": "#### Adding User Who Blocks Adder (CHK043)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t365",
+  "pattern": "<n>. **given** an authenticated user cancels deletion, **when** they dismiss the confirmation, **then** the task remains in their list unchanged",
+  "example": "3. **Given** an authenticated user cancels deletion, **When** they dismiss the confirmation, **Then** the task remains in their list unchanged",
+  "tool": "speckit"
+ },
+ {
+  "id": "t366",
+  "pattern": "│ └── persistencecontroller.swift",
+  "example": "│   └── PersistenceController.swift",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t367",
+  "pattern": "superblock fields:",
+  "example": "Superblock fields:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t368",
+  "pattern": "| scenario | result |",
+  "example": "| Scenario | Result |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t369",
+  "pattern": "### dashboard",
+  "example": "### Dashboard",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t370",
+  "pattern": "a restorecoordinator is implemented to do the above automatically, given a target state version.",
+  "example": "A RestoreCoordinator is implemented to do the above automatically, given a target state version.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t371",
+  "pattern": "# hexadecimal with prefix <x>",
+  "example": "# hexadecimal with prefix `0x`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t372",
+  "pattern": "#### scenario: models probe fails when no models are returned",
+  "example": "#### Scenario: Models probe fails when no models are returned",
+  "tool": "openspec"
+ },
+ {
+  "id": "t373",
+  "pattern": "- **when** the user clicks and drags on the canvas",
+  "example": "- **WHEN** the user clicks and drags on the canvas",
+  "tool": "openspec"
+ },
+ {
+  "id": "t374",
+  "pattern": "- after <n> minutes, messages cannot be deleted (maintains accountability)",
+  "example": "- After 15 minutes, messages cannot be deleted (maintains accountability)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t375",
+  "pattern": "- **fr-<n>**: 系统必须移植认证优先级处理和配置管理逻辑",
+  "example": "- **FR-010**: 系统必须移植认证优先级处理和配置管理逻辑",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t351","label":"not","reason":"JSON code line"},
+{"id":"t352","label":"not","reason":"project-specific requirement content"},
+{"id":"t353","label":"not","reason":"HTML markup"},
+{"id":"t354","label":"not","reason":"directory tree formatting with project file"},
+{"id":"t355","label":"not","reason":"directory tree listing"},
+{"id":"t356","label":"not","reason":"mostly placeholder, project content"},
+{"id":"t357","label":"not","reason":"project-specific list item"},
+{"id":"t358","label":"not","reason":"project-specific table row"},
+{"id":"t359","label":"not","reason":"scenario line, project content"},
+{"id":"t360","label":"not","reason":"scenario title, project-specific"},
+{"id":"t361","label":"not","reason":"requirement title per rule 6"},
+{"id":"t362","label":"not","reason":"sentence fragment from project prose"},
+{"id":"t363","label":"not","reason":"user story title, project-specific"},
+{"id":"t364","label":"not","reason":"checklist ID heading, project-specific"},
+{"id":"t365","label":"not","reason":"scenario sentence, project content"},
+{"id":"t366","label":"not","reason":"directory tree with project file"},
+{"id":"t367","label":"not","reason":"project-specific prose label"},
+{"id":"t368","label":"template","reason":"generic table header"},
+{"id":"t369","label":"template","reason":"generic section heading"},
+{"id":"t370","label":"not","reason":"project-specific sentence"},
+{"id":"t371","label":"not","reason":"code comment"},
+{"id":"t372","label":"not","reason":"scenario title, project-specific"},
+{"id":"t373","label":"not","reason":"scenario line, project content"},
+{"id":"t374","label":"not","reason":"project-specific rule sentence"},
+{"id":"t375","label":"not","reason":"ID'd requirement item"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t76",
+  "pattern": "- give <n>.<n>s invulnerability on resume to prevent instant death.",
+  "example": "- Give 0.5s invulnerability on resume to prevent instant death.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t77",
+  "pattern": "**notification channels:**",
+  "example": "**Notification channels:**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t78",
+  "pattern": "#### scenario: model configuration",
+  "example": "#### Scenario: Model configuration",
+  "tool": "openspec"
+ },
+ {
+  "id": "t79",
+  "pattern": "- **fr-<n>**: system must interact with agents exclusively through mcp, skills, and slash commands — never by touching cli binaries directly.",
+  "example": "- **FR-032**: System MUST interact with agents exclusively through MCP, Skills, and slash commands — never by touching CLI binaries directly.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t80",
+  "pattern": "- please use your **student id** as team name to join the kaggle competition.",
+  "example": "- Please use your **Student ID** as team name to join the Kaggle competition.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t81",
+  "pattern": "\"snapshot\": {",
+  "example": "\"snapshot\": {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t82",
+  "pattern": "</slots.root>",
+  "example": "</slots.root>",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t83",
+  "pattern": "bun-version: latest",
+  "example": "bun-version: latest",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t84",
+  "pattern": "- **when** the user activates <x>",
+  "example": "- **WHEN** the user activates `Run CV`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t85",
+  "pattern": "| metric | purpose |",
+  "example": "| Metric | Purpose |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t86",
+  "pattern": "|--------|--------|-------|",
+  "example": "|--------|--------|-------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t87",
+  "pattern": "- **then** system returns <n> status with validation errors",
+  "example": "- **THEN** system returns 400 status with validation errors",
+  "tool": "openspec"
+ },
+ {
+  "id": "t88",
+  "pattern": "<x> routes.",
+  "example": "`POST /api/resources/{resourceId}/network-profile` routes.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t89",
+  "pattern": "responsable de:",
+  "example": "Responsable de:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t90",
+  "pattern": "- then it must include:",
+  "example": "- THEN it MUST include:",
+  "tool": "openspec"
+ },
+ {
+  "id": "t91",
+  "pattern": "- **identify:** tie a user to their traits (e.g., email, name).",
+  "example": "- **Identify:** Tie a user to their traits (e.g., email, name).",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t92",
+  "pattern": "# testes",
+  "example": "# Testes",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t93",
+  "pattern": "the agent runs as a dedicated <x> system user (not root):",
+  "example": "The agent runs as a dedicated `raven` system user (not root):",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t94",
+  "pattern": "\"importance\": \"high\",",
+  "example": "\"importance\": \"high\",",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t95",
+  "pattern": "supabase auth",
+  "example": "Supabase Auth",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t96",
+  "pattern": "- **then** the tp card shows the <x> value",
+  "example": "- **THEN** the TP card shows the `nota_final` value",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t97",
+  "pattern": "- <x>, <x>, <x>, <x>,",
+  "example": "- `docs/spec.md`, `docs/contract.md`, `docs/CHANGELOG.md`, `feature.json`,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t98",
+  "pattern": "**required operations**:",
+  "example": "**Required Operations**:",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t99",
+  "pattern": "**创建日期**：<n>-<n>-<n>",
+  "example": "**创建日期**：2026-03-11",
+  "tool": "speckit"
+ },
+ {
+  "id": "t100",
+  "pattern": "| <x> | rules for evaluating damage severity and repair estimates |",
+  "example": "| `damage_assessment` | Rules for evaluating damage severity and repair estimates |",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t76","label":"not","reason":"project-specific sentence"},
+{"id":"t77","label":"template","reason":"generic field label"},
+{"id":"t78","label":"not","reason":"scenario title, project-specific"},
+{"id":"t79","label":"not","reason":"numbered requirement item"},
+{"id":"t80","label":"not","reason":"project-specific sentence"},
+{"id":"t81","label":"not","reason":"code/JSON"},
+{"id":"t82","label":"not","reason":"code/markup"},
+{"id":"t83","label":"not","reason":"config code"},
+{"id":"t84","label":"not","reason":"scenario line with project content"},
+{"id":"t85","label":"template","reason":"generic table header words"},
+{"id":"t86","label":"not","reason":"formatting, no words"},
+{"id":"t87","label":"not","reason":"scenario line with project content"},
+{"id":"t88","label":"not","reason":"mostly hidden code, project-specific"},
+{"id":"t89","label":"template","reason":"generic label 'responsible for'"},
+{"id":"t90","label":"not","reason":"scenario keyword line"},
+{"id":"t91","label":"not","reason":"project-specific content"},
+{"id":"t92","label":"template","reason":"generic heading 'tests'"},
+{"id":"t93","label":"not","reason":"project-specific sentence"},
+{"id":"t94","label":"not","reason":"JSON code"},
+{"id":"t95","label":"not","reason":"names specific technology"},
+{"id":"t96","label":"not","reason":"scenario line with project content"},
+{"id":"t97","label":"not","reason":"mostly hidden placeholders"},
+{"id":"t98","label":"template","reason":"generic label"},
+{"id":"t99","label":"template","reason":"field label with filled value"},
+{"id":"t100","label":"not","reason":"project-specific table row"}]

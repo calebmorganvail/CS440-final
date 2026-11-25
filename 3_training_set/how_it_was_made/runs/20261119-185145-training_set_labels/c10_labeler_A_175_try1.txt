@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2176",
+  "pattern": "│ ┌────────────────────────────────────────────────────────────┐ │",
+  "example": "│  ┌────────────────────────────────────────────────────────────┐  │",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2177",
+  "pattern": "**event types:**",
+  "example": "**Event types:**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2178",
+  "pattern": "- **then** 系统使用生产外部配置作为实际运行配置",
+  "example": "- **THEN** 系统使用生产外部配置作为实际运行配置",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2179",
+  "pattern": "- **then** the file <x> shall exist",
+  "example": "- **THEN** the file `docs/cheatsheet/cheatsheet.typ` SHALL exist",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2180",
+  "pattern": "- atomic writes with dedup-on-read",
+  "example": "- Atomic writes with dedup-on-read",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2181",
+  "pattern": "## results",
+  "example": "## Results",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2182",
+  "pattern": "- agent does not see: oos ic value, oos sharpe, oos returns",
+  "example": "- Agent does NOT see: OOS IC value, OOS Sharpe, OOS returns",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2183",
+  "pattern": "- **when** 用户点击上传区域",
+  "example": "- **WHEN** 用户点击上传区域",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2184",
+  "pattern": "# opsx archive skill spec",
+  "example": "# OPSX Archive Skill Spec",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2185",
+  "pattern": "### technical dependencies",
+  "example": "### Technical Dependencies",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2186",
+  "pattern": "there are no required body sections. the following section headings have",
+  "example": "There are no required body sections. The following section headings have",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2187",
+  "pattern": "#### scenario: build is idempotent when pyodide files already exist",
+  "example": "#### Scenario: Build is idempotent when Pyodide files already exist",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2188",
+  "pattern": "unknown,",
+  "example": "Unknown,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2189",
+  "pattern": "### redaction",
+  "example": "### Redaction",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2190",
+  "pattern": "├── utils/",
+  "example": "├── utils/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2191",
+  "pattern": "### instagram",
+  "example": "### Instagram",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2192",
+  "pattern": "- recent expenses list (last <n> expenses)",
+  "example": "- Recent expenses list (last 5 expenses)",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2193",
+  "pattern": "- display today's moods with member avatars and names",
+  "example": "- Display today's moods with member avatars and names",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2194",
+  "pattern": "- <x> calendar embed renders responsively",
+  "example": "- [ ] Calendar embed renders responsively",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2195",
+  "pattern": "@property",
+  "example": "@property",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2196",
+  "pattern": "repr(\"x\") # '\"x\"'",
+  "example": "repr(\"x\")               # '\"x\"'",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2197",
+  "pattern": "- **when** request is received",
+  "example": "- **WHEN** request is received",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2198",
+  "pattern": "#### scenario: code splitting",
+  "example": "#### Scenario: Code splitting",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2199",
+  "pattern": "### planned features",
+  "example": "### Planned Features",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2200",
+  "pattern": "- webhook payloads include full job details (status, browser, os, build, etc.).",
+  "example": "- Webhook payloads include full job details (status, browser, OS, build, etc.).",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2176","label":"not","reason":"box-drawing formatting, no words"},
+{"id":"t2177","label":"not","reason":"project-specific label about event types"},
+{"id":"t2178","label":"not","reason":"scenario line with project content"},
+{"id":"t2179","label":"not","reason":"scenario line with project-specific file"},
+{"id":"t2180","label":"not","reason":"project-specific bullet content"},
+{"id":"t2181","label":"template","reason":"generic section heading"},
+{"id":"t2182","label":"not","reason":"project-specific content"},
+{"id":"t2183","label":"not","reason":"scenario line with project content"},
+{"id":"t2184","label":"not","reason":"title naming specific skill"},
+{"id":"t2185","label":"template","reason":"generic section heading"},
+{"id":"t2186","label":"not","reason":"normal sentence about specific format"},
+{"id":"t2187","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2188","label":"not","reason":"fragment, no template meaning"},
+{"id":"t2189","label":"not","reason":"heading for specific feature"},
+{"id":"t2190","label":"not","reason":"directory tree formatting"},
+{"id":"t2191","label":"not","reason":"heading naming a specific product"},
+{"id":"t2192","label":"not","reason":"project-specific feature bullet"},
+{"id":"t2193","label":"not","reason":"project-specific feature bullet"},
+{"id":"t2194","label":"not","reason":"project-specific checklist item"},
+{"id":"t2195","label":"not","reason":"code decorator"},
+{"id":"t2196","label":"not","reason":"code"},
+{"id":"t2197","label":"not","reason":"scenario line with project content"},
+{"id":"t2198","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2199","label":"template","reason":"generic section heading"},
+{"id":"t2200","label":"not","reason":"project-specific sentence"}]

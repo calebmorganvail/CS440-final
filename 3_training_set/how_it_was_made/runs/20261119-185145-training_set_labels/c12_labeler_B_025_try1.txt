@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2426",
+  "pattern": "create, retrieve, update, and delete offers associated with candidate applications. offers support versioning, custom fields, and approval workflows. track offer status including created, sent, accepted, rejected, and deprecated states.",
+  "example": "Create, retrieve, update, and delete offers associated with candidate applications. Offers support versioning, custom fields, and approval workflows. Track offer status including created, sent, accepted, rejected, and deprecated states.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2427",
+  "pattern": "### what does not exist",
+  "example": "### What Does NOT Exist",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2428",
+  "pattern": "type: str",
+  "example": "type: str",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2429",
+  "pattern": "- **then** init shall generate files at alternate effective scope",
+  "example": "- **THEN** init SHALL generate files at alternate effective scope",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2430",
+  "pattern": "rollups that need to execute a block but don’t need the other",
+  "example": "Rollups that need to execute a block but don’t need the other",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2431",
+  "pattern": "- **then** the command returns no matches",
+  "example": "- **THEN** the command returns no matches",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2432",
+  "pattern": "### board controls (available everywhere)",
+  "example": "### Board Controls (Available Everywhere)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2433",
+  "pattern": "\"evidence\": {",
+  "example": "\"evidence\": {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2434",
+  "pattern": "the init command shall show detected tools and ask for confirmation.",
+  "example": "The init command SHALL show detected tools and ask for confirmation.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2435",
+  "pattern": "**calendar event** (analytics):",
+  "example": "**Calendar Event** (analytics):",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2436",
+  "pattern": "cancellabel: 'cancel',",
+  "example": "cancelLabel: 'Cancel',",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2437",
+  "pattern": "| <x> | generates and updates <x> from analysis results |",
+  "example": "| `update_changelog.bal` | Generates and updates `CHANGELOG.md` from analysis results |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2438",
+  "pattern": "┌────────────▼──────────────────────────────────────────────────┐",
+  "example": "┌────────────▼──────────────────────────────────────────────────┐",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2439",
+  "pattern": "| operation | target | notes |",
+  "example": "| Operation | Target | Notes |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2440",
+  "pattern": "### color palettes",
+  "example": "### Color Palettes",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2441",
+  "pattern": "tabs:",
+  "example": "Tabs:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2442",
+  "pattern": "type:",
+  "example": "type:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2443",
+  "pattern": "### requirement: mobile layout",
+  "example": "### Requirement: Mobile Layout",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2444",
+  "pattern": "const domain = <n>x<n>;",
+  "example": "const DOMAIN = 0x0000;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2445",
+  "pattern": "- **instance type**: aws g<n>.<n>xlarge (a<n>g gpu, <n>gb vram) or g<n>e.xlarge.",
+  "example": "- **Instance Type**: AWS g5.2xlarge (A10G GPU, 24GB VRAM) or g6e.xlarge.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2446",
+  "pattern": "- contact form submission storage",
+  "example": "- Contact form submission storage",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2447",
+  "pattern": "optional { ?iri rdfs:subclassof ?parent . filter(!isblank(?parent)) }",
+  "example": "OPTIONAL { ?iri rdfs:subClassOf ?parent . FILTER(!isBlank(?parent)) }",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2448",
+  "pattern": "<div classname=\"container mx-auto px-<n> py-<n>\">",
+  "example": "<div className=\"container mx-auto px-4 py-8\">",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2449",
+  "pattern": "- <x> no implementation details (languages, frameworks, apis)",
+  "example": "- [x] No implementation details (languages, frameworks, APIs)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2450",
+  "pattern": "## styling guidelines",
+  "example": "## Styling Guidelines",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2426","label":"not","reason":"project-specific description of offers feature"},
+{"id":"t2427","label":"template","reason":"generic section heading"},
+{"id":"t2428","label":"not","reason":"code/schema line"},
+{"id":"t2429","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t2430","label":"not","reason":"project prose fragment"},
+{"id":"t2431","label":"not","reason":"scenario line with project content"},
+{"id":"t2432","label":"not","reason":"project-specific heading"},
+{"id":"t2433","label":"not","reason":"code/JSON"},
+{"id":"t2434","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t2435","label":"not","reason":"project-specific entity label"},
+{"id":"t2436","label":"not","reason":"code"},
+{"id":"t2437","label":"not","reason":"project-specific table row"},
+{"id":"t2438","label":"not","reason":"diagram formatting characters"},
+{"id":"t2439","label":"not","reason":"table header specific to project content"},
+{"id":"t2440","label":"not","reason":"project-specific design heading"},
+{"id":"t2441","label":"not","reason":"project-specific label"},
+{"id":"t2442","label":"not","reason":"code/schema key"},
+{"id":"t2443","label":"not","reason":"requirement title is project content"},
+{"id":"t2444","label":"not","reason":"code"},
+{"id":"t2445","label":"not","reason":"project-specific technology detail"},
+{"id":"t2446","label":"not","reason":"project-specific feature item"},
+{"id":"t2447","label":"not","reason":"code (SPARQL query)"},
+{"id":"t2448","label":"not","reason":"code (JSX)"},
+{"id":"t2449","label":"template","reason":"generic spec checklist item"},
+{"id":"t2450","label":"template","reason":"generic section heading"}]

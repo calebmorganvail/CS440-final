@@ -14,3 +14,5 @@
 - `example`: a real original line
 - `repos`: how many repos the pattern appears in
 - `label`: `template` or `not`, given by the agents
+
+How this data was made (code, intermediate files, agent logs): [how_it_was_made/](how_it_was_made/)

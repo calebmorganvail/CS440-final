@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t2126",
+  "pattern": "const <x> = usestate(<n>);",
+  "example": "const [count, setCount] = useState(0);",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2127",
+  "pattern": "last_reported_input_tokens: <n>,",
+  "example": "last_reported_input_tokens: 0,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2128",
+  "pattern": "### logout",
+  "example": "### Logout",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2129",
+  "pattern": "- **fr-<n>**: system must persist active filters and search queries in url parameters for shareable links",
+  "example": "- **FR-044**: System MUST persist active filters and search queries in URL parameters for shareable links",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2130",
+  "pattern": "- try again on next tick.",
+  "example": "- Try again on next tick.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2131",
+  "pattern": "#### scenario: avatar display",
+  "example": "#### Scenario: Avatar display",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2132",
+  "pattern": "count",
+  "example": "count",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2133",
+  "pattern": "// note: since deduplication is done locally, different replicas may end up",
+  "example": "// NOTE: since deduplication is done locally, different replicas may end up",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2134",
+  "pattern": "(s/explain ::email \"not-an-email\")",
+  "example": "(s/explain ::email \"not-an-email\")",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2135",
+  "pattern": "<a id='string·index'></a>",
+  "example": "<a id='string·index'></a>",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2136",
+  "pattern": "<n>. a valid <x>",
+  "example": "1. a valid `profileId`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2137",
+  "pattern": "- default title = \"untitled note\" if missing",
+  "example": "- Default title = \"Untitled note\" if missing",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2138",
+  "pattern": "\"penny\": <n>,",
+  "example": "\"penny\": 1,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2139",
+  "pattern": "- viewing payment table or admin controls",
+  "example": "- Viewing payment table or admin controls",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2140",
+  "pattern": "### requirement: 插件 catalog 不得持有 runtime 或 integration 反向回调",
+  "example": "### Requirement: 插件 catalog 不得持有 runtime 或 integration 反向回调",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2141",
+  "pattern": "### requirement: configuration validation",
+  "example": "### Requirement: Configuration Validation",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2142",
+  "pattern": "totalamount: invoice.total",
+  "example": "totalAmount: invoice.total",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2143",
+  "pattern": "- **and** 除非设计或任务记录说明性能、资源或 wire 稳定性依据，否则不得通过治理验证",
+  "example": "- **AND** 除非设计或任务记录说明性能、资源或 wire 稳定性依据，否则不得通过治理验证",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2144",
+  "pattern": "# default configuration",
+  "example": "# Default configuration",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2145",
+  "pattern": "- llm provider",
+  "example": "- LLM provider",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2146",
+  "pattern": "value has a specific attribute, or <x> to enumerate all its",
+  "example": "value has a specific attribute, or `dir(x)` to enumerate all its",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2147",
+  "pattern": "### <n>.<n> token",
+  "example": "### 10.2 Token",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2148",
+  "pattern": "backend の auth context、refresh token family、session validation、logout/revoke、cookie command、token primitive、webauthn verification、account eligibility、operator eligibility、authorization は business concept ごとの package/type/use case として所有されなければならない（shall）。product api binary と admin api binary の hosted service boundary は binary entrypoint、runtime composition、http route adapter、generated binding package で表現されなければならない（must）。http route adapter は service artifact dto を concept-based application input へ変換し、account/operator の差分は explicit account subject payload または operator subject payload と service metadata で渡さなければならない（must）。shared refresh/session use case は product/admin で同じ concept implementation を使い、explicit subject payload が account eligibility または operator eligibility の domain decision を選択できなければならない（must）。root legacy auth dto、duplicated token service、surface package に固定された auth lifecycle use case は canonical auth lifecycle と neutral session/token primitive へ統合されなければならない（must）。",
+  "example": "Backend の auth context、refresh token family、session validation、logout/revoke、Cookie command、token primitive、WebAuthn verification、account eligibility、operator eligibility、authorization は business concept ごとの package/type/use case として所有されなければならない（SHALL）。Product API binary と Admin API binary の hosted service boundary は binary entrypoint、runtime composition、HTTP route adapter、generated binding package で表現されなければならない（MUST）。HTTP route adapter は service artifact DTO を concept-based application input へ変換し、account/operator の差分は explicit account subject payload または operator subject payload と service metadata で渡さなければならない（MUST）。Shared refresh/session use case は Product/Admin で同じ concept implementation を使い、explicit subject payload が account eligibility または operator eligibility の domain decision を選択できなければならない（MUST）。Root legacy auth DTO、duplicated token service、surface package に固定された auth lifecycle use case は canonical auth lifecycle と neutral session/token primitive へ統合されなければならない（MUST）。",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2149",
+  "pattern": "│ ├── soul.md",
+  "example": "│   ├── SOUL.md",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2150",
+  "pattern": "## rules and invariants",
+  "example": "## Rules and Invariants",
+  "tool": "kitty_specs"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2126","label":"not","reason":"code"},{"id":"t2127","label":"not","reason":"code"},{"id":"t2128","label":"not","reason":"specific feature heading"},{"id":"t2129","label":"not","reason":"numbered requirement with project content"},{"id":"t2130","label":"not","reason":"project-specific sentence"},{"id":"t2131","label":"not","reason":"scenario title, project-specific"},{"id":"t2132","label":"not","reason":"single project word"},{"id":"t2133","label":"not","reason":"code comment"},{"id":"t2134","label":"not","reason":"code"},{"id":"t2135","label":"not","reason":"HTML markup"},{"id":"t2136","label":"not","reason":"project-specific list item"},{"id":"t2137","label":"not","reason":"project-specific content"},{"id":"t2138","label":"not","reason":"code/data"},{"id":"t2139","label":"not","reason":"project-specific content"},{"id":"t2140","label":"not","reason":"requirement title, project-specific"},{"id":"t2141","label":"not","reason":"requirement title"},{"id":"t2142","label":"not","reason":"code"},{"id":"t2143","label":"not","reason":"scenario line with project content"},{"id":"t2144","label":"not","reason":"config comment, project-specific"},{"id":"t2145","label":"not","reason":"project-specific item"},{"id":"t2146","label":"not","reason":"prose or code documentation"},{"id":"t2147","label":"not","reason":"numbered heading naming specific component"},{"id":"t2148","label":"not","reason":"project-specific requirement sentence"},{"id":"t2149","label":"not","reason":"file tree formatting"},{"id":"t2150","label":"template","reason":"generic section heading"}]

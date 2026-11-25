@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2851",
+  "pattern": "- **and** it does not silently suppress the drift context",
+  "example": "- **AND** it does not silently suppress the drift context",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2852",
+  "pattern": "- **spacing**:",
+  "example": "- **Spacing**:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2853",
+  "pattern": "<n>. **가독성 고려**",
+  "example": "3. **가독성 고려**",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t2854",
+  "pattern": "- **and** 若所选 agent 包含<x>状态，命令必须再次询问是否使用<x>重建",
+  "example": "- **AND** 若所选 Agent 包含`mismatch`状态，命令必须再次询问是否使用`FORCE=1`重建",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2855",
+  "pattern": "struct.",
+  "example": "struct.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2856",
+  "pattern": "non-binding ideas:",
+  "example": "Non-binding ideas:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2857",
+  "pattern": "|---------|-------|--------|--------|",
+  "example": "|---------|-------|--------|--------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2858",
+  "pattern": ".python",
+  "example": ".Python",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2859",
+  "pattern": "# ✅ 正确 - 保持原有顺序",
+  "example": "# ✅ 正确 - 保持原有顺序",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2860",
+  "pattern": "### error management",
+  "example": "### Error Management",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2861",
+  "pattern": "- **then** the system shall not pause execution to ask \"proceed?\", \"confirm?\", or any equivalent interactive question, and shall begin per-service analysis on the next step",
+  "example": "- **THEN** the system SHALL NOT pause execution to ask \"Proceed?\", \"Confirm?\", or any equivalent interactive question, and SHALL begin per-service analysis on the next step",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2862",
+  "pattern": "* webhook integration",
+  "example": "* Webhook integration",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2863",
+  "pattern": "continue",
+  "example": "continue",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2864",
+  "pattern": "# expected: \"running\"",
+  "example": "# Expected: \"Running\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2865",
+  "pattern": "### <n>.<n> system components",
+  "example": "### 2.1 System Components",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2866",
+  "pattern": "{...props}",
+  "example": "{...props}",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2867",
+  "pattern": "| <x> | int | <n> | items per page (max <n>) |",
+  "example": "| `limit` | int | 10 | Items per page (max 50) |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2868",
+  "pattern": "- **when** the user runs a supported command with <x>",
+  "example": "- **WHEN** the user runs a supported command with `--store team-context`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2869",
+  "pattern": "from <x>.",
+  "example": "from `GET /terminals/{terminal_id}/output?mode=full`.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2870",
+  "pattern": "|---------|-----|--------|",
+  "example": "|---------|-----|--------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2871",
+  "pattern": "# feature specification: <x>",
+  "example": "# Feature Specification: [FEATURE NAME]",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2872",
+  "pattern": "- **when** existen usuarios con <x> nulo o anterior a hace <n> horas",
+  "example": "- **WHEN** existen usuarios con `last_seen_at` nulo o anterior a hace 24 horas",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2873",
+  "pattern": "| slot | use for |",
+  "example": "| Slot | Use for                                                                                                                                  |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2874",
+  "pattern": "| | | crc | /",
+  "example": "| |                   |        CRC        |  /",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2875",
+  "pattern": "## <n>. alternative flows",
+  "example": "## 5. Alternative Flows",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2851","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t2852","label":"template","reason":"generic field label"},
+{"id":"t2853","label":"not","reason":"project-specific list item content"},
+{"id":"t2854","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t2855","label":"not","reason":"fragment of project prose"},
+{"id":"t2856","label":"template","reason":"generic label"},
+{"id":"t2857","label":"not","reason":"table formatting only"},
+{"id":"t2858","label":"not","reason":"gitignore/code fragment"},
+{"id":"t2859","label":"not","reason":"code comment, project-specific"},
+{"id":"t2860","label":"template","reason":"generic section heading"},
+{"id":"t2861","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t2862","label":"not","reason":"project-specific list item"},
+{"id":"t2863","label":"not","reason":"single word, not meaningful structure"},
+{"id":"t2864","label":"not","reason":"code comment with specific value"},
+{"id":"t2865","label":"template","reason":"generic numbered section heading"},
+{"id":"t2866","label":"not","reason":"code"},
+{"id":"t2867","label":"not","reason":"project-specific table row"},
+{"id":"t2868","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t2869","label":"not","reason":"project-specific sentence fragment"},
+{"id":"t2870","label":"not","reason":"table formatting only"},
+{"id":"t2871","label":"template","reason":"speckit template title"},
+{"id":"t2872","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t2873","label":"not","reason":"project-specific table header"},
+{"id":"t2874","label":"not","reason":"ASCII diagram formatting"},
+{"id":"t2875","label":"template","reason":"generic numbered section heading"}]

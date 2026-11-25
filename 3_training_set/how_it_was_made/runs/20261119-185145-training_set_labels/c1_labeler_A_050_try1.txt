@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t251",
+  "pattern": "#### scenario: coverage table",
+  "example": "#### Scenario: Coverage table",
+  "tool": "openspec"
+ },
+ {
+  "id": "t252",
+  "pattern": "<n>. **given** a plane.so issue with labels \"agileplus\", \"p<n>\", \"backend\", **when** synced to agileplus, **then** labels are mapped to agileplus metadata (priority, tags)",
+  "example": "5. **Given** a Plane.so issue with labels \"agileplus\", \"P1\", \"backend\", **When** synced to AgilePlus, **Then** labels are mapped to AgilePlus metadata (priority, tags)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t253",
+  "pattern": "- negative differences (future) → \"in <n> hours\"",
+  "example": "- Negative differences (future) → \"in 3 hours\"",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t254",
+  "pattern": "\"colormeta\": {",
+  "example": "\"colorMeta\": {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t255",
+  "pattern": "be deleted.",
+  "example": "be deleted.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t256",
+  "pattern": "- **且** 技能在确认前不运行 <x>、<x>、<x>、<x>、<x> 或 <x>",
+  "example": "- **且** 技能在确认前不运行 `make stop`、`make db.init`、`make db.mock`、`setup-audit-env.sh`、`prepare-builtin-plugins.sh` 或 `stress-fixture.sh`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t257",
+  "pattern": "#### scenario: unsupported type",
+  "example": "#### Scenario: Unsupported type",
+  "tool": "openspec"
+ },
+ {
+  "id": "t258",
+  "pattern": "#### scenario: challenge loads with complete testcases",
+  "example": "#### Scenario: Challenge loads with complete testcases",
+  "tool": "openspec"
+ },
+ {
+  "id": "t259",
+  "pattern": "max_attempts: <n>",
+  "example": "max_attempts: 3",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t260",
+  "pattern": "- one-click citation insertion",
+  "example": "- One-click citation insertion",
+  "tool": "speckit"
+ },
+ {
+  "id": "t261",
+  "pattern": "### requirement: schema migration for dual content types",
+  "example": "### Requirement: Schema Migration for Dual Content Types",
+  "tool": "openspec"
+ },
+ {
+  "id": "t262",
+  "pattern": "# picker软件应用市场后端支付系统",
+  "example": "# Picker软件应用市场后端支付系统",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t263",
+  "pattern": "- **fr-<n>**: system must require users to verify their email via activation link before accessing their scrapboard",
+  "example": "- **FR-004**: System MUST require users to verify their email via activation link before accessing their scrapboard",
+  "tool": "speckit"
+ },
+ {
+  "id": "t264",
+  "pattern": "- ✅ **layers tab improvements**",
+  "example": "- ✅ **Layers Tab Improvements**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t265",
+  "pattern": "### nfr-<n>: scalability",
+  "example": "### NFR-3: Scalability",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t266",
+  "pattern": "phone varchar(<n>),",
+  "example": "phone VARCHAR(20),",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t267",
+  "pattern": "const islastitem = item.key === buttonitems.length - <n>;",
+  "example": "const isLastItem = item.key === buttonItems.length - 1;",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t268",
+  "pattern": "│ │ └────────────┘ └────────────┘ └──────────────────────┘ │ │",
+  "example": "│  │  └────────────┘  └────────────┘  └──────────────────────┘  │   │",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t269",
+  "pattern": "uvicorn<x>",
+  "example": "uvicorn[standard]",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t270",
+  "pattern": "### speed",
+  "example": "### Speed",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t271",
+  "pattern": "## debugging tests",
+  "example": "## Debugging Tests",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t272",
+  "pattern": "- what happens if parametric svg generation functions receive invalid color values or parameters?",
+  "example": "- What happens if parametric SVG generation functions receive invalid color values or parameters?",
+  "tool": "speckit"
+ },
+ {
+  "id": "t273",
+  "pattern": "- metrics events",
+  "example": "- Metrics events",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t274",
+  "pattern": "\"amenities\": <x>,",
+  "example": "\"Amenities\": [\"WiFi\", \"Breakfast\"],",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t275",
+  "pattern": "├── cache/",
+  "example": "├── cache/",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t251","label":"not","reason":"Scenario title is project-specific (rule 6)"},
+{"id":"t252","label":"not","reason":"Scenario line with project-specific content"},
+{"id":"t253","label":"not","reason":"Project-specific content bullet"},
+{"id":"t254","label":"not","reason":"Code/JSON"},
+{"id":"t255","label":"not","reason":"Sentence fragment, project content"},
+{"id":"t256","label":"not","reason":"Scenario line with project-specific commands"},
+{"id":"t257","label":"not","reason":"Scenario title (rule 6)"},
+{"id":"t258","label":"not","reason":"Scenario title (rule 6)"},
+{"id":"t259","label":"not","reason":"Config/code value"},
+{"id":"t260","label":"not","reason":"Project-specific feature bullet"},
+{"id":"t261","label":"not","reason":"Requirement title (rule 6)"},
+{"id":"t262","label":"not","reason":"Project title"},
+{"id":"t263","label":"not","reason":"ID'd requirement item"},
+{"id":"t264","label":"not","reason":"Project-specific content item"},
+{"id":"t265","label":"not","reason":"ID'd requirement title"},
+{"id":"t266","label":"not","reason":"Code/SQL"},
+{"id":"t267","label":"not","reason":"Code"},
+{"id":"t268","label":"not","reason":"Box-drawing formatting"},
+{"id":"t269","label":"not","reason":"Dependency/code line"},
+{"id":"t270","label":"template","reason":"Generic section heading"},
+{"id":"t271","label":"template","reason":"Generic section heading"},
+{"id":"t272","label":"not","reason":"Project-specific edge case sentence"},
+{"id":"t273","label":"not","reason":"Project-specific bullet"},
+{"id":"t274","label":"not","reason":"Code/JSON"},
+{"id":"t275","label":"not","reason":"Directory tree formatting"}]

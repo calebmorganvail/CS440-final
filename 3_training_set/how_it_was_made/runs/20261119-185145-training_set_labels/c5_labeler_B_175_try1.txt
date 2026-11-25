@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1176",
+  "pattern": "- **fr-<n>**: tests must verify navigation from sign-up to sign-in page",
+  "example": "- **FR-018**: Tests MUST verify navigation from sign-up to sign-in page",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1177",
+  "pattern": "**note:** paths must be absolute for apple container volume mounts to work correctly.",
+  "example": "**Note:** Paths must be absolute for Apple Container volume mounts to work correctly.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1178",
+  "pattern": "#### <n>.<n>.<n> run attempt",
+  "example": "#### 4.1.5 Run Attempt",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1179",
+  "pattern": "- **when** a developer clones the repository",
+  "example": "- **WHEN** a developer clones the repository",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1180",
+  "pattern": "- **when** the viewport width is <n>px or less",
+  "example": "- **WHEN** the viewport width is 600px or less",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1181",
+  "pattern": "### %prep",
+  "example": "### %prep",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1182",
+  "pattern": "### form controls",
+  "example": "### Form Controls",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1183",
+  "pattern": "\"model\": {",
+  "example": "\"model\": {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1184",
+  "pattern": "- **fixed message storage and retrieval ensuring messages are properly linked between sender and receiver**",
+  "example": "- **Fixed message storage and retrieval ensuring messages are properly linked between sender and receiver**",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1185",
+  "pattern": "\"updatedat\": \"<n>-<n>-<n>t<n>:<n>:<n>+<n>:<n>\"",
+  "example": "\"updatedAt\": \"2026-06-18T09:45:00+07:00\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1186",
+  "pattern": "**independent test**: can be tested by verifying that each retrieval result includes accurate metadata that correctly identifies the source document and position.",
+  "example": "**Independent Test**: Can be tested by verifying that each retrieval result includes accurate metadata that correctly identifies the source document and position.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1187",
+  "pattern": "## <n>. scope and source of truth",
+  "example": "## 1. Scope and Source of Truth",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1188",
+  "pattern": "const arr = <x>;",
+  "example": "const arr = [, , ,];",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1189",
+  "pattern": "## <n>. locking and concurrency",
+  "example": "## 17. Locking and Concurrency",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1190",
+  "pattern": "print(sq(), sq(), sq(), sq()) # \"<n> <n> <n> <n>\"",
+  "example": "print(sq(), sq(), sq(), sq()) # \"1 4 9 16\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1191",
+  "pattern": "\"trigger\": \"@andy\",",
+  "example": "\"trigger\": \"@Andy\",",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1192",
+  "pattern": "<n>. **given** any merge test failure, **when** reviewing the test output, **then** the exact files and lost customizations must be identified for debugging",
+  "example": "4. **Given** any merge test failure, **When** reviewing the test output, **Then** the exact files and lost customizations must be identified for debugging",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1193",
+  "pattern": "└──────────┬───────────┘",
+  "example": "└──────────┬───────────┘",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1194",
+  "pattern": "- analytics strategy",
+  "example": "- Analytics strategy",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1195",
+  "pattern": "<n>. **given** a message with no markdown, **when** displayed, **then** content renders unchanged",
+  "example": "5. **Given** a message with no markdown, **When** displayed, **Then** content renders unchanged",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1196",
+  "pattern": "### phase <n>: frontend integration",
+  "example": "### Phase 3: Frontend Integration",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1197",
+  "pattern": "<x> when no profile has been written yet",
+  "example": "`community_not_initialised` when no profile has been written yet",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1198",
+  "pattern": "#### scenario: sps/pps 帧处理",
+  "example": "#### Scenario: SPS/PPS 帧处理",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1199",
+  "pattern": "#### scenario: context manager support",
+  "example": "#### Scenario: Context manager support",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1200",
+  "pattern": "<n>. **given** i am in settings, **when** i click \"export data\", **then** i receive a json file with all my decrypted conversations",
+  "example": "1. **Given** I am in settings, **When** I click \"Export Data\", **Then** I receive a JSON file with all my decrypted conversations",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1176","label":"not","reason":"numbered requirement item with project content"},
+{"id":"t1177","label":"not","reason":"project-specific note sentence"},
+{"id":"t1178","label":"not","reason":"numbered heading specific to project"},
+{"id":"t1179","label":"not","reason":"scenario line with project content"},
+{"id":"t1180","label":"not","reason":"scenario line with project content"},
+{"id":"t1181","label":"not","reason":"RPM spec macro, code-like"},
+{"id":"t1182","label":"not","reason":"UI component heading, project-specific"},
+{"id":"t1183","label":"not","reason":"code/JSON"},
+{"id":"t1184","label":"not","reason":"project-specific changelog content"},
+{"id":"t1185","label":"not","reason":"JSON code"},
+{"id":"t1186","label":"not","reason":"project-specific sentence after label"},
+{"id":"t1187","label":"template","reason":"generic numbered section heading"},
+{"id":"t1188","label":"not","reason":"code"},
+{"id":"t1189","label":"not","reason":"numbered heading about specific topic"},
+{"id":"t1190","label":"not","reason":"code"},
+{"id":"t1191","label":"not","reason":"JSON code"},
+{"id":"t1192","label":"not","reason":"scenario line with project content"},
+{"id":"t1193","label":"not","reason":"box-drawing formatting"},
+{"id":"t1194","label":"not","reason":"project-specific list item"},
+{"id":"t1195","label":"not","reason":"scenario line with project content"},
+{"id":"t1196","label":"not","reason":"project-specific phase title"},
+{"id":"t1197","label":"not","reason":"project-specific sentence with code"},
+{"id":"t1198","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1199","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1200","label":"not","reason":"scenario line with project content"}]

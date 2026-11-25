@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1501",
+  "pattern": "### <n>.<n> reliability",
+  "example": "### 4.3 Reliability",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1502",
+  "pattern": "- **when** running in production",
+  "example": "- **WHEN** running in production",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1503",
+  "pattern": "next.js <n> app router",
+  "example": "Next.js 15 App Router",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1504",
+  "pattern": "- **given** the remote webdav backup already contains <x>, <x>, and <x>",
+  "example": "- **GIVEN** the remote WebDAV backup already contains `bookmarks`, `pinnedAccountIds`, and `orderedAccountIds`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1505",
+  "pattern": "│ │ ├── dockerfile",
+  "example": "│   │   ├── Dockerfile",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1506",
+  "pattern": "| <n>xde |yyyyyyyy|yyyyyyyy| n*<n> objects |",
+  "example": "|  0xde  |YYYYYYYY|YYYYYYYY|   N*2 objects   |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1507",
+  "pattern": "the system must display each user's associated role information in the user list.",
+  "example": "The system MUST display each user's associated role information in the user list.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1508",
+  "pattern": "- background tertiary: <x> (elevated elements)",
+  "example": "- Background Tertiary: `#1a1a25` (elevated elements)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1509",
+  "pattern": "- **given** <x> is run",
+  "example": "- **GIVEN** `rk context` is run",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1510",
+  "pattern": "## 目錄",
+  "example": "## 目錄",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1511",
+  "pattern": "**reason**: the deterministic substitution engine is removed. in real use the backing <x> is never curated, and the substitution *decision* always routed through the llm + a user confirmation anyway (the tool only enumerated candidates). candidate enumeration moves to llm world knowledge, which handles messy real input better than a flat rule list. see <x> d<n>/d<n>.",
+  "example": "**Reason**: The deterministic substitution engine is removed. In real use the backing `substitutions.toml` is never curated, and the substitution *decision* always routed through the LLM + a user confirmation anyway (the tool only enumerated candidates). Candidate enumeration moves to LLM world knowledge, which handles messy real input better than a flat rule list. See `design.md` D1/D2.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1512",
+  "pattern": "#### scenario: user list loading state",
+  "example": "#### Scenario: User list loading state",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1513",
+  "pattern": "### information synthesis",
+  "example": "### Information Synthesis",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1514",
+  "pattern": "- **when** the runner invokes claude for a task",
+  "example": "- **WHEN** the runner invokes Claude for a task",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1515",
+  "pattern": "- **framework:** next.js <n> app router",
+  "example": "- **Framework:** Next.js 14 App Router",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1516",
+  "pattern": "> request returns pacaso's open roles**.",
+  "example": "> request returns Pacaso's open roles**.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1517",
+  "pattern": "- <x> tests written before implementation",
+  "example": "- [ ] Tests written BEFORE implementation",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1518",
+  "pattern": "### stage <n>: skeleton",
+  "example": "### Stage 1: Skeleton",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1519",
+  "pattern": "**key properties:**",
+  "example": "**Key Properties:**",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1520",
+  "pattern": "- test containers use these pre-built images (self-contained, no volume dependencies)",
+  "example": "- Test containers use these pre-built images (self-contained, no volume dependencies)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1521",
+  "pattern": "type: {",
+  "example": "type: {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1522",
+  "pattern": "- update tasks (e.g., \"change task <n> to 'call mom tonight'\")",
+  "example": "- Update tasks (e.g., \"change task 1 to 'call mom tonight'\")",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1523",
+  "pattern": "│ helios-mcp- │ │ asset │ │ projects │",
+  "example": "│ helios-mcp-  │  │    asset     │  │   Projects   │",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1524",
+  "pattern": "- ip whitelisting",
+  "example": "- IP whitelisting",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1525",
+  "pattern": "<x>, <x>, <x> (bool), <x>,",
+  "example": "`caller_service`, `path`, `verified` (bool), `evidence`,",
+  "tool": "moai"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1501","label":"template","reason":"generic numbered section heading"},
+{"id":"t1502","label":"not","reason":"scenario line with project content"},
+{"id":"t1503","label":"not","reason":"names specific technology"},
+{"id":"t1504","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1505","label":"not","reason":"tree formatting with file name"},
+{"id":"t1506","label":"not","reason":"table formatting, project-specific"},
+{"id":"t1507","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t1508","label":"not","reason":"project-specific design value"},
+{"id":"t1509","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1510","label":"template","reason":"generic heading: table of contents"},
+{"id":"t1511","label":"not","reason":"project-specific sentence"},
+{"id":"t1512","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1513","label":"not","reason":"project-specific heading"},
+{"id":"t1514","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1515","label":"not","reason":"names specific technology"},
+{"id":"t1516","label":"not","reason":"project-specific sentence"},
+{"id":"t1517","label":"template","reason":"generic checklist item from template"},
+{"id":"t1518","label":"not","reason":"project-specific stage title"},
+{"id":"t1519","label":"template","reason":"generic label"},
+{"id":"t1520","label":"not","reason":"project-specific sentence"},
+{"id":"t1521","label":"not","reason":"code"},
+{"id":"t1522","label":"not","reason":"project-specific content"},
+{"id":"t1523","label":"not","reason":"diagram formatting with project names"},
+{"id":"t1524","label":"not","reason":"project-specific list item"},
+{"id":"t1525","label":"not","reason":"mostly placeholders, project-specific"}]

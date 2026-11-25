@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1926",
+  "pattern": "- **then** generate that tool's configuration files with openspec markers the same way as during first-time initialization",
+  "example": "- **THEN** generate that tool's configuration files with OpenSpec markers the same way as during first-time initialization",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1927",
+  "pattern": "- challenge",
+  "example": "- Challenge",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1928",
+  "pattern": "electrolyzer plants that produce low-cost green hydrogen at",
+  "example": "electrolyzer plants that produce low-cost green hydrogen at",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1929",
+  "pattern": "**input**: user description: \"create phase ii project overview specification with comprehensive requirements for full-stack web application transformation\"",
+  "example": "**Input**: User description: \"Create Phase II project overview specification with comprehensive requirements for full-stack web application transformation\"",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1930",
+  "pattern": "this section formally defines the terminology and semantics of <x>. it's organized so more fundamental concepts are introduced before those that build on them. it may be helpful to start from the bottom of the section and refer back up to concepts defined earlier.",
+  "example": "This section formally defines the terminology and semantics of `bitflags`. It's organized so more fundamental concepts are introduced before those that build on them. It may be helpful to start from the bottom of the section and refer back up to concepts defined earlier.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1931",
+  "pattern": "current location hierarchical path in highlighted gray box, separator, and",
+  "example": "current location hierarchical path in highlighted gray box, separator, and",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1932",
+  "pattern": "into the active plan file (specified by <x> or inferred from",
+  "example": "into the active plan file (specified by `--plan-file <path>` or inferred from",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1933",
+  "pattern": "- <n>gb disk space",
+  "example": "- 10GB disk space",
+  "tool": "zenflow"
+ },
+ {
+  "id": "t1934",
+  "pattern": "- **and** it shall warn if workspace-local skills are out of sync with the current global profile",
+  "example": "- **AND** it SHALL warn if workspace-local skills are out of sync with the current global profile",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1935",
+  "pattern": "#### scenario: trend visualization",
+  "example": "#### Scenario: Trend visualization",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1936",
+  "pattern": "- sort by creation date (newest first)",
+  "example": "- Sort by creation date (newest first)",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1937",
+  "pattern": "#### scenario: lint passes",
+  "example": "#### Scenario: Lint passes",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1938",
+  "pattern": "user opens feature toggles, **then** office mode appears on, env-locked, and",
+  "example": "user opens Feature Toggles, **THEN** Office mode appears on, env-locked, and",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1939",
+  "pattern": "### main command",
+  "example": "### Main Command",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1940",
+  "pattern": "# nanopilot specification",
+  "example": "# NanoPilot Specification",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1941",
+  "pattern": "- **fr-<n>**: system must support theme switching: dark, light, hacker",
+  "example": "- **FR-066**: System MUST support theme switching: Dark, Light, Hacker",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1942",
+  "pattern": "- **given** the <x> file",
+  "example": "- **GIVEN** the `app/ios/Runner.xcodeproj/project.pbxproj` file",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1943",
+  "pattern": "- what happens if migration fails partway through processing posts?",
+  "example": "- What happens if migration fails partway through processing posts?",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1944",
+  "pattern": "- **export pipeline** — html (inlined), pdf, pptx, zip, markdown.",
+  "example": "- **Export pipeline** — HTML (inlined), PDF, PPTX, ZIP, Markdown.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1945",
+  "pattern": "- double: max <n> points (<n> base + up to <n> time bonus).",
+  "example": "- Double: max 2000 points (1000 base + up to 1000 time bonus).",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1946",
+  "pattern": "### 문제점",
+  "example": "### 문제점",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1947",
+  "pattern": "### user story",
+  "example": "### User Story",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1948",
+  "pattern": "const profile = {",
+  "example": "const profile = {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1949",
+  "pattern": "| <x> | string | no | <x> or <x> |",
+  "example": "| `authority_level` | string | No | `null` or `\"official\"` |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1950",
+  "pattern": "> request returns alu's open roles**.",
+  "example": "> request returns ALU's open roles**.",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1926","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t1927","label":"template","reason":"generic label word"},
+{"id":"t1928","label":"not","reason":"project prose fragment"},
+{"id":"t1929","label":"template","reason":"field label with filled-in value"},
+{"id":"t1930","label":"not","reason":"project-specific prose about bitflags"},
+{"id":"t1931","label":"not","reason":"project-specific prose fragment"},
+{"id":"t1932","label":"not","reason":"project-specific prose with CLI flag"},
+{"id":"t1933","label":"not","reason":"project-specific requirement"},
+{"id":"t1934","label":"not","reason":"scenario line with project content"},
+{"id":"t1935","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1936","label":"not","reason":"project-specific content"},
+{"id":"t1937","label":"not","reason":"scenario title"},
+{"id":"t1938","label":"not","reason":"project-specific scenario sentence"},
+{"id":"t1939","label":"not","reason":"heading naming specific component"},
+{"id":"t1940","label":"not","reason":"project-named title"},
+{"id":"t1941","label":"not","reason":"numbered requirement item"},
+{"id":"t1942","label":"not","reason":"scenario line with specific file"},
+{"id":"t1943","label":"not","reason":"project-specific edge case question"},
+{"id":"t1944","label":"not","reason":"project-specific content"},
+{"id":"t1945","label":"not","reason":"project-specific content"},
+{"id":"t1946","label":"template","reason":"generic heading 'problems'"},
+{"id":"t1947","label":"template","reason":"generic section heading"},
+{"id":"t1948","label":"not","reason":"code"},
+{"id":"t1949","label":"not","reason":"table row with project field"},
+{"id":"t1950","label":"not","reason":"project-specific sentence"}]

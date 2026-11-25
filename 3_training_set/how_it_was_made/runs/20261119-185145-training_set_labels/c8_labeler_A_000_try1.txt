@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1601",
+  "pattern": "## 專案概述",
+  "example": "## 專案概述",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1602",
+  "pattern": "\"schedule\": {\"name\": \"primary sre\", \"id\": \"psched<n>\"},",
+  "example": "\"schedule\": {\"name\": \"Primary SRE\", \"id\": \"PSCHED1\"},",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1603",
+  "pattern": "a unified navigation footer with all carousel navigation components as slots, with the carouselnav intended to be placed within the root children. it contains variant layouts that are condensed or extended, the nav components can also be used independently.",
+  "example": "A unified navigation footer with all Carousel navigation components as slots, with the CarouselNav intended to be placed within the root children. It contains variant layouts that are condensed or extended, the nav components can also be used independently.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1604",
+  "pattern": "| id | long | pk |",
+  "example": "| id | Long | PK |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1605",
+  "pattern": "- rust: <x>, <x>",
+  "example": "- Rust: `/sandbox/.rustup/toolchains/*/bin/cargo`, `/sandbox/.rustup/toolchains/*/bin/rustc`",
+  "tool": "conductor"
+ },
+ {
+  "id": "t1606",
+  "pattern": "\"lastusedat\": \"<n>-<n>-<n>t<n>:<n>:<n>z\",",
+  "example": "\"lastUsedAt\": \"2025-04-08T12:34:56Z\",",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1607",
+  "pattern": "strings are hashable, and thus may be used as keys in a dictionary.",
+  "example": "Strings are hashable, and thus may be used as keys in a dictionary.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1608",
+  "pattern": "## current situation",
+  "example": "## Current Situation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1609",
+  "pattern": "- a brief description (<n>-<n> sentences)",
+  "example": "- A brief description (1-2 sentences)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1610",
+  "pattern": "**status**: ready for plan",
+  "example": "**Status**: Ready for Plan",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1611",
+  "pattern": "<n>. **given** content with focus keyword appearing n times, **when** keyword density calculated, **then** percentage equals (n × word_length / total_words × <n>)",
+  "example": "1. **Given** content with focus keyword appearing N times, **When** keyword density calculated, **Then** percentage equals (N × word_length / total_words × 100)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1612",
+  "pattern": "### requirement: configurar umbral de aprobación por materia",
+  "example": "### Requirement: Configurar umbral de aprobación por materia",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1613",
+  "pattern": "#### an example",
+  "example": "#### An Example",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1614",
+  "pattern": "fn name(&self) -> &str;",
+  "example": "fn name(&self) -> &str;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1615",
+  "pattern": "- **and** 新页面建立新通道",
+  "example": "- **AND** 新页面建立新通道",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1616",
+  "pattern": "### datagrid",
+  "example": "### DataGrid",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1617",
+  "pattern": "- **then** it skips local migration execution",
+  "example": "- **THEN** it skips local migration execution",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1618",
+  "pattern": "- security/permissions:",
+  "example": "- Security/Permissions:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1619",
+  "pattern": "→ on result event, agent breaks read loop and session ends",
+  "example": "→ On result event, agent breaks read loop and session ends",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1620",
+  "pattern": "\"code\": \"string\",",
+  "example": "\"code\": \"string\",",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1621",
+  "pattern": "**connection:**",
+  "example": "**Connection:**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1622",
+  "pattern": "│ → original messages retained in db for search indexing │",
+  "example": "│    → original messages retained in DB for search indexing            │",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1623",
+  "pattern": "(iri) and cross-system equivalences using skos relationship types (<x>,",
+  "example": "(IRI) and cross-system equivalences using SKOS relationship types (`exact`,",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1624",
+  "pattern": "### projeto",
+  "example": "### Projeto",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1625",
+  "pattern": "- <n>c까지 drop 없이 통과한 경우에만 진입.",
+  "example": "- 5c까지 drop 없이 통과한 경우에만 진입.",
+  "tool": "claude_code"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1601","label":"template","reason":"generic heading meaning 'project overview'"},
+{"id":"t1602","label":"not","reason":"JSON code with project-specific values"},
+{"id":"t1603","label":"not","reason":"component-specific description"},
+{"id":"t1604","label":"not","reason":"table row with project-specific field"},
+{"id":"t1605","label":"not","reason":"specific tool paths"},
+{"id":"t1606","label":"not","reason":"JSON code line"},
+{"id":"t1607","label":"not","reason":"normal sentence about Python strings"},
+{"id":"t1608","label":"template","reason":"generic section heading"},
+{"id":"t1609","label":"template","reason":"generic template instruction"},
+{"id":"t1610","label":"template","reason":"field label with generic status value"},
+{"id":"t1611","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t1612","label":"not","reason":"requirement title"},
+{"id":"t1613","label":"template","reason":"generic heading"},
+{"id":"t1614","label":"not","reason":"code"},
+{"id":"t1615","label":"not","reason":"scenario line, project content"},
+{"id":"t1616","label":"not","reason":"heading naming a specific component"},
+{"id":"t1617","label":"not","reason":"scenario line with project content"},
+{"id":"t1618","label":"template","reason":"generic label"},
+{"id":"t1619","label":"not","reason":"project-specific sentence"},
+{"id":"t1620","label":"not","reason":"JSON code"},
+{"id":"t1621","label":"template","reason":"generic label"},
+{"id":"t1622","label":"not","reason":"box-drawing diagram with project content"},
+{"id":"t1623","label":"not","reason":"project-specific sentence fragment"},
+{"id":"t1624","label":"template","reason":"generic heading meaning 'project'"},
+{"id":"t1625","label":"not","reason":"project-specific rule"}]

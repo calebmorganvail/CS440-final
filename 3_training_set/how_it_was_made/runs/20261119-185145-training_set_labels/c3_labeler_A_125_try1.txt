@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t726",
+  "pattern": "- a verification command or smoke transcript,",
+  "example": "- a verification command or smoke transcript,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t727",
+  "pattern": "- edit and delete buttons",
+  "example": "- Edit and Delete buttons",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t728",
+  "pattern": "<n>, <n>).",
+  "example": "415, 434).",
+  "tool": "speckit"
+ },
+ {
+  "id": "t729",
+  "pattern": "- user_id (fk to user)",
+  "example": "- user_id (FK to User)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t730",
+  "pattern": "<n>. **rescale data domain:** the <x> is used to rescale a <x> (an initial d<n> linear scale) via <x>, yielding a <x> that reflects the new visible domain.",
+  "example": "2.  **Rescale Data Domain:** The `event.transform` is used to rescale a `baseScale` (an initial D3 linear scale) via `transform.rescaleX(baseScale)`, yielding a `currentScale` that reflects the new visible domain.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t731",
+  "pattern": "<n>. **given** i am signed in, **when** i view payment history, **then** i see only my transactions (not other users')",
+  "example": "3. **Given** I am signed in, **When** I view payment history, **Then** I see only MY transactions (not other users')",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t732",
+  "pattern": "- **then** <x> shall be an empty object <x>",
+  "example": "- **THEN** `compareStats[\"99\"]` SHALL be an empty object `{}`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t733",
+  "pattern": "### out of scope for mvp",
+  "example": "### Out of Scope for MVP",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t734",
+  "pattern": "# slack",
+  "example": "# Slack",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t735",
+  "pattern": "### <n>.<n> listing management",
+  "example": "### 5.1 Listing Management",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t736",
+  "pattern": "every other interactor implements <x>. <x> uses ad-hoc method names, making it incompatible with the <x>.",
+  "example": "Every other interactor implements `UseCase<TRequest, TResponse>`. `ThemeManagementInteractor` uses ad-hoc method names, making it incompatible with the `LoggingDecorator`.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t737",
+  "pattern": "**why this priority**: core task creation and viewing is the primary value proposition. users need to add and see tasks before they can manage them.",
+  "example": "**Why this priority**: Core task creation and viewing is the primary value proposition. Users need to add and see tasks before they can manage them.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t738",
+  "pattern": "- session expiration",
+  "example": "- Session expiration",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t739",
+  "pattern": "## <n>. 用語",
+  "example": "## 2. 用語",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t740",
+  "pattern": "(boolean).",
+  "example": "(boolean).",
+  "tool": "openspec"
+ },
+ {
+  "id": "t741",
+  "pattern": "- **when** 请求未携带 token 或 token 无效",
+  "example": "- **WHEN** 请求未携带 Token 或 Token 无效",
+  "tool": "openspec"
+ },
+ {
+  "id": "t742",
+  "pattern": "\"start\": \"node_env=production bun .next/standalone/server.js <n>>&<n> | tee server.log\",",
+  "example": "\"start\": \"NODE_ENV=production bun .next/standalone/server.js 2>&1 | tee server.log\",",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t743",
+  "pattern": "path list.",
+  "example": "Path list.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t744",
+  "pattern": "#### system reliability",
+  "example": "#### System Reliability",
+  "tool": "speckit"
+ },
+ {
+  "id": "t745",
+  "pattern": "- **updated**: <n>-<n>-<n>",
+  "example": "- **Updated**: 2025-12-15",
+  "tool": "openspec"
+ },
+ {
+  "id": "t746",
+  "pattern": "| <x> | render, payoff chart |",
+  "example": "| `tests/pages/CoverageStrategiesPage.test.tsx` | Render, payoff chart |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t747",
+  "pattern": "**after:**",
+  "example": "**After:**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t748",
+  "pattern": "### mentions",
+  "example": "### Mentions",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t749",
+  "pattern": "- knowledge base - a future plugin",
+  "example": "- Knowledge base - a future plugin",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t750",
+  "pattern": "### lifecycle",
+  "example": "### Lifecycle",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t726","label":"not","reason":"project-specific sentence fragment"},
+{"id":"t727","label":"not","reason":"project-specific UI content"},
+{"id":"t728","label":"not","reason":"sentence fragment with numbers"},
+{"id":"t729","label":"not","reason":"project-specific data field"},
+{"id":"t730","label":"not","reason":"project-specific technical content"},
+{"id":"t731","label":"not","reason":"scenario line with project content"},
+{"id":"t732","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t733","label":"template","reason":"generic out-of-scope heading"},
+{"id":"t734","label":"not","reason":"names specific product"},
+{"id":"t735","label":"not","reason":"project-specific numbered heading"},
+{"id":"t736","label":"not","reason":"project-specific prose"},
+{"id":"t737","label":"template","reason":"template field label with generic rationale"},
+{"id":"t738","label":"not","reason":"project-specific list item"},
+{"id":"t739","label":"template","reason":"generic heading meaning 'terminology'"},
+{"id":"t740","label":"not","reason":"fragment with no real content"},
+{"id":"t741","label":"not","reason":"scenario line with project content"},
+{"id":"t742","label":"not","reason":"code"},
+{"id":"t743","label":"not","reason":"project-specific fragment"},
+{"id":"t744","label":"not","reason":"specific component heading"},
+{"id":"t745","label":"template","reason":"field label with filled value"},
+{"id":"t746","label":"not","reason":"table row with project content"},
+{"id":"t747","label":"template","reason":"generic label"},
+{"id":"t748","label":"not","reason":"project-specific feature heading"},
+{"id":"t749","label":"not","reason":"project-specific list item"},
+{"id":"t750","label":"template","reason":"generic section heading"}]

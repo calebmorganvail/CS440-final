@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t376",
+  "pattern": "- **when** the developer invokes <x>",
+  "example": "- **WHEN** the developer invokes `/spec`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t377",
+  "pattern": "**url state:**",
+  "example": "**URL State:**",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t378",
+  "pattern": "your task:",
+  "example": "Your task:",
+  "tool": "speckit"
+ },
+ {
+  "id": "t379",
+  "pattern": "border: <n>px solid rgba(<n>, <n>, <n>, <n>.<n>);",
+  "example": "border: 1px solid rgba(255, 255, 255, 0.08);",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t380",
+  "pattern": "<n>. runs <x> on a",
+  "example": "4. Runs `.github/scripts/agent-pr-explore-sandbox.sh` on a",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t381",
+  "pattern": "this is commonly called _clip children_.",
+  "example": "This is commonly called _clip children_.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t382",
+  "pattern": "│ └── chatinput.tsx",
+  "example": "│       └── ChatInput.tsx",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t383",
+  "pattern": "**output includes:**",
+  "example": "**Output includes:**",
+  "tool": "speckit"
+ },
+ {
+  "id": "t384",
+  "pattern": "### white setup (right side — columns m, n, o, p)",
+  "example": "### WHITE Setup (Right side — columns M, N, O, P)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t385",
+  "pattern": "#### scenario: json file loading",
+  "example": "#### Scenario: JSON File Loading",
+  "tool": "openspec"
+ },
+ {
+  "id": "t386",
+  "pattern": "### 核心算法",
+  "example": "### 核心算法",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t387",
+  "pattern": "| field | source | description |",
+  "example": "| Field | Source | Description |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t388",
+  "pattern": "### user story <n> - toggle task completion (priority: p<n>)",
+  "example": "### User Story 4 - Toggle Task Completion (Priority: P4)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t389",
+  "pattern": "epoch_rng = chacha(epoch_hash_to_u<n>)",
+  "example": "epoch_rng = chacha(epoch_hash_to_u64)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t390",
+  "pattern": "- **fr-<n>**: system must allow users to view all tasks with their id, title, description, and status",
+  "example": "- **FR-004**: System MUST allow users to view all tasks with their ID, title, description, and status",
+  "tool": "speckit"
+ },
+ {
+  "id": "t391",
+  "pattern": "- **when** a largura da tela é menor que <n>px",
+  "example": "- **WHEN** a largura da tela é menor que 768px",
+  "tool": "openspec"
+ },
+ {
+  "id": "t392",
+  "pattern": "- as a **developer**, i want to **address pytest quality findings (grade: d, score: <n>)**, so that **improve project pytest quality from d to at least b (<n>+)**.",
+  "example": "- As a **developer**, I want to **address Pytest Quality findings (grade: D, score: 65)**, so that **improve project pytest quality from D to at least B (80+)**.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t393",
+  "pattern": "- **then** <x> is <x> and <x> is set",
+  "example": "- **THEN** `thumbnailProcessStatus` is `failed` and `thumbnailErrorMessage` is set",
+  "tool": "openspec"
+ },
+ {
+  "id": "t394",
+  "pattern": "- 모니터링은 부가 기능이므로 파이프라인 핵심 흐름에 영향을 주지 않는다",
+  "example": "- 모니터링은 부가 기능이므로 파이프라인 핵심 흐름에 영향을 주지 않는다",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t395",
+  "pattern": "# <n>. advanced features",
+  "example": "# 23. Advanced Features",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t396",
+  "pattern": "<x> end-to-end.",
+  "example": "`\"customer_confirmed\"` end-to-end.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t397",
+  "pattern": "- cumulative layout shift (cls)",
+  "example": "- Cumulative Layout Shift (CLS)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t398",
+  "pattern": "the system shall send an a<n>a <x> notification to the backend with the decision",
+  "example": "THE SYSTEM SHALL send an A2A `tasks/approvalResponse` notification to the backend with the decision",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t399",
+  "pattern": "name: implement maintainability w<n> w<n>",
+  "example": "name: Implement Maintainability W2 W3",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t400",
+  "pattern": "- narrowing the optional <x> tool so it can only read or mutate data inside the",
+  "example": "- Narrowing the optional `linear_graphql` tool so it can only read or mutate data inside the",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t376","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t377","label":"not","reason":"project-specific UI label"},
+{"id":"t378","label":"template","reason":"generic template instruction label"},
+{"id":"t379","label":"not","reason":"CSS code"},
+{"id":"t380","label":"not","reason":"project-specific sentence with file path"},
+{"id":"t381","label":"not","reason":"project-specific prose sentence"},
+{"id":"t382","label":"not","reason":"file tree formatting/code"},
+{"id":"t383","label":"template","reason":"generic label, fits any spec"},
+{"id":"t384","label":"not","reason":"project-specific heading"},
+{"id":"t385","label":"not","reason":"scenario title, project content"},
+{"id":"t386","label":"template","reason":"generic heading meaning 'core algorithm'"},
+{"id":"t387","label":"template","reason":"generic table header row"},
+{"id":"t388","label":"not","reason":"numbered user story with specific title"},
+{"id":"t389","label":"not","reason":"code"},
+{"id":"t390","label":"not","reason":"numbered requirement item"},
+{"id":"t391","label":"not","reason":"scenario line with specific content"},
+{"id":"t392","label":"not","reason":"project-specific user story"},
+{"id":"t393","label":"not","reason":"scenario line with specific content"},
+{"id":"t394","label":"not","reason":"project-specific sentence"},
+{"id":"t395","label":"template","reason":"generic numbered section heading"},
+{"id":"t396","label":"not","reason":"mostly hidden content, project-specific"},
+{"id":"t397","label":"template","reason":"generic web-vitals term, any spec"},
+{"id":"t398","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t399","label":"not","reason":"project-specific name value"},
+{"id":"t400","label":"not","reason":"project-specific sentence"}]

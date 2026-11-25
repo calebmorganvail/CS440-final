@@ -1,0 +1,14 @@
+{
+  "name": "training_set_labels",
+  "input": "3_training_set/training_set.csv",
+  "backend": "cli",
+  "model": "claude-sonnet-5-5",
+  "batch_size": 25,
+  "lines": 3000,
+  "already_labeled": 0,
+  "started": "2026-11-19T18:51:45.490986",
+  "finished": "2026-11-19T19:12:07.837046",
+  "calls": 255,
+  "adjudicated": 99,
+  "total_cost_usd": 15.0613
+}

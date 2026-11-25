@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2451",
+  "pattern": "- **when** the agent calls <x>",
+  "example": "- **WHEN** the agent calls `memory.context`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2452",
+  "pattern": "### modified files:",
+  "example": "### Modified files:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2453",
+  "pattern": "### requirement: empty state",
+  "example": "### Requirement: Empty State",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2454",
+  "pattern": "├── viewmodels/",
+  "example": "├── ViewModels/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2455",
+  "pattern": "すべて自動実行されます。追加の品質基準はありますか？」",
+  "example": "すべて自動実行されます。追加の品質基準はありますか？」",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2456",
+  "pattern": "│ ├── main.rs # cli entry point",
+  "example": "│   ├── main.rs              # CLI entry point",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2457",
+  "pattern": "### requirement: provide a shared glossary of project terms",
+  "example": "### Requirement: Provide a shared glossary of project terms",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2458",
+  "pattern": "### requirement: vite 构建配置",
+  "example": "### Requirement: Vite 构建配置",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2459",
+  "pattern": "- decision: successful profile switches should update native menu checked",
+  "example": "- Decision: Successful profile switches should update native menu checked",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2460",
+  "pattern": "| hole",
+  "example": "| hole",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2461",
+  "pattern": "#### scenario: 恢复预算耗尽后中断",
+  "example": "#### Scenario: 恢复预算耗尽后中断",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2462",
+  "pattern": "| input | type | default | description |",
+  "example": "| Input | Type | Default | Description |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2463",
+  "pattern": "### <n>.<n> recovery",
+  "example": "### 11.2 Recovery",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2464",
+  "pattern": "**attributes**: event id, user id, event type, timestamp, ip address, user agent, event data (jsonb)",
+  "example": "**Attributes**: Event ID, user ID, event type, timestamp, IP address, user agent, event data (JSONB)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2465",
+  "pattern": "cascade (<x>(../packages/viewer/src/styles.css#l<n>)),",
+  "example": "cascade ([styles.css:277](../packages/viewer/src/styles.css#L277)),",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2466",
+  "pattern": "#### scenario: skill file location",
+  "example": "#### Scenario: Skill file location",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2467",
+  "pattern": "## <n>. tech stack (fixed)",
+  "example": "## 3. Tech Stack (Fixed)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2468",
+  "pattern": "- **offload success**: attacking structure and fluidity",
+  "example": "- **Offload Success**: Attacking structure and fluidity",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2469",
+  "pattern": "- title (text)",
+  "example": "- Title (Text)",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2470",
+  "pattern": "path greenhouse has not actually exercised against this tenant in the",
+  "example": "path Greenhouse has not actually exercised against this tenant in the",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2471",
+  "pattern": "- existing <x> precedent in <x> for <x>-based theme reactivity.",
+  "example": "- Existing `useMapTheme` precedent in `src/utils/theme-utils.ts` for `MutationObserver`-based theme reactivity.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2472",
+  "pattern": "- pause/resume tasks/projects (any view)",
+  "example": "- Pause/resume tasks/projects (any view)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2473",
+  "pattern": "### requirement: test file organization",
+  "example": "### Requirement: Test File Organization",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2474",
+  "pattern": "│ │ │ ├── content/",
+  "example": "│   │   │   ├── content/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2475",
+  "pattern": "#### scenario: invalid dependency reference",
+  "example": "#### Scenario: Invalid dependency reference",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2451","label":"not","reason":"scenario line with project-specific call"},
+{"id":"t2452","label":"template","reason":"generic section heading"},
+{"id":"t2453","label":"not","reason":"requirement title, project-specific"},
+{"id":"t2454","label":"not","reason":"directory tree formatting"},
+{"id":"t2455","label":"not","reason":"project-specific sentence"},
+{"id":"t2456","label":"not","reason":"directory tree with project content"},
+{"id":"t2457","label":"not","reason":"requirement title"},
+{"id":"t2458","label":"not","reason":"requirement title naming technology"},
+{"id":"t2459","label":"not","reason":"project-specific decision sentence"},
+{"id":"t2460","label":"not","reason":"fragment with no template meaning"},
+{"id":"t2461","label":"not","reason":"scenario title"},
+{"id":"t2462","label":"template","reason":"generic table header"},
+{"id":"t2463","label":"template","reason":"generic heading"},
+{"id":"t2464","label":"not","reason":"project-specific attributes"},
+{"id":"t2465","label":"not","reason":"project-specific code reference"},
+{"id":"t2466","label":"not","reason":"scenario title"},
+{"id":"t2467","label":"template","reason":"generic section heading"},
+{"id":"t2468","label":"not","reason":"project-specific content"},
+{"id":"t2469","label":"not","reason":"project-specific field list item"},
+{"id":"t2470","label":"not","reason":"project-specific prose"},
+{"id":"t2471","label":"not","reason":"project-specific sentence"},
+{"id":"t2472","label":"not","reason":"project-specific list item"},
+{"id":"t2473","label":"not","reason":"requirement title"},
+{"id":"t2474","label":"not","reason":"directory tree formatting"},
+{"id":"t2475","label":"not","reason":"scenario title"}]

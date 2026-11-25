@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t526",
+  "pattern": "- **fr-<n>**: cors requests to backend are properly configured and secured",
+  "example": "- **FR-012**: CORS requests to backend are properly configured and secured",
+  "tool": "speckit"
+ },
+ {
+  "id": "t527",
+  "pattern": "<x> とする。",
+  "example": "`<pm> run <script>` とする。",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t528",
+  "pattern": "nano .env",
+  "example": "nano .env",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t529",
+  "pattern": "**acs**:",
+  "example": "**ACs**:",
+  "tool": "specweave"
+ },
+ {
+  "id": "t530",
+  "pattern": "#### scenario: write failure is swallowed",
+  "example": "#### Scenario: Write failure is swallowed",
+  "tool": "openspec"
+ },
+ {
+  "id": "t531",
+  "pattern": "- <x> and <x> parse nested ids and emit <x>",
+  "example": "- `thread/start` and `turn/start` parse nested IDs and emit `session_started`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t532",
+  "pattern": "│ ├── registry.ts # template registry",
+  "example": "│   ├── registry.ts            # Template registry",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t533",
+  "pattern": "- preview support for common formats",
+  "example": "- Preview support for common formats",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t534",
+  "pattern": "- **edit button visible only to post creators on app showcase cards**",
+  "example": "- **Edit button visible only to post creators on app showcase cards**",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t535",
+  "pattern": "> **작성일**: <n>-<n>-<n>",
+  "example": "> **작성일**: 2025-10-24",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t536",
+  "pattern": "event_id: string; // uuid v<n>, client-generated",
+  "example": "event_id:    string;        // uuid v4, client-generated",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t537",
+  "pattern": "### map updates",
+  "example": "### Map Updates",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t538",
+  "pattern": "\"error\": \"無法存取公司資料，請確認權限設定\",",
+  "example": "\"error\": \"無法存取公司資料，請確認權限設定\",",
+  "tool": "openspec"
+ },
+ {
+  "id": "t539",
+  "pattern": "│ ├── taskstore.ts",
+  "example": "│   ├── taskStore.ts",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t540",
+  "pattern": "- create, update, and delete items within trips",
+  "example": "- Create, update, and delete items within trips",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t541",
+  "pattern": "- map hashmap entries to leaderboardentry records with calculated rank values",
+  "example": "- Map HashMap entries to LeaderboardEntry records with calculated rank values",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t542",
+  "pattern": "| starting_epoch | epoch |",
+  "example": "| starting_epoch                    | Epoch           |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t543",
+  "pattern": "| item | owner |",
+  "example": "| Item | Owner |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t544",
+  "pattern": "implementation approach:",
+  "example": "Implementation approach:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t545",
+  "pattern": "### requirement: error and empty states",
+  "example": "### Requirement: Error and empty states",
+  "tool": "openspec"
+ },
+ {
+  "id": "t546",
+  "pattern": "| <x> | <x> | <x> | none |",
+  "example": "| `enabled` | `bool` | `true` | none |",
+  "tool": "openspec"
+ },
+ {
+  "id": "t547",
+  "pattern": "│ └── vite.config.ts",
+  "example": "│   └── vite.config.ts",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t548",
+  "pattern": "- **then** json carries <x> and <x>",
+  "example": "- **THEN** JSON carries `metadata.remote` and `git.origin_url`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t549",
+  "pattern": "│ ├── test_parser.py",
+  "example": "│   ├── test_parser.py",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t550",
+  "pattern": "**note**: the access token will be expired after <n> hour since it is fetched.",
+  "example": "**Note**: The access token will be expired after 1 hour since it is fetched.",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t526","label":"not","reason":"numbered requirement item with project content"},
+{"id":"t527","label":"not","reason":"project-specific sentence with code"},
+{"id":"t528","label":"not","reason":"code/shell command"},
+{"id":"t529","label":"template","reason":"generic label"},
+{"id":"t530","label":"not","reason":"scenario title, project-specific"},
+{"id":"t531","label":"not","reason":"project-specific sentence"},
+{"id":"t532","label":"not","reason":"directory tree formatting/code"},
+{"id":"t533","label":"not","reason":"project-specific bullet"},
+{"id":"t534","label":"not","reason":"project-specific content"},
+{"id":"t535","label":"template","reason":"field label with filled-in date"},
+{"id":"t536","label":"not","reason":"code"},
+{"id":"t537","label":"not","reason":"project-specific heading"},
+{"id":"t538","label":"not","reason":"code/JSON with project message"},
+{"id":"t539","label":"not","reason":"directory tree file"},
+{"id":"t540","label":"not","reason":"project-specific bullet"},
+{"id":"t541","label":"not","reason":"project-specific content"},
+{"id":"t542","label":"not","reason":"project-specific table row"},
+{"id":"t543","label":"template","reason":"generic table header"},
+{"id":"t544","label":"template","reason":"generic label"},
+{"id":"t545","label":"not","reason":"requirement title, rule 6"},
+{"id":"t546","label":"not","reason":"mostly placeholders table row"},
+{"id":"t547","label":"not","reason":"directory tree file"},
+{"id":"t548","label":"not","reason":"scenario line, project-specific"},
+{"id":"t549","label":"not","reason":"directory tree file"},
+{"id":"t550","label":"not","reason":"project-specific note sentence"}]

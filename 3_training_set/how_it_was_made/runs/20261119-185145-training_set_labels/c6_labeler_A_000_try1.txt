@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t1201",
+  "pattern": "#### scenario: matchpage ignores hand card click during active selection",
+  "example": "#### Scenario: MatchPage ignores hand card click during active selection",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1202",
+  "pattern": "- **then** the user is navigated to <x>",
+  "example": "- **THEN** the user is navigated to `/`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1203",
+  "pattern": "- maintainer can approve and run an exploration job manually.",
+  "example": "- Maintainer can approve and run an exploration job manually.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1204",
+  "pattern": "#### scenario: post-edit test workflow is configured",
+  "example": "#### Scenario: Post-edit test workflow is configured",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1205",
+  "pattern": "<x> to <x>.",
+  "example": "`amount > threshold` to `amount >= threshold`.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1206",
+  "pattern": "read and update components within projects and styleguides. access component versions, sections, and pages. retrieve connected components that link design components to code repositories.",
+  "example": "Read and update components within projects and styleguides. Access component versions, sections, and pages. Retrieve connected components that link design components to code repositories.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1207",
+  "pattern": "- **且** 前面模拟 sql 文件的数据行不存在",
+  "example": "- **且** 前面模拟 SQL 文件的数据行不存在",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1208",
+  "pattern": "- **weekly-ceo-briefing**: .claude/skills/weekly-ceo-briefing/skill.md (briefing architecture, data sources, output format)",
+  "example": "- **weekly-ceo-briefing**: .claude/skills/weekly-ceo-briefing/SKILL.md (briefing architecture, data sources, output format)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1209",
+  "pattern": "\"ora\": \"^<n>.<n>.<n>\"",
+  "example": "\"ora\": \"^8.0.0\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1210",
+  "pattern": "- **then** <x> shall be true",
+  "example": "- **THEN** `AUTH_PERIMETER` SHALL be true",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1211",
+  "pattern": "\"hooks\": [",
+  "example": "\"hooks\": [",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1212",
+  "pattern": "profile?: profile;",
+  "example": "profile?: Profile;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1213",
+  "pattern": "- **then** the response status shall be <x>",
+  "example": "- **THEN** the response status SHALL be `200`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1214",
+  "pattern": "generated: $(date)",
+  "example": "Generated: $(date)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1215",
+  "pattern": "- \"drafts saya\" — konten yang belum di-submit",
+  "example": "- \"Drafts Saya\" — konten yang belum di-submit",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1216",
+  "pattern": "value text not null",
+  "example": "value TEXT NOT NULL",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1217",
+  "pattern": "import starlight from '@astrojs/starlight';",
+  "example": "import starlight from '@astrojs/starlight';",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1218",
+  "pattern": "- **and** <x> and <x> are set",
+  "example": "- **AND** `created_at` and `updated_at` are set",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1219",
+  "pattern": "- **when** 用户修改关键帧信息",
+  "example": "- **WHEN** 用户修改关键帧信息",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1220",
+  "pattern": "this divider is purely a visual cue. to ensure consistent narration experience across all screenreaders <x>(#menugroup) should be used",
+  "example": "This divider is purely a visual cue. To ensure consistent narration experience across all screenreaders [MenuGroup](#menugroup) should be used",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1221",
+  "pattern": "export interface game {",
+  "example": "export interface Game {",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1222",
+  "pattern": "the system shall maintain a <x> tracking the queue of changes, current index, and sets of failed, skipped, and completed changes.",
+  "example": "The system SHALL maintain a `BatchImplState` tracking the queue of changes, current index, and sets of failed, skipped, and completed changes.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1223",
+  "pattern": "weaknesses: <x>",
+  "example": "weaknesses: [\"초기 구축 비용\", \"유지보수 부담\"]",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1224",
+  "pattern": "@sourceplugin({ site: site.hellofresh, name: 'hellofresh', category: 'company' })",
+  "example": "@SourcePlugin({ site: Site.HELLOFRESH, name: 'HelloFresh', category: 'company' })",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1225",
+  "pattern": "shellpreference: string = \"bash\"; // bash | zsh | fish",
+  "example": "shellPreference: string = \"bash\"; // bash | zsh | fish",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1201","label":"not","reason":"scenario title naming specific component"},
+{"id":"t1202","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t1203","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t1204","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1205","label":"not","reason":"mostly hidden code content"},
+{"id":"t1206","label":"not","reason":"product-specific description"},
+{"id":"t1207","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1208","label":"not","reason":"project-specific skill reference"},
+{"id":"t1209","label":"not","reason":"code/package dependency"},
+{"id":"t1210","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1211","label":"not","reason":"code/JSON"},
+{"id":"t1212","label":"not","reason":"code"},
+{"id":"t1213","label":"not","reason":"scenario line with specific status"},
+{"id":"t1214","label":"not","reason":"shell code line"},
+{"id":"t1215","label":"not","reason":"project-specific content"},
+{"id":"t1216","label":"not","reason":"code/SQL"},
+{"id":"t1217","label":"not","reason":"code import"},
+{"id":"t1218","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1219","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1220","label":"not","reason":"component-specific documentation"},
+{"id":"t1221","label":"not","reason":"code"},
+{"id":"t1222","label":"not","reason":"project-specific requirement"},
+{"id":"t1223","label":"not","reason":"project-specific data field"},
+{"id":"t1224","label":"not","reason":"code decorator"},
+{"id":"t1225","label":"not","reason":"code"}
+]

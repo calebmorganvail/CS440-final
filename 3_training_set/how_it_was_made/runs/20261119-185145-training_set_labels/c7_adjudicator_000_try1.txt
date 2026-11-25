@@ -1,0 +1,74 @@
+Label these lines:
+
+[
+ {
+  "id": "t1433",
+  "pattern": "<n>. **power words / named frameworks**",
+  "example": "5. **Power Words / Named Frameworks**",
+  "tool": "docs_embedded",
+  "label_A": "not",
+  "reason_A": "numbered item, project-specific content",
+  "label_B": "template",
+  "reason_B": "generic numbered heading item"
+ },
+ {
+  "id": "t1483",
+  "pattern": "- new feature development",
+  "example": "- New feature development",
+  "tool": "adhoc_other",
+  "label_A": "not",
+  "reason_A": "Project-specific list item",
+  "label_B": "template",
+  "reason_B": "Generic use-case list item"
+ },
+ {
+  "id": "t1494",
+  "pattern": "### refactoring phases",
+  "example": "### Refactoring Phases",
+  "tool": "kitty_specs",
+  "label_A": "not",
+  "reason_A": "Project-specific heading about refactoring",
+  "label_B": "template",
+  "reason_B": "Generic section heading"
+ },
+ {
+  "id": "t1558",
+  "pattern": "### <n>.<n> navigation architecture",
+  "example": "### 3.1 Navigation Architecture",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "project-specific architecture heading",
+  "label_B": "template",
+  "reason_B": "generic numbered section heading"
+ },
+ {
+  "id": "t1572",
+  "pattern": "**搜索功能**:",
+  "example": "**搜索功能**:",
+  "tool": "openspec",
+  "label_A": "template",
+  "reason_A": "generic label: search functionality",
+  "label_B": "not",
+  "reason_B": "project-specific feature label"
+ },
+ {
+  "id": "t1581",
+  "pattern": "<n>. **interface view (strict api / interface contracts)**: every <x> has an explicitly defined contract: inputs accepted (types, formats, ranges), outputs produced (types, guarantees), exceptions thrown (error codes, failure modes). these contracts directly drive interface contract testing.",
+  "example": "3. **Interface View (Strict API / Interface Contracts)**: Every `ARCH-NNN` has an explicitly defined contract: inputs accepted (types, formats, ranges), outputs produced (types, guarantees), exceptions thrown (error codes, failure modes). These contracts directly drive Interface Contract Testing.",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "project-specific numbered item with ARCH-NNN content",
+  "label_B": "template",
+  "reason_B": "generic spec methodology description"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1433","label":"not","reason":"numbered item with specific content, rule 6"},
+{"id":"t1483","label":"not","reason":"project-written list item, not a template heading or label"},
+{"id":"t1494","label":"not","reason":"specific heading about refactoring phases, project content"},
+{"id":"t1558","label":"not","reason":"heading naming a specific component, navigation architecture (rule 7)"},
+{"id":"t1572","label":"not","reason":"project-specific feature label, search functionality"},
+{"id":"t1581","label":"not","reason":"numbered item with ARCH-NNN project-specific content, rule 6"}
+]

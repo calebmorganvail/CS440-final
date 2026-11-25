@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t1001",
+  "pattern": "--| |---| |",
+  "example": "--|     |---|          |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1002",
+  "pattern": "**error state**",
+  "example": "**Error State**",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t1003",
+  "pattern": "- expandable \"advanced stats\" section",
+  "example": "- Expandable \"Advanced Stats\" section",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1004",
+  "pattern": "#### documentation (p<n>)",
+  "example": "#### Documentation (P2)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1005",
+  "pattern": "**rest endpoint - leaderboard retrieval**",
+  "example": "**REST Endpoint - Leaderboard Retrieval**",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t1006",
+  "pattern": "{\"one\": <n>, \"two\": <n>,}",
+  "example": "{\"one\": 1, \"two\": 2,}",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1007",
+  "pattern": "│ ┌─────────────┐ ┌──────────────────────┐ │",
+  "example": "│  ┌─────────────┐  ┌──────────────────────┐  │",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1008",
+  "pattern": "- <x> **company crud** — create a company with initiatives",
+  "example": "- [ ] **Company CRUD** — create a Company with Initiatives",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1009",
+  "pattern": "with no arguments, <x> returns the empty tuple.",
+  "example": "With no arguments, `tuple()` returns the empty tuple.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1010",
+  "pattern": "#### scenario: 按时间范围清理日志",
+  "example": "#### Scenario: 按时间范围清理日志",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1011",
+  "pattern": "f -->|no| i<x>",
+  "example": "F -->|No| I[Final Answer]",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1012",
+  "pattern": "### <n>. query api (database.py)",
+  "example": "### 3. Query API (database.py)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1013",
+  "pattern": "**创建时间**: <n>-<n>-<n>",
+  "example": "**创建时间**: 2025-12-17",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1014",
+  "pattern": "| fk integrity (<x>) | <n> orphans (over <n>,<n> refs) |",
+  "example": "| FK integrity (`news.related_pids → PID`) | 0 orphans (over 119,662 refs) |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1015",
+  "pattern": "\"typer>=<n>.<n>.<n>\",",
+  "example": "\"typer>=0.12.0\",",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1016",
+  "pattern": "special value <x> is used for any tags that are not associated with a",
+  "example": "special value `0x3ff` is used for any tags that are not associated with a",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1017",
+  "pattern": "-one",
+  "example": "-one",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1018",
+  "pattern": "### secret resolution",
+  "example": "### Secret Resolution",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1019",
+  "pattern": "mcp tools:",
+  "example": "MCP Tools:",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1020",
+  "pattern": "create index idx_channels_connected",
+  "example": "CREATE INDEX idx_channels_connected",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1021",
+  "pattern": "### mcp sales server (port <n>)",
+  "example": "### MCP Sales Server (Port 3103)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1022",
+  "pattern": "- body: <n>-<n> weight",
+  "example": "- Body: 400-500 weight",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1023",
+  "pattern": "- format: png (transparent), jpg",
+  "example": "- Format: PNG (transparent), JPG",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1024",
+  "pattern": "the tenant.",
+  "example": "the tenant.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1025",
+  "pattern": "isadmin,",
+  "example": "isAdmin,",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1001","label":"not","reason":"table/formatting characters, no words"},
+{"id":"t1002","label":"template","reason":"generic UI state label"},
+{"id":"t1003","label":"not","reason":"project-specific feature content"},
+{"id":"t1004","label":"template","reason":"generic documentation heading with priority"},
+{"id":"t1005","label":"not","reason":"specific endpoint about leaderboard"},
+{"id":"t1006","label":"not","reason":"code/JSON"},
+{"id":"t1007","label":"not","reason":"box-drawing formatting"},
+{"id":"t1008","label":"not","reason":"project-specific task item"},
+{"id":"t1009","label":"not","reason":"project-specific prose sentence"},
+{"id":"t1010","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1011","label":"not","reason":"mermaid diagram code"},
+{"id":"t1012","label":"not","reason":"heading naming specific component/file"},
+{"id":"t1013","label":"template","reason":"field label 'created' with value"},
+{"id":"t1014","label":"not","reason":"project-specific table row"},
+{"id":"t1015","label":"not","reason":"code dependency line"},
+{"id":"t1016","label":"not","reason":"project-specific prose fragment"},
+{"id":"t1017","label":"not","reason":"meaningless fragment"},
+{"id":"t1018","label":"not","reason":"heading about specific feature, not generic"},
+{"id":"t1019","label":"not","reason":"names specific technology (MCP)"},
+{"id":"t1020","label":"not","reason":"SQL code"},
+{"id":"t1021","label":"not","reason":"heading naming specific server and port"},
+{"id":"t1022","label":"not","reason":"project-specific style detail"},
+{"id":"t1023","label":"not","reason":"project-specific content"},
+{"id":"t1024","label":"not","reason":"sentence fragment, project content"},
+{"id":"t1025","label":"not","reason":"code identifier"}
+]

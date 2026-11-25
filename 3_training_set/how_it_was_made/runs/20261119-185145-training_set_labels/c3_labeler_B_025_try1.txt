@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t626",
+  "pattern": "..default::default()",
+  "example": "..Default::default()",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t627",
+  "pattern": "file_path text not null,",
+  "example": "file_path TEXT NOT NULL,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t628",
+  "pattern": "type node interface {",
+  "example": "type Node interface {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t629",
+  "pattern": "- ip-based rate limiting",
+  "example": "- IP-based rate limiting",
+  "tool": "openspec"
+ },
+ {
+  "id": "t630",
+  "pattern": "getkey: (item: t) => item.key,",
+  "example": "getKey: (item: T) => item.key,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t631",
+  "pattern": "here.",
+  "example": "here.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t632",
+  "pattern": "recommended metrics:",
+  "example": "Recommended metrics:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t633",
+  "pattern": "├──────────────────────────────────────────┤",
+  "example": "├──────────────────────────────────────────┤",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t634",
+  "pattern": "config sets <x>.",
+  "example": "config sets `base.timezone`.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t635",
+  "pattern": "rather than physical resources.",
+  "example": "rather than physical resources.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t636",
+  "pattern": "- **hero title**: <n>rem (desktop), <n>.<n>rem (mobile)",
+  "example": "- **Hero Title**: 4rem (desktop), 2.5rem (mobile)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t637",
+  "pattern": "### <n>.<n> deployment",
+  "example": "### 4.4 Deployment",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t638",
+  "pattern": "if the runtime cannot spawn sub-agents, the plan must explicitly say",
+  "example": "If the runtime cannot spawn sub-agents, the plan must explicitly say",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t639",
+  "pattern": "return -<n>",
+  "example": "return -1",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t640",
+  "pattern": "- <x>: <x> (automatic detection)",
+  "example": "- `moderationFlags`: `string[]` (automatic detection)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t641",
+  "pattern": "application.",
+  "example": "application.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t642",
+  "pattern": "### <n>.<n> project detail (/projetos/<x>)",
+  "example": "### 4.3 Project Detail (/projetos/[id])",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t643",
+  "pattern": "- on failure: return <n> unauthorized (short-circuit)",
+  "example": "- On failure: return 401 Unauthorized (short-circuit)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t644",
+  "pattern": "such as <x> or <x>. others require two indices <x>",
+  "example": "such as `a[i]` or `list.insert(i, x)`. Others require two indices `i`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t645",
+  "pattern": "#### scenario: user not found",
+  "example": "#### Scenario: User not found",
+  "tool": "openspec"
+ },
+ {
+  "id": "t646",
+  "pattern": "- **and** no <x> row is inserted",
+  "example": "- **AND** no `BillTemplate` row is inserted",
+  "tool": "openspec"
+ },
+ {
+  "id": "t647",
+  "pattern": "- <x> means the user is at a current <x> but not in the ready pool",
+  "example": "- `present` means the user is at a current `place_id` but not in the ready pool",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t648",
+  "pattern": "|---------|-----------|---------|-------------|",
+  "example": "|---------|-----------|---------|-------------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t649",
+  "pattern": "├── location_type (wifi/gps/qr)",
+  "example": "├── location_type (wifi/gps/qr)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t650",
+  "pattern": "- **and** <x> is <n>",
+  "example": "- **AND** `g:linny_initialized` is 1",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t626","label":"not","reason":"code"},
+{"id":"t627","label":"not","reason":"code (SQL column)"},
+{"id":"t628","label":"not","reason":"code"},
+{"id":"t629","label":"not","reason":"project-specific content"},
+{"id":"t630","label":"not","reason":"code"},
+{"id":"t631","label":"not","reason":"sentence fragment, project content"},
+{"id":"t632","label":"template","reason":"generic label, fits any spec"},
+{"id":"t633","label":"not","reason":"box-drawing formatting"},
+{"id":"t634","label":"not","reason":"project-specific sentence"},
+{"id":"t635","label":"not","reason":"sentence fragment, project content"},
+{"id":"t636","label":"not","reason":"project-specific value"},
+{"id":"t637","label":"template","reason":"generic numbered section heading"},
+{"id":"t638","label":"not","reason":"project-specific sentence"},
+{"id":"t639","label":"not","reason":"code"},
+{"id":"t640","label":"not","reason":"mostly hidden content, project-specific"},
+{"id":"t641","label":"not","reason":"sentence fragment, project content"},
+{"id":"t642","label":"not","reason":"names specific page/route"},
+{"id":"t643","label":"not","reason":"project-specific behavior"},
+{"id":"t644","label":"not","reason":"project-specific sentence"},
+{"id":"t645","label":"not","reason":"scenario title"},
+{"id":"t646","label":"not","reason":"scenario line"},
+{"id":"t647","label":"not","reason":"project-specific sentence"},
+{"id":"t648","label":"not","reason":"table formatting"},
+{"id":"t649","label":"not","reason":"tree diagram, project content"},
+{"id":"t650","label":"not","reason":"scenario line"}]

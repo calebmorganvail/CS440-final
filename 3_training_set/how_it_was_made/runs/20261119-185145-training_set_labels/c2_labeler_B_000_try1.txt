@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t401",
+  "pattern": "running app.",
+  "example": "running app.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t402",
+  "pattern": "- **when** a <x> websocket event is received",
+  "example": "- **WHEN** a `planner_error` WebSocket event is received",
+  "tool": "openspec"
+ },
+ {
+  "id": "t403",
+  "pattern": "problems/",
+  "example": "problems/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t404",
+  "pattern": "#### scenario: toast in dark mode",
+  "example": "#### Scenario: Toast in dark mode",
+  "tool": "openspec"
+ },
+ {
+  "id": "t405",
+  "pattern": "│ changes: │",
+  "example": "│ Changes:                                                        │",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t406",
+  "pattern": "### <n>.<n> control blocks",
+  "example": "### 4.2 Control Blocks",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t407",
+  "pattern": "#### scenario: ssrf protection",
+  "example": "#### Scenario: SSRF protection",
+  "tool": "openspec"
+ },
+ {
+  "id": "t408",
+  "pattern": "| query | <x> |",
+  "example": "| QUERY | `fact_bus_query` |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t409",
+  "pattern": "### summary",
+  "example": "### Summary",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t410",
+  "pattern": "* a toml file must be a valid utf-<n> encoded unicode document.",
+  "example": "* A TOML file must be a valid UTF-8 encoded Unicode document.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t411",
+  "pattern": "- **fr-<n>**: system may allow skipping steps only when the user's prompt clearly indicates it's unnecessary (e.g., trivial fix, quick prototype), with a warning logged in the audit trail.",
+  "example": "- **FR-034**: System MAY allow skipping steps only when the user's prompt clearly indicates it's unnecessary (e.g., trivial fix, quick prototype), with a warning logged in the audit trail.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t412",
+  "pattern": "#### scenario: selectresult maps selected columns to their types",
+  "example": "#### Scenario: SelectResult Maps Selected Columns to Their Types",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t413",
+  "pattern": "- **framework**: next.js <n> (app router)",
+  "example": "- **Framework**: Next.js 14 (App Router)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t414",
+  "pattern": "remove_from_delegation_pool_action()",
+  "example": "remove_from_delegation_pool_action()",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t415",
+  "pattern": "## execution notes",
+  "example": "## Execution Notes",
+  "tool": "conductor"
+ },
+ {
+  "id": "t416",
+  "pattern": "- **when** the migration is complete",
+  "example": "- **WHEN** the migration is complete",
+  "tool": "openspec"
+ },
+ {
+  "id": "t417",
+  "pattern": "### <n>.<n> 认证 api",
+  "example": "### 3.1 认证 API",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t418",
+  "pattern": "litellm_settings:",
+  "example": "litellm_settings:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t419",
+  "pattern": "another thing to note is that both the tags <x> and <x> are",
+  "example": "Another thing to note is that both the tags `0x00000000` and `0xffffffff` are",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t420",
+  "pattern": "product: product",
+  "example": "product: Product",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t421",
+  "pattern": "- **when** the application is running",
+  "example": "- **WHEN** the application is running",
+  "tool": "openspec"
+ },
+ {
+  "id": "t422",
+  "pattern": "requested_at timestamptz not null default now(),",
+  "example": "requested_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),",
+  "tool": "openspec"
+ },
+ {
+  "id": "t423",
+  "pattern": "### requirement: 源码插件 adminservice 不使用字符串式管理能力声明",
+  "example": "### Requirement: 源码插件 AdminService 不使用字符串式管理能力声明",
+  "tool": "openspec"
+ },
+ {
+  "id": "t424",
+  "pattern": "## expected behavior",
+  "example": "## Expected Behavior",
+  "tool": "speckit"
+ },
+ {
+  "id": "t425",
+  "pattern": "cada servicio instrumentado tiene su propio <x>",
+  "example": "Cada servicio instrumentado tiene su propio `apps/<svc>/src/<svc>/metrics.py`",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t401","label":"not","reason":"project-specific fragment, no template meaning"},{"id":"t402","label":"not","reason":"scenario line with project-specific event"},{"id":"t403","label":"not","reason":"directory name, project-specific"},{"id":"t404","label":"not","reason":"scenario title, project-specific"},{"id":"t405","label":"not","reason":"box-drawing formatting with a label"},{"id":"t406","label":"template","reason":"generic numbered section heading"},{"id":"t407","label":"not","reason":"scenario title naming specific topic"},{"id":"t408","label":"not","reason":"table row with project-specific value"},{"id":"t409","label":"template","reason":"generic section heading"},{"id":"t410","label":"not","reason":"project-specific content sentence"},{"id":"t411","label":"not","reason":"numbered requirement item"},{"id":"t412","label":"not","reason":"scenario title, project-specific"},{"id":"t413","label":"template","reason":"field label with filled-in value"},{"id":"t414","label":"not","reason":"code"},{"id":"t415","label":"template","reason":"generic section heading"},{"id":"t416","label":"not","reason":"scenario line, only keyword from tool"},{"id":"t417","label":"not","reason":"heading naming specific API component"},{"id":"t418","label":"not","reason":"config code"},{"id":"t419","label":"not","reason":"project-specific prose sentence"},{"id":"t420","label":"not","reason":"code/schema content"},{"id":"t421","label":"not","reason":"scenario line, only keyword from tool"},{"id":"t422","label":"not","reason":"SQL code"},{"id":"t423","label":"not","reason":"requirement title, project-specific"},{"id":"t424","label":"template","reason":"generic section heading"},{"id":"t425","label":"not","reason":"project-specific sentence"}]

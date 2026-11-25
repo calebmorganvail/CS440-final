@@ -1,0 +1,97 @@
+Label these lines:
+
+[
+ {
+  "id": "t614",
+  "pattern": "constitution.",
+  "example": "constitution.",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "sentence fragment, not meaningful structure",
+  "label_B": "template",
+  "reason_B": "Generic word from speckit template"
+ },
+ {
+  "id": "t653",
+  "pattern": "- **extensibility:**",
+  "example": "- **Extensibility:**",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "bare bold label, project-specific extensibility point",
+  "label_B": "template",
+  "reason_B": "generic label, no project content"
+ },
+ {
+  "id": "t656",
+  "pattern": "## when to use each operation",
+  "example": "## When to Use Each Operation",
+  "tool": "adhoc_other",
+  "label_A": "not",
+  "reason_A": "heading about project-specific operations",
+  "label_B": "template",
+  "reason_B": "generic section heading"
+ },
+ {
+  "id": "t681",
+  "pattern": "**independent test**: can be fully tested by deleting a task and verifying it no longer appears.",
+  "example": "**Independent Test**: Can be fully tested by deleting a task and verifying it no longer appears.",
+  "tool": "speckit",
+  "label_A": "template",
+  "reason_A": "speckit template field label with generic boilerplate",
+  "label_B": "not",
+  "reason_B": "Project-specific test description"
+ },
+ {
+  "id": "t701",
+  "pattern": "capacity",
+  "example": "capacity",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "domain-specific bare word",
+  "label_B": "template",
+  "reason_B": "generic section name"
+ },
+ {
+  "id": "t737",
+  "pattern": "**why this priority**: core task creation and viewing is the primary value proposition. users need to add and see tasks before they can manage them.",
+  "example": "**Why this priority**: Core task creation and viewing is the primary value proposition. Users need to add and see tasks before they can manage them.",
+  "tool": "speckit",
+  "label_A": "template",
+  "reason_A": "template field label with generic rationale",
+  "label_B": "not",
+  "reason_B": "project-specific rationale sentence"
+ },
+ {
+  "id": "t744",
+  "pattern": "#### system reliability",
+  "example": "#### System Reliability",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "specific component heading",
+  "label_B": "template",
+  "reason_B": "generic section heading"
+ },
+ {
+  "id": "t782",
+  "pattern": "this starts:",
+  "example": "This starts:",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "ordinary sentence fragment, not template",
+  "label_B": "template",
+  "reason_B": "generic short lead-in line"
+ },
+ {
+  "id": "t784",
+  "pattern": "> **status:** draft v<n>.<n> — qa-hardened (<n> consistency fixes: diagram, ports, interfaces, numbering)",
+  "example": "> **Status:** Draft v2.2 — QA-hardened (8 consistency fixes: diagram, ports, interfaces, numbering)",
+  "tool": "docs_embedded",
+  "label_A": "not",
+  "reason_A": "project-specific status with details",
+  "label_B": "template",
+  "reason_B": "field label with filled-in value"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t614","label":"template","reason":"Generic word from speckit template, no project content"},{"id":"t653","label":"template","reason":"Generic bare label, no project content"},{"id":"t656","label":"template","reason":"Generic section heading, fits any spec"},{"id":"t681","label":"template","reason":"Speckit field label with generic boilerplate, fits any spec"},{"id":"t701","label":"template","reason":"Generic bare word section name"},{"id":"t737","label":"not","reason":"Project-specific rationale sentence about task creation"},{"id":"t744","label":"template","reason":"Generic section heading, fits any spec"},{"id":"t782","label":"not","reason":"Ordinary sentence fragment, project prose"},{"id":"t784","label":"not","reason":"Status with project-specific details about fixes"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t151",
+  "pattern": "--port <n>",
+  "example": "--port 4000",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t152",
+  "pattern": "<n>. **given** 用户选中了一个素材，**when** 用户点击\"下载\"按钮，**then** 该素材文件应该被下载到用户的本地设备",
+  "example": "5. **Given** 用户选中了一个素材，**When** 用户点击\"下载\"按钮，**Then** 该素材文件应该被下载到用户的本地设备",
+  "tool": "speckit"
+ },
+ {
+  "id": "t153",
+  "pattern": "paperclip ships **default agents** that demonstrate full integration: progress tracking, cost instrumentation, and a **paperclip skill** (a claude code skill for interacting with the paperclip api) for task management. these serve as both useful defaults and reference implementations for adapter authors.",
+  "example": "Paperclip ships **default agents** that demonstrate full integration: progress tracking, cost instrumentation, and a **Paperclip skill** (a Claude Code skill for interacting with the Paperclip API) for task management. These serve as both useful defaults and reference implementations for adapter authors.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t154",
+  "pattern": "#### map",
+  "example": "#### Map",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t155",
+  "pattern": "#### scenario: user opens settings",
+  "example": "#### Scenario: User opens settings",
+  "tool": "openspec"
+ },
+ {
+  "id": "t156",
+  "pattern": "#### scenario: unsupported file format",
+  "example": "#### Scenario: Unsupported file format",
+  "tool": "openspec"
+ },
+ {
+  "id": "t157",
+  "pattern": "### observability",
+  "example": "### Observability",
+  "tool": "speckit"
+ },
+ {
+  "id": "t158",
+  "pattern": "| <x> | hero headlines | <x> |",
+  "example": "| `--sov-text-display` | Hero headlines | `clamp(2.5rem, 7vw, 5rem)` |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t159",
+  "pattern": "google_client_secret=...",
+  "example": "GOOGLE_CLIENT_SECRET=...",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t160",
+  "pattern": "- adding new endpoints",
+  "example": "- Adding new endpoints",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t161",
+  "pattern": "## learnings",
+  "example": "## Learnings",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t162",
+  "pattern": "text: str | none = none",
+  "example": "text: str | None = None",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t163",
+  "pattern": "#### scenario: batching by word limit",
+  "example": "#### Scenario: Batching by word limit",
+  "tool": "openspec"
+ },
+ {
+  "id": "t164",
+  "pattern": "- **sc-<n>**: users can start a conversation with an accepted connection in <n> clicks or less",
+  "example": "- **SC-001**: Users can start a conversation with an accepted connection in 2 clicks or less",
+  "tool": "speckit"
+ },
+ {
+  "id": "t165",
+  "pattern": "- **when** <x> is called again",
+  "example": "- **WHEN** `start()` is called again",
+  "tool": "openspec"
+ },
+ {
+  "id": "t166",
+  "pattern": "|-----|-------------|",
+  "example": "|-----|-------------|",
+  "tool": "openspec"
+ },
+ {
+  "id": "t167",
+  "pattern": "<n>. execute command-specific workflow.",
+  "example": "5. Execute command-specific workflow.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t168",
+  "pattern": "### behavioral changes",
+  "example": "### Behavioral Changes",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t169",
+  "pattern": "|----------|------|--------|------|",
+  "example": "|----------|------|--------|------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t170",
+  "pattern": "- **sc-<n>**: the <x> expert always puts route-reflector-client under address-family on rr<n>, never at global bgp level — validated by config parse.",
+  "example": "- **SC-003**: The `frr` expert ALWAYS puts route-reflector-client under address-family on RR1, never at global BGP level — validated by config parse.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t171",
+  "pattern": "| column | type | constraints |",
+  "example": "| Column | Type | Constraints |",
+  "tool": "openspec"
+ },
+ {
+  "id": "t172",
+  "pattern": "## limitations (v<n>)",
+  "example": "## Limitations (V1)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t173",
+  "pattern": "- **required**: no",
+  "example": "- **Required**: No",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t174",
+  "pattern": "_ = <x>] # new variable x is local to the comprehension",
+  "example": "_ = [x for x in [2]]            # new variable x is local to the comprehension",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t175",
+  "pattern": "## <n>. 기술 스택 (tech stack)",
+  "example": "## 2. 기술 스택 (Tech Stack)",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t151","label":"not","reason":"CLI flag with value, project-specific code"},
+{"id":"t152","label":"not","reason":"Scenario line with project content"},
+{"id":"t153","label":"not","reason":"Project-specific prose about Paperclip"},
+{"id":"t154","label":"not","reason":"Heading naming specific project component"},
+{"id":"t155","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t156","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t157","label":"template","reason":"Generic section heading"},
+{"id":"t158","label":"not","reason":"Table row with project design tokens"},
+{"id":"t159","label":"not","reason":"Environment variable code"},
+{"id":"t160","label":"not","reason":"Project-specific list item"},
+{"id":"t161","label":"template","reason":"Generic section heading"},
+{"id":"t162","label":"not","reason":"Code"},
+{"id":"t163","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t164","label":"not","reason":"Numbered success criterion with project content"},
+{"id":"t165","label":"not","reason":"Scenario line with project-specific call"},
+{"id":"t166","label":"not","reason":"Table separator formatting"},
+{"id":"t167","label":"not","reason":"Project-specific workflow step sentence"},
+{"id":"t168","label":"template","reason":"Generic section heading"},
+{"id":"t169","label":"not","reason":"Table separator formatting"},
+{"id":"t170","label":"not","reason":"Numbered criterion with project content"},
+{"id":"t171","label":"template","reason":"Generic table header columns"},
+{"id":"t172","label":"template","reason":"Generic limitations heading"},
+{"id":"t173","label":"template","reason":"Field label with filled value"},
+{"id":"t174","label":"not","reason":"Code"},
+{"id":"t175","label":"template","reason":"Generic tech stack heading"}]

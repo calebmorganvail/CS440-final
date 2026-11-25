@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1526",
+  "pattern": "public function categorizeregex(record {}<x> dataset, string fieldname, regexp:regexp<x> regexarray, typedesc<record {}> returntype = <>) returns returntype<x><x>|error;",
+  "example": "public function categorizeRegex(record {}[] dataset, string fieldName, regexp:RegExp[] regexArray, typedesc<record {}> returnType = <>) returns returnType[][]|Error;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1527",
+  "pattern": "- **when** <x> is executed for <x>",
+  "example": "- **WHEN** `api migrate down` is executed for `0005_seed_pricing`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1528",
+  "pattern": "#### scenario: request-path selection skips inline usage refresh",
+  "example": "#### Scenario: Request-path selection skips inline usage refresh",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1529",
+  "pattern": "\"is_active\": true,",
+  "example": "\"is_active\": true,",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1530",
+  "pattern": "**why this priority**: core functionality for tracking task completion status.",
+  "example": "**Why this priority**: Core functionality for tracking task completion status.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1531",
+  "pattern": "|------|------|-------|------|",
+  "example": "|------|------|-------|------|",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1532",
+  "pattern": "**status**: done",
+  "example": "**Status**: Done",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1533",
+  "pattern": "|-----|--------|-----------|------------|",
+  "example": "|-----|--------|-----------|------------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1534",
+  "pattern": "the exact layout of the data depends on the data structure type stored in the",
+  "example": "The exact layout of the data depends on the data structure type stored in the",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1535",
+  "pattern": "await page.goto('/contact');",
+  "example": "await page.goto('/contact');",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1536",
+  "pattern": "### week <n>: polish & deploy",
+  "example": "### Week 4: Polish & Deploy",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1537",
+  "pattern": "- **subscription revoke events:** when a user revokes app authorization",
+  "example": "- **Subscription revoke events:** When a user revokes app authorization",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1538",
+  "pattern": "### requirement: password security",
+  "example": "### Requirement: Password Security",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1539",
+  "pattern": "- 維護大廳狀態：玩家、房間、每個房間綁定的遊戲版本等。",
+  "example": "- 維護大廳狀態：玩家、房間、每個房間綁定的遊戲版本等。",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1540",
+  "pattern": "## solution",
+  "example": "## Solution",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1541",
+  "pattern": "# utils module specification",
+  "example": "# Utils Module Specification",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1542",
+  "pattern": "- **fr-<n>**: system must support route-to-policy mapping using metadata keys from envoy",
+  "example": "- **FR-008**: System MUST support route-to-policy mapping using metadata keys from Envoy",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1543",
+  "pattern": "- atualizar <x>",
+  "example": "- Atualizar `cloudflare/cloudflared:latest`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1544",
+  "pattern": "phone: string;",
+  "example": "phone: string;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1545",
+  "pattern": "| ------ | ---------------------------------------------------------- |",
+  "example": "| ------ | ---------------------------------------------------------- |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1546",
+  "pattern": "line two",
+  "example": "line two",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1547",
+  "pattern": "└─────────────────────────────┘",
+  "example": "└─────────────────────────────┘",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1548",
+  "pattern": "- generate efficient options types with string parsing and formatting support.",
+  "example": "- generate efficient options types with string parsing and formatting support.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1549",
+  "pattern": "### key entities",
+  "example": "### Key Entities",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1550",
+  "pattern": "- **and** it shall add skills for newly selected agents",
+  "example": "- **AND** it SHALL add skills for newly selected agents",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1526","label":"not","reason":"code signature"},
+{"id":"t1527","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t1528","label":"not","reason":"scenario title specific to project"},
+{"id":"t1529","label":"not","reason":"code/JSON"},
+{"id":"t1530","label":"not","reason":"project-specific sentence after template label"},
+{"id":"t1531","label":"not","reason":"table formatting"},
+{"id":"t1532","label":"template","reason":"field label with generic value"},
+{"id":"t1533","label":"not","reason":"table formatting"},
+{"id":"t1534","label":"not","reason":"project-specific prose"},
+{"id":"t1535","label":"not","reason":"code"},
+{"id":"t1536","label":"not","reason":"project-specific plan heading"},
+{"id":"t1537","label":"not","reason":"project-specific content"},
+{"id":"t1538","label":"not","reason":"requirement title"},
+{"id":"t1539","label":"not","reason":"project-specific sentence"},
+{"id":"t1540","label":"template","reason":"generic section heading"},
+{"id":"t1541","label":"not","reason":"names specific module"},
+{"id":"t1542","label":"not","reason":"ID'd requirement item"},
+{"id":"t1543","label":"not","reason":"mostly hidden project content"},
+{"id":"t1544","label":"not","reason":"code"},
+{"id":"t1545","label":"not","reason":"table formatting"},
+{"id":"t1546","label":"not","reason":"project-specific content"},
+{"id":"t1547","label":"not","reason":"box-drawing formatting"},
+{"id":"t1548","label":"not","reason":"project-specific sentence"},
+{"id":"t1549","label":"template","reason":"generic template heading"},
+{"id":"t1550","label":"not","reason":"scenario line with project content"}]

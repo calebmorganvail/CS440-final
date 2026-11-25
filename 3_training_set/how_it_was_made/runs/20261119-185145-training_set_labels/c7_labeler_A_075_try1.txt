@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1476",
+  "pattern": "indicator.",
+  "example": "indicator.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1477",
+  "pattern": "#### scenario: per-project override",
+  "example": "#### Scenario: Per-project override",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1478",
+  "pattern": "- how does fifo logic handle inventory with same createddate? (secondary sort by id ensures deterministic ordering)",
+  "example": "- How does FIFO logic handle inventory with same CreatedDate? (Secondary sort by Id ensures deterministic ordering)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1479",
+  "pattern": "─────────────────────────────────────────────",
+  "example": "─────────────────────────────────────────────",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1480",
+  "pattern": "### <n>.<n> issue",
+  "example": "### 3.1 Issue",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1481",
+  "pattern": "- **then** readme shall include <x> command",
+  "example": "- **THEN** README SHALL include `workspace list-pocketbase` command",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1482",
+  "pattern": "- **when** a client sends a valid websocket <x> request and no active accounts are available",
+  "example": "- **WHEN** a client sends a valid websocket `response.create` request and no active accounts are available",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1483",
+  "pattern": "- new feature development",
+  "example": "- New feature development",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1484",
+  "pattern": "- **sc-<n>**: **<n>/<n>** files mapped in inventory.",
+  "example": "- **SC-001**: **34/34** files mapped in inventory.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1485",
+  "pattern": "- si alerta y no haces nada → eliminar o ajustar",
+  "example": "- Si alerta y no haces nada → eliminar o ajustar",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1486",
+  "pattern": "- **then** an <x> is thrown",
+  "example": "- **THEN** an `IllegalArgumentException` is thrown",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1487",
+  "pattern": "skill_name text not null,",
+  "example": "skill_name TEXT NOT NULL,",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1488",
+  "pattern": "severity: warning",
+  "example": "severity: warning",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1489",
+  "pattern": "- **and** the response body is <x>",
+  "example": "- **AND** the response body is `{ \"result\": \"ok\" }`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1490",
+  "pattern": "### impact",
+  "example": "### Impact",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1491",
+  "pattern": "│ ├── api.ts # api client",
+  "example": "│   ├── api.ts              # API client",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1492",
+  "pattern": "\"jobtype\": { \"name\": \"full time\" }",
+  "example": "\"jobtype\": { \"name\": \"Full time\" }",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1493",
+  "pattern": "#### scenario: consulta libre con seleccion de medico",
+  "example": "#### Scenario: Consulta libre con seleccion de medico",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1494",
+  "pattern": "### refactoring phases",
+  "example": "### Refactoring Phases",
+  "tool": "kitty_specs"
+ },
+ {
+  "id": "t1495",
+  "pattern": "│ └── messages.db # sqlite database (messages, chats, scheduled_tasks, task_run_logs, registered_groups, sessions, router_state)",
+  "example": "│   └── messages.db                # SQLite database (messages, chats, scheduled_tasks, task_run_logs, registered_groups, sessions, router_state)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1496",
+  "pattern": "### known issues",
+  "example": "### Known Issues",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1497",
+  "pattern": "- **then** intent is classified as \"validity\"",
+  "example": "- **THEN** intent is classified as \"VALIDITY\"",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1498",
+  "pattern": "git checkout -b release/v<n>.<n>.<n>.<n>",
+  "example": "git checkout -b release/v0.0.0.0",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1499",
+  "pattern": "- medium (default)",
+  "example": "- Medium (default)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1500",
+  "pattern": "### requirement: frontend status polling",
+  "example": "### Requirement: Frontend Status Polling",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1476","label":"not","reason":"Fragment, project-specific sentence tail"},
+{"id":"t1477","label":"not","reason":"Scenario title, rule 6"},
+{"id":"t1478","label":"not","reason":"Project-specific edge case sentence"},
+{"id":"t1479","label":"not","reason":"Formatting line, no words"},
+{"id":"t1480","label":"template","reason":"Generic numbered heading 'Issue'"},
+{"id":"t1481","label":"not","reason":"Scenario line with project content"},
+{"id":"t1482","label":"not","reason":"Scenario line with project content"},
+{"id":"t1483","label":"not","reason":"Project-specific list item"},
+{"id":"t1484","label":"not","reason":"ID'd success criterion item"},
+{"id":"t1485","label":"not","reason":"Project's own content, non-English sentence"},
+{"id":"t1486","label":"not","reason":"Scenario line with project content"},
+{"id":"t1487","label":"not","reason":"Code, SQL"},
+{"id":"t1488","label":"not","reason":"Code/config line"},
+{"id":"t1489","label":"not","reason":"Scenario line with project content"},
+{"id":"t1490","label":"template","reason":"Generic section heading"},
+{"id":"t1491","label":"not","reason":"Directory tree code"},
+{"id":"t1492","label":"not","reason":"Code, JSON"},
+{"id":"t1493","label":"not","reason":"Scenario title, rule 6"},
+{"id":"t1494","label":"not","reason":"Project-specific heading about refactoring"},
+{"id":"t1495","label":"not","reason":"Directory tree code"},
+{"id":"t1496","label":"template","reason":"Generic section heading"},
+{"id":"t1497","label":"not","reason":"Scenario line with project content"},
+{"id":"t1498","label":"not","reason":"Code, shell command"},
+{"id":"t1499","label":"not","reason":"Project-specific list item"},
+{"id":"t1500","label":"not","reason":"Requirement title, rule 6"}]

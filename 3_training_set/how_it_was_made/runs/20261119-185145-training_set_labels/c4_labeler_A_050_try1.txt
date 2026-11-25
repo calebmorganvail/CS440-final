@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t851",
+  "pattern": "- parse triviaquestion json response with fields: questiontext, option<n>, option<n>, option<n>, option<n>, environment",
+  "example": "- Parse TriviaQuestion JSON response with fields: questionText, option1, option2, option3, option4, environment",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t852",
+  "pattern": "### integration tests (backend)",
+  "example": "### Integration Tests (Backend)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t853",
+  "pattern": "pub mod generators; // test data generators",
+  "example": "pub mod generators;    // Test data generators",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t854",
+  "pattern": "**estimated build time:** <n> days",
+  "example": "**Estimated build time:** 2 days",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t855",
+  "pattern": "│ ├── sam/",
+  "example": "│   ├── sam/",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t856",
+  "pattern": "create: vi.fn().mockresolvedvalue({",
+  "example": "create: vi.fn().mockResolvedValue({",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t857",
+  "pattern": "### requirement: homepage shall display <n> kpi cards from existing endpoints",
+  "example": "### Requirement: HomePage SHALL display 3 KPI cards from existing endpoints",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t858",
+  "pattern": "first-class okf concepts.",
+  "example": "first-class OKF concepts.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t859",
+  "pattern": "y int",
+  "example": "y          Int",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t860",
+  "pattern": "const now = new date();",
+  "example": "const now = new Date();",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t861",
+  "pattern": "- relacion con canon global: derivada de <n>-inv-spec.md",
+  "example": "- Relacion con canon global: derivada de 001-inv-spec.md",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t862",
+  "pattern": "## faq",
+  "example": "## FAQ",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t863",
+  "pattern": "<n>. **session state updates**: after every section write",
+  "example": "5. **Session state updates**: After every section write",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t864",
+  "pattern": "the verticaltabcontent prop causes the content within the tab to be arranged vertically.",
+  "example": "The verticalTabContent prop causes the content within the tab to be arranged vertically.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t865",
+  "pattern": "- **fr-<n>**: all token tracking credentials (anthropic_api_key) must",
+  "example": "- **FR-016**: All token tracking credentials (ANTHROPIC_API_KEY) MUST",
+  "tool": "speckit"
+ },
+ {
+  "id": "t866",
+  "pattern": "<x> shall be an enum with at least: <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>.",
+  "example": "`ErrorCode` SHALL be an enum with at least: `NOT_YOUR_TURN`, `WRONG_PHASE`, `MATCH_NOT_ACTIVE`, `ENERGY_ALREADY_ATTACHED`, `BENCH_FULL`, `INSUFFICIENT_ENERGY`, `CANNOT_ATTACK_FIRST_TURN`, `POKEMON_ASLEEP`, `POKEMON_PARALYZED`, `RETREAT_ALREADY_USED`, `SUPPORTER_ALREADY_PLAYED`, `EVOLVE_NOT_ALLOWED`, `CARD_NOT_IN_HAND`, `INVALID_TARGET`, `KNOCKOUT_REPLACEMENT_REQUIRED`.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t867",
+  "pattern": "> **completed phases**: <x>(./archive.md)",
+  "example": "> **Completed phases**: [ARCHIVE.md](./ARCHIVE.md)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t868",
+  "pattern": "└── packages/",
+  "example": "└── packages/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t869",
+  "pattern": "## <n>. error handling",
+  "example": "## 6. Error Handling",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t870",
+  "pattern": "<x>, <x>, <x>, etc.",
+  "example": "`is_external`, `is_disabled`, `modifier_class`, etc.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t871",
+  "pattern": "- <x> type: <x>",
+  "example": "- `AuthStatus` type: `'idle' | 'authenticating' | 'authenticated' | 'unauthenticated'`",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t872",
+  "pattern": "\"details\": {...}",
+  "example": "\"details\": {...}",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t873",
+  "pattern": "- responsive layout",
+  "example": "- Responsive layout",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t874",
+  "pattern": "- **notifications**: chronological list with type-specific icons and unread indicators",
+  "example": "- **Notifications**: Chronological list with type-specific icons and unread indicators",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t875",
+  "pattern": "- 每個 requirement must 至少有一個 <x>",
+  "example": "- 每個 Requirement MUST 至少有一個 `#### Scenario:`",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t851","label":"not","reason":"project-specific content"},{"id":"t852","label":"template","reason":"generic testing section heading"},{"id":"t853","label":"not","reason":"code"},{"id":"t854","label":"template","reason":"field label with filled value"},{"id":"t855","label":"not","reason":"tree formatting with project directory"},{"id":"t856","label":"not","reason":"code"},{"id":"t857","label":"not","reason":"requirement title, project-specific"},{"id":"t858","label":"not","reason":"project-specific sentence"},{"id":"t859","label":"not","reason":"code/schema field"},{"id":"t860","label":"not","reason":"code"},{"id":"t861","label":"not","reason":"project-specific reference"},{"id":"t862","label":"template","reason":"generic section heading"},{"id":"t863","label":"not","reason":"project-specific sentence"},{"id":"t864","label":"not","reason":"project-specific sentence"},{"id":"t865","label":"not","reason":"numbered requirement item"},{"id":"t866","label":"not","reason":"project-specific requirement"},{"id":"t867","label":"template","reason":"field label with filled value"},{"id":"t868","label":"not","reason":"tree formatting"},{"id":"t869","label":"template","reason":"generic numbered section heading"},{"id":"t870","label":"not","reason":"mostly hidden content"},{"id":"t871","label":"not","reason":"mostly hidden, project content"},{"id":"t872","label":"not","reason":"code"},{"id":"t873","label":"not","reason":"project feature item"},{"id":"t874","label":"not","reason":"project-specific content"},{"id":"t875","label":"template","reason":"generic OpenSpec rule instruction"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2576",
+  "pattern": "- **profile setup dialog** — mandatory for new users, editable from sidebar.",
+  "example": "- **Profile Setup Dialog** — mandatory for new users, editable from sidebar.",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2577",
+  "pattern": "|-------|------|---------|",
+  "example": "|-------|------|---------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2578",
+  "pattern": "id: https://trusttasks.org/openvtc/vtc/policies/activate/<n>.<n>",
+  "example": "id: https://trusttasks.org/openvtc/vtc/policies/activate/1.0",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2579",
+  "pattern": "- **when** implementing this change",
+  "example": "- **WHEN** implementing this change",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2580",
+  "pattern": "| id | scenario | handling | stories affected |",
+  "example": "| ID | Scenario | Handling | Stories Affected |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2581",
+  "pattern": "### requirement: real-time message streaming",
+  "example": "### Requirement: Real-time Message Streaming",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2582",
+  "pattern": "## 備考",
+  "example": "## 備考",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2583",
+  "pattern": "network",
+  "example": "network",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2584",
+  "pattern": "chat,",
+  "example": "chat,",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2585",
+  "pattern": "## <n>. edge cases",
+  "example": "## 8. EDGE CASES",
+  "tool": "opencode"
+ },
+ {
+  "id": "t2586",
+  "pattern": "#### scenario: 檔案不存在",
+  "example": "#### Scenario: 檔案不存在",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2587",
+  "pattern": "!<x>(./assets/vision_nebula_inside.png)",
+  "example": "![](./assets/vision_nebula_inside.png)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2588",
+  "pattern": "a function call completes normally after the execution of either a",
+  "example": "A function call completes normally after the execution of either a",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2589",
+  "pattern": "- **then** 系统 shall 向客户端发送 decoderaccelerationdone 通知",
+  "example": "- **THEN** 系统 SHALL 向客户端发送 decoderAccelerationDone 通知",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2590",
+  "pattern": "#### scenario: successful password change",
+  "example": "#### Scenario: Successful password change",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2591",
+  "pattern": "\"status_code\": <n>,",
+  "example": "\"status_code\": 200,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2592",
+  "pattern": "<table class=\"responsive fixed orange\">",
+  "example": "<table class=\"responsive fixed orange\">",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2593",
+  "pattern": "pub total_won_wei: string,",
+  "example": "pub total_won_wei: String,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2594",
+  "pattern": "- follow the existing code-behind pattern in <x> for new methods",
+  "example": "- Follow the existing code-behind pattern in `WorkOrderManage.razor.cs` for new methods",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2595",
+  "pattern": "text: str,",
+  "example": "text: str,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2596",
+  "pattern": "- chat session sharing between users",
+  "example": "- Chat session sharing between users",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2597",
+  "pattern": "│ ├── auth.js # authentication",
+  "example": "│   ├── auth.js        # Authentication",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2598",
+  "pattern": "- <x> dependencies and assumptions identified",
+  "example": "- [x] Dependencies and assumptions identified",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2599",
+  "pattern": "type: bigquery dataset",
+  "example": "type: BigQuery Dataset",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2600",
+  "pattern": "│ ┌─────────────────────┐ ┌─────────────────────┐ │",
+  "example": "│  ┌─────────────────────┐  ┌─────────────────────┐              │",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2576","label":"not","reason":"project-specific UI feature description"},
+{"id":"t2577","label":"not","reason":"table separator formatting"},
+{"id":"t2578","label":"not","reason":"project-specific URL identifier, metadata"},
+{"id":"t2579","label":"not","reason":"scenario line with keyword; project content"},
+{"id":"t2580","label":"template","reason":"generic edge-case table header"},
+{"id":"t2581","label":"not","reason":"named requirement title, project-specific"},
+{"id":"t2582","label":"template","reason":"generic 'notes' heading in Japanese"},
+{"id":"t2583","label":"not","reason":"single word fragment, project content"},
+{"id":"t2584","label":"not","reason":"fragment of project text"},
+{"id":"t2585","label":"template","reason":"generic numbered section heading"},
+{"id":"t2586","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2587","label":"not","reason":"image markup"},
+{"id":"t2588","label":"not","reason":"sentence from specific document"},
+{"id":"t2589","label":"not","reason":"scenario line with project content"},
+{"id":"t2590","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2591","label":"not","reason":"code/JSON"},
+{"id":"t2592","label":"not","reason":"HTML code"},
+{"id":"t2593","label":"not","reason":"code"},
+{"id":"t2594","label":"not","reason":"project-specific sentence"},
+{"id":"t2595","label":"not","reason":"code"},
+{"id":"t2596","label":"not","reason":"project-specific out-of-scope item"},
+{"id":"t2597","label":"not","reason":"directory tree, project-specific"},
+{"id":"t2598","label":"template","reason":"generic checklist item from spec template"},
+{"id":"t2599","label":"not","reason":"specific technology field value"},
+{"id":"t2600","label":"not","reason":"box-drawing formatting"}]

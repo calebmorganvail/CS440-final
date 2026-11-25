@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2926",
+  "pattern": "- <x> requires",
+  "example": "- `promoteLatentToQueued(changeId, ...)` requires",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2927",
+  "pattern": "design.md 를 생성해도 되겠습니까?\"",
+  "example": "design.md 를 생성해도 되겠습니까?\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2928",
+  "pattern": "\"signed_at\": \"<n>-<n>-<n>t<n>:<n>:<n>z\",",
+  "example": "\"signed_at\": \"2026-04-22T12:05:00Z\",",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2929",
+  "pattern": "### <n>.<n> files to create/modify",
+  "example": "### 3.2 Files to Create/Modify",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2930",
+  "pattern": "### technical goals",
+  "example": "### Technical Goals",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2931",
+  "pattern": "required arguments:",
+  "example": "Required arguments:",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2932",
+  "pattern": "dismissaction={{ 'aria-label': 'close' }}",
+  "example": "dismissAction={{ 'aria-label': 'close' }}",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2933",
+  "pattern": "- **when** the schedule fires",
+  "example": "- **WHEN** the schedule fires",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2934",
+  "pattern": "if the field is not provided, the url describes a native sol transfer, and the wallet must include a <x> instruction as the last instruction of the transaction instead.",
+  "example": "If the field is not provided, the URL describes a native SOL transfer, and the wallet must include a `SystemProgram.Transfer` instruction as the last instruction of the transaction instead.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2935",
+  "pattern": "#### scenario: evidence artifact is written with stable schema envelope",
+  "example": "#### Scenario: Evidence artifact is written with stable schema envelope",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2936",
+  "pattern": "- given <x> y <x>",
+  "example": "- GIVEN `expectedChannelId=UC_A` y `activeWriteChannel.id=UC_B`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2937",
+  "pattern": "after installing, run 'claude-phone setup' again.",
+  "example": "After installing, run 'claude-phone setup' again.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2938",
+  "pattern": "#### scenario: toggle completed",
+  "example": "#### Scenario: Toggle completed",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2939",
+  "pattern": "## <n>. build & release",
+  "example": "## 11. Build & Release",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2940",
+  "pattern": "- if the buyer changes a required preference before search results are shown, the latest explicit value must replace the earlier value for the current search.",
+  "example": "- If the buyer changes a required preference before search results are shown, the latest explicit value must replace the earlier value for the current search.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2941",
+  "pattern": "## <n>.<n> 完整性与真实性校验",
+  "example": "## 4.3 完整性与真实性校验",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2942",
+  "pattern": "- <x> **rest api** — full api for agent interaction (hono)",
+  "example": "- [ ] **REST API** — full API for agent interaction (Hono)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2943",
+  "pattern": "the system shall add <x> method to <x> that deserializes json to <x>.",
+  "example": "The system SHALL add `toAbilityDefinitions(String jsonAbilities)` method to `CardMapper` that deserializes JSON to `List<AbilityDefinition>`.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2944",
+  "pattern": "- <x> breadcrumb navigation",
+  "example": "- [ ] Breadcrumb navigation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2945",
+  "pattern": "## <n>. 참여 컴포넌트",
+  "example": "## 3. 참여 컴포넌트",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2946",
+  "pattern": "pub struct cachestats {",
+  "example": "pub struct CacheStats {",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2947",
+  "pattern": "#### scenario: 平台管理员的 token",
+  "example": "#### Scenario: 平台管理员的 token",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2948",
+  "pattern": "width: <n>%;",
+  "example": "width: 100%;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2949",
+  "pattern": "optional client-side tool extension:",
+  "example": "Optional client-side tool extension:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2950",
+  "pattern": "<n>. parse command and global options.",
+  "example": "1. Parse command and global options.",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2926","label":"not","reason":"Mentions specific function; project content"},
+{"id":"t2927","label":"not","reason":"Project-specific sentence/prompt"},
+{"id":"t2928","label":"not","reason":"JSON code line"},
+{"id":"t2929","label":"template","reason":"Generic section heading"},
+{"id":"t2930","label":"template","reason":"Generic section heading"},
+{"id":"t2931","label":"template","reason":"Generic label"},
+{"id":"t2932","label":"not","reason":"Code"},
+{"id":"t2933","label":"not","reason":"Scenario line, project-specific"},
+{"id":"t2934","label":"not","reason":"Project-specific sentence"},
+{"id":"t2935","label":"not","reason":"Scenario title"},
+{"id":"t2936","label":"not","reason":"Scenario line with project content"},
+{"id":"t2937","label":"not","reason":"Project-specific sentence"},
+{"id":"t2938","label":"not","reason":"Scenario title"},
+{"id":"t2939","label":"template","reason":"Generic numbered section heading"},
+{"id":"t2940","label":"not","reason":"Project-specific requirement sentence"},
+{"id":"t2941","label":"not","reason":"Specific heading about integrity verification"},
+{"id":"t2942","label":"not","reason":"Names specific technology/feature"},
+{"id":"t2943","label":"not","reason":"Project-specific requirement"},
+{"id":"t2944","label":"not","reason":"Project-specific checklist item"},
+{"id":"t2945","label":"template","reason":"Generic heading: participating components"},
+{"id":"t2946","label":"not","reason":"Code"},
+{"id":"t2947","label":"not","reason":"Scenario title"},
+{"id":"t2948","label":"not","reason":"Code"},
+{"id":"t2949","label":"not","reason":"Project-specific sentence"},
+{"id":"t2950","label":"not","reason":"Project-specific step"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2901",
+  "pattern": "the below samples do not represent the definitive props of the final implemented component, but represent the ideal final implementations. can be subject to change during the implementation phase.",
+  "example": "The below samples do not represent the definitive props of the final implemented component, but represent the ideal final implementations. Can be subject to change during the implementation phase.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2902",
+  "pattern": "## module discovery",
+  "example": "## Module Discovery",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2903",
+  "pattern": "| 安全 | 对翻译 sa 暴露字段收敛为 nodeid、text、version；日志不打印原文/译文，只打印 nodeid、长度、错误码，ui 内部可附带 scope/changetype/sourcetype | 代码审查/单测 | review.md |",
+  "example": "| 安全 | 对翻译 SA 暴露字段收敛为 nodeId、text、version；日志不打印原文/译文，只打印 nodeId、长度、错误码，UI 内部可附带 scope/changeType/sourceType | 代码审查/单测 | review.md |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2904",
+  "pattern": "## convention",
+  "example": "## Convention",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2905",
+  "pattern": "**example <n>:**",
+  "example": "**Example 1:**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2906",
+  "pattern": "<n>. <x> → <x> sets <x>.",
+  "example": "4. `VercelApiClient.deploy()` → `buildClientOptions()` sets `path: 'public'`.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2907",
+  "pattern": "<n>. return <x> on success",
+  "example": "6. Return `204 No Content` on success",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2908",
+  "pattern": "| --------- | ----- | --------------------- |",
+  "example": "| --------- | ----- | --------------------- |",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2909",
+  "pattern": "## event mapping",
+  "example": "## Event Mapping",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2910",
+  "pattern": "- タスク分解とバックログ作成",
+  "example": "- タスク分解とバックログ作成",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2911",
+  "pattern": "- e<n>e tests for critical user flows",
+  "example": "- E2E tests for critical user flows",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2912",
+  "pattern": "| **route** | <x> |",
+  "example": "| **Route** | `DELETE /organization/:organizationId/members/:memberId` |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2913",
+  "pattern": "### requirement: user profile page",
+  "example": "### Requirement: User profile page",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2914",
+  "pattern": "<role>",
+  "example": "<role>",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2915",
+  "pattern": "#### scenario: invalid signature",
+  "example": "#### Scenario: Invalid signature",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2916",
+  "pattern": "hint=\"this is a hint message\"",
+  "example": "hint=\"This is a hint message\"",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2917",
+  "pattern": "#### scenario:entity 描述进入 api 文档",
+  "example": "#### Scenario:Entity 描述进入 API 文档",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2918",
+  "pattern": "- **priority**: high",
+  "example": "- **Priority**: High",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2919",
+  "pattern": "canvas {",
+  "example": "Canvas {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2920",
+  "pattern": "#### scenario: network failure",
+  "example": "#### Scenario: Network failure",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2921",
+  "pattern": "<pre><code>&lt;!-- foo --&gt;",
+  "example": "<pre><code>&lt;!-- foo --&gt;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2922",
+  "pattern": "- and success toast appears",
+  "example": "- AND success toast appears",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2923",
+  "pattern": "#### scenario: escape exits config screen",
+  "example": "#### Scenario: Escape exits config screen",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2924",
+  "pattern": "**independent test**: play a round on a touch device (or emulator). submit an answer and verify: (a) the formula is replaced by a compact banner showing the result, (b) the input field stays visible and is not unmounted, (c) when the next round starts <n>.<n>s later, the input field is focused and the virtual keyboard is visible.",
+  "example": "**Independent Test**: Play a round on a touch device (or emulator). Submit an answer and verify: (a) the formula is replaced by a compact banner showing the result, (b) the input field stays visible and is not unmounted, (c) when the next round starts 1.2s later, the input field is focused and the virtual keyboard is visible.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2925",
+  "pattern": "│ │ └─────────────────┘ └─────────────────┘ └─────────────────────────┘ ││",
+  "example": "│   │  └─────────────────┘  └─────────────────┘  └─────────────────────────┘       ││",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2901","label":"template","reason":"generic disclaimer, fits any spec"},
+{"id":"t2902","label":"not","reason":"project-specific module heading"},
+{"id":"t2903","label":"not","reason":"project-specific table row content"},
+{"id":"t2904","label":"template","reason":"generic section heading"},
+{"id":"t2905","label":"template","reason":"generic example label"},
+{"id":"t2906","label":"not","reason":"project-specific numbered step with code"},
+{"id":"t2907","label":"not","reason":"project-specific requirement step"},
+{"id":"t2908","label":"not","reason":"table formatting only"},
+{"id":"t2909","label":"not","reason":"project-specific heading"},
+{"id":"t2910","label":"not","reason":"project-specific content bullet"},
+{"id":"t2911","label":"not","reason":"project-specific bullet content"},
+{"id":"t2912","label":"template","reason":"field label with filled-in value"},
+{"id":"t2913","label":"not","reason":"requirement title, project-specific"},
+{"id":"t2914","label":"not","reason":"mostly placeholder, hidden content"},
+{"id":"t2915","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2916","label":"not","reason":"code"},
+{"id":"t2917","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2918","label":"template","reason":"field label with filled-in value"},
+{"id":"t2919","label":"not","reason":"code"},
+{"id":"t2920","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2921","label":"not","reason":"code/HTML"},
+{"id":"t2922","label":"not","reason":"scenario line, project content"},
+{"id":"t2923","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2924","label":"not","reason":"project-specific test description"},
+{"id":"t2925","label":"not","reason":"box-drawing formatting"}]

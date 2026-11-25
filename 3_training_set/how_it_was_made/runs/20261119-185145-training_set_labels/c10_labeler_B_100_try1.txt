@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2101",
+  "pattern": "| <x> | proceed to the next turn in the current phase | turn completed normally and work can continue |",
+  "example": "| `continue` | Proceed to the next turn in the current phase | Turn completed normally and work can continue |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2102",
+  "pattern": "**script**: <x>",
+  "example": "**Script**: `backend/scripts/create_load_diablo_property.py`",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2103",
+  "pattern": "# project-scaffolding specification",
+  "example": "# project-scaffolding Specification",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2104",
+  "pattern": "### <n>.<n> humanized agent event summaries (optional)",
+  "example": "### 13.6 Humanized Agent Event Summaries (Optional)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2105",
+  "pattern": "- <x> 所有 ac 使用 when/then 格式，可独立测试",
+  "example": "- [x] 所有 AC 使用 WHEN/THEN 格式，可独立测试",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2106",
+  "pattern": "- orphaned data is logged for manual cleanup",
+  "example": "- Orphaned data is logged for manual cleanup",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2107",
+  "pattern": "the payload includes the publication id, post id, and event type. full post content is not included in the webhook payload; use the graphql api to fetch post details.",
+  "example": "The payload includes the publication ID, post ID, and event type. Full post content is not included in the webhook payload; use the GraphQL API to fetch post details.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2108",
+  "pattern": "| env var | purpose |",
+  "example": "| Env Var             | Purpose         |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2109",
+  "pattern": "- update existing mood entries (mood and note only)",
+  "example": "- Update existing mood entries (mood and note only)",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2110",
+  "pattern": "- <x> (uuid, pk)",
+  "example": "- `id` (uuid, PK)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2111",
+  "pattern": "- <x>, <x>, <x> → <x>",
+  "example": "- `<CR>`, `o`, `<2-LeftMouse>` → `jump-to-source`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2112",
+  "pattern": "### constitution compliance",
+  "example": "### Constitution Compliance",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2113",
+  "pattern": "- **then** the ci workflow does not run",
+  "example": "- **THEN** the CI workflow does NOT run",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2114",
+  "pattern": "- bright window/sky backdrop → screen blend blows out",
+  "example": "- Bright window/sky backdrop → screen blend blows out",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2115",
+  "pattern": "+------------------------------------------------------+",
+  "example": "+------------------------------------------------------+",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2116",
+  "pattern": "description?: string;",
+  "example": "description?: string;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2117",
+  "pattern": "- the system has access to date formatting utilities (e.g., datetime.strftime in python)",
+  "example": "- The system has access to date formatting utilities (e.g., datetime.strftime in Python)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2118",
+  "pattern": "**how it works:**",
+  "example": "**How it works:**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2119",
+  "pattern": "- normal",
+  "example": "- normal",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2120",
+  "pattern": "| 항목 | 기술 |",
+  "example": "| 항목 | 기술 |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2121",
+  "pattern": "- converting chapter-component bem classes to tailwind (different styling",
+  "example": "- Converting chapter-component BEM classes to Tailwind (different styling",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2122",
+  "pattern": "ended_at timestamp,",
+  "example": "ended_at TIMESTAMP,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2123",
+  "pattern": "#### scenario: delete fails",
+  "example": "#### Scenario: Delete fails",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2124",
+  "pattern": "- context and problem statement",
+  "example": "- Context and problem statement",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t2125",
+  "pattern": "- <x> all mandatory sections completed",
+  "example": "- [x] All mandatory sections completed",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2101","label":"not","reason":"Table row with project-specific values"},
+{"id":"t2102","label":"template","reason":"Field label with filled-in value"},
+{"id":"t2103","label":"not","reason":"Names specific project capability"},
+{"id":"t2104","label":"not","reason":"Specific feature heading with project content"},
+{"id":"t2105","label":"not","reason":"Project-specific checklist sentence"},
+{"id":"t2106","label":"not","reason":"Project-specific sentence"},
+{"id":"t2107","label":"not","reason":"Project-specific webhook description"},
+{"id":"t2108","label":"template","reason":"Generic table header"},
+{"id":"t2109","label":"not","reason":"Project-specific requirement"},
+{"id":"t2110","label":"not","reason":"Mostly hidden field definition"},
+{"id":"t2111","label":"not","reason":"Keybinding mapping, mostly placeholders"},
+{"id":"t2112","label":"template","reason":"Generic section heading"},
+{"id":"t2113","label":"not","reason":"Scenario line, project content"},
+{"id":"t2114","label":"not","reason":"Project-specific content"},
+{"id":"t2115","label":"not","reason":"Formatting, no words"},
+{"id":"t2116","label":"not","reason":"Code"},
+{"id":"t2117","label":"not","reason":"Project-specific sentence"},
+{"id":"t2118","label":"template","reason":"Generic label"},
+{"id":"t2119","label":"not","reason":"Bare list item, project content"},
+{"id":"t2120","label":"template","reason":"Generic table header (item, technology)"},
+{"id":"t2121","label":"not","reason":"Project-specific content"},
+{"id":"t2122","label":"not","reason":"Code, SQL column"},
+{"id":"t2123","label":"not","reason":"Scenario title"},
+{"id":"t2124","label":"template","reason":"Generic ADR section name"},
+{"id":"t2125","label":"template","reason":"Generic template checklist item"}]

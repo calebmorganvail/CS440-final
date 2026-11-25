@@ -1,0 +1,185 @@
+Label these lines:
+
+[
+ {
+  "id": "t2476",
+  "pattern": "scrollrestoration: true,",
+  "example": "scrollRestoration: true,",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2477",
+  "pattern": "# settings spec delta",
+  "example": "# Settings Spec Delta",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2478",
+  "pattern": "--gap-md: <n>px;",
+  "example": "--gap-md: 12px;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2479",
+  "pattern": "- case-insensitive (stored as lowercase)",
+  "example": "- Case-insensitive (stored as lowercase)",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2480",
+  "pattern": "- database errors",
+  "example": "- Database errors",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2481",
+  "pattern": "### preview pane",
+  "example": "### Preview Pane",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2482",
+  "pattern": "<x>, etc.).",
+  "example": "`useDeleteUser`, etc.).",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2483",
+  "pattern": "- openai는 표준 rfc <n> device code flow를 지원하지 않음 — authorization code + redirect_uri 기반만 지원",
+  "example": "- OpenAI는 표준 RFC 8628 Device Code Flow를 지원하지 않음 — authorization code + redirect_uri 기반만 지원",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2484",
+  "pattern": "- <x> signature: <x>",
+  "example": "- `PayloadFn` signature: `std::function<std::vector<Datum>(uint32_t vec_index)>`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2485",
+  "pattern": "### collection operators (terminal)",
+  "example": "### Collection Operators (Terminal)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2486",
+  "pattern": "- **when** <x> is used",
+  "example": "- **WHEN** `layout=auto` is used",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2487",
+  "pattern": "### requirement: change tracker cleared after successful save",
+  "example": "### Requirement: Change tracker cleared after successful save",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2488",
+  "pattern": "### <n>.<n> 目标",
+  "example": "### 1.1 目标",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2489",
+  "pattern": "# cors",
+  "example": "# CORS",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2490",
+  "pattern": "#### scenario:角色数据范围变更触发缓存失效",
+  "example": "#### Scenario:角色数据范围变更触发缓存失效",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2491",
+  "pattern": "### v<n>",
+  "example": "### v1",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2492",
+  "pattern": "* *sqrt*: <n> bit integer square root. <x>",
+  "example": "* *Sqrt*: 64 bit integer square root. `dst = sqrt(src1)`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2493",
+  "pattern": "## responsive behavior",
+  "example": "## Responsive Behavior",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2494",
+  "pattern": "**independent test**: with a valid user session, a user can load the page and see a list of articles",
+  "example": "**Independent Test**: With a valid user session, a user can load the page and see a list of articles",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2495",
+  "pattern": ".width(<n>)",
+  "example": ".width(280)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2496",
+  "pattern": "addedrules: string<x>;",
+  "example": "addedRules: string[];",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2497",
+  "pattern": "│ ┌─────────────────────────────────────────────────────────────────┐ │",
+  "example": "│  ┌─────────────────────────────────────────────────────────────────┐    │",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2498",
+  "pattern": "new project, no existing code.",
+  "example": "New project, no existing code.",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2499",
+  "pattern": "### backend requirements",
+  "example": "### Backend Requirements",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2500",
+  "pattern": "- ✅ **device manager improvements**",
+  "example": "- ✅ **Device Manager Improvements**",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+I mistakenly called ReportFindings in my last turn, which was the wrong tool for this task. Here are the labels.
+
+[
+{"id":"t2476","label":"not","reason":"code"},
+{"id":"t2477","label":"not","reason":"project-specific title"},
+{"id":"t2478","label":"not","reason":"CSS code"},
+{"id":"t2479","label":"not","reason":"project content"},
+{"id":"t2480","label":"not","reason":"project-specific list item"},
+{"id":"t2481","label":"not","reason":"names a specific component"},
+{"id":"t2482","label":"not","reason":"code fragment, hidden content"},
+{"id":"t2483","label":"not","reason":"project-specific sentence"},
+{"id":"t2484","label":"not","reason":"project-specific code signature"},
+{"id":"t2485","label":"not","reason":"project-specific heading"},
+{"id":"t2486","label":"not","reason":"scenario line with project content"},
+{"id":"t2487","label":"not","reason":"named requirement title"},
+{"id":"t2488","label":"template","reason":"generic goals heading"},
+{"id":"t2489","label":"not","reason":"names a specific technology"},
+{"id":"t2490","label":"not","reason":"scenario title, project content"},
+{"id":"t2491","label":"not","reason":"version heading, project-specific"},
+{"id":"t2492","label":"not","reason":"project-specific description"},
+{"id":"t2493","label":"template","reason":"generic section name"},
+{"id":"t2494","label":"template","reason":"field label with filled value"},
+{"id":"t2495","label":"not","reason":"code"},
+{"id":"t2496","label":"not","reason":"code"},
+{"id":"t2497","label":"not","reason":"box-drawing formatting"},
+{"id":"t2498","label":"not","reason":"project-written sentence"},
+{"id":"t2499","label":"template","reason":"generic section heading"},
+{"id":"t2500","label":"not","reason":"project-specific item"}
+]

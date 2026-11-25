@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2501",
+  "pattern": "|--------|---------------|----------|",
+  "example": "|--------|---------------|----------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2502",
+  "pattern": "- <x> is one of <x>, <x>, <x>, <x>.",
+  "example": "- `Value` is one of `high`, `medium`, `low`, `none`.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2503",
+  "pattern": "- group name: <n>-<n> characters",
+  "example": "- Group name: 1-50 characters",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2504",
+  "pattern": "- <x> — subscribe to channel.",
+  "example": "- `POST /v1/channels/:channel_id/subscribe` — subscribe to channel.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2505",
+  "pattern": "this is the most important portability constraint.",
+  "example": "This is the most important portability constraint.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2506",
+  "pattern": "account_label text,",
+  "example": "account_label TEXT,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2507",
+  "pattern": "<n>. user sends a message via any connected channel",
+  "example": "1. User sends a message via any connected channel",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2508",
+  "pattern": "- 数据库设计",
+  "example": "- 数据库设计",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2509",
+  "pattern": "| columna | tipo | restricciones |",
+  "example": "| Columna | Tipo | Restricciones |",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2510",
+  "pattern": "### database configuration values",
+  "example": "### Database Configuration Values",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2511",
+  "pattern": "fn -> run_agent_attempt(issue, attempt, parent_orchestrator_pid) end",
+  "example": "fn -> run_agent_attempt(issue, attempt, parent_orchestrator_pid) end",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2512",
+  "pattern": "<n>. **given** i have no todo items, **when** i select the \"view all todos\" option, **then** the system displays a message indicating there are no items to show.",
+  "example": "2. **Given** I have no todo items, **When** I select the \"View All Todos\" option, **Then** the system displays a message indicating there are no items to show.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2513",
+  "pattern": "- delete",
+  "example": "- Delete",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2514",
+  "pattern": "decisions resolved during implementation:",
+  "example": "decisions resolved during implementation:",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2515",
+  "pattern": "### requirement: database connection management",
+  "example": "### Requirement: Database connection management",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2516",
+  "pattern": "- name input field",
+  "example": "- Name input field",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2517",
+  "pattern": "│ ├── ui/",
+  "example": "│   ├── ui/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2518",
+  "pattern": "### <n>.<n> access control",
+  "example": "### 3.1 Access Control",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2519",
+  "pattern": "\"type\": \"error\",",
+  "example": "\"type\": \"error\",",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2520",
+  "pattern": "- masked key display showing configured status",
+  "example": "- Masked key display showing configured status",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2521",
+  "pattern": "return profile;",
+  "example": "return profile;",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2522",
+  "pattern": "> <x> 不只是 migration 字段，还要成为 <x> 的正式一部分。",
+  "example": "> `seq` 不只是 migration 字段，还要成为 `LoopRecord` 的正式一部分。",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2523",
+  "pattern": "- message: string",
+  "example": "- message: string",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2524",
+  "pattern": "## estimated effort",
+  "example": "## Estimated Effort",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2525",
+  "pattern": "### observer",
+  "example": "### Observer",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2501","label":"not","reason":"table separator formatting"},
+{"id":"t2502","label":"not","reason":"project-specific sentence with values"},
+{"id":"t2503","label":"not","reason":"project-specific constraint"},
+{"id":"t2504","label":"not","reason":"specific API endpoint description"},
+{"id":"t2505","label":"not","reason":"project-specific sentence"},
+{"id":"t2506","label":"not","reason":"code/SQL"},
+{"id":"t2507","label":"not","reason":"project-specific flow step"},
+{"id":"t2508","label":"template","reason":"generic heading 'database design'"},
+{"id":"t2509","label":"template","reason":"generic table header: column, type, constraints"},
+{"id":"t2510","label":"not","reason":"project-specific heading"},
+{"id":"t2511","label":"not","reason":"code"},
+{"id":"t2512","label":"not","reason":"scenario line with project content"},
+{"id":"t2513","label":"not","reason":"bare project-specific item"},
+{"id":"t2514","label":"template","reason":"generic label for decisions section"},
+{"id":"t2515","label":"not","reason":"numbered/named requirement title"},
+{"id":"t2516","label":"not","reason":"project-specific UI item"},
+{"id":"t2517","label":"not","reason":"directory tree formatting"},
+{"id":"t2518","label":"template","reason":"generic numbered section heading"},
+{"id":"t2519","label":"not","reason":"code/JSON"},
+{"id":"t2520","label":"not","reason":"project-specific content"},
+{"id":"t2521","label":"not","reason":"code"},
+{"id":"t2522","label":"not","reason":"project-specific sentence"},
+{"id":"t2523","label":"not","reason":"field definition, project-specific"},
+{"id":"t2524","label":"template","reason":"generic section heading"},
+{"id":"t2525","label":"not","reason":"component/pattern name heading"}]

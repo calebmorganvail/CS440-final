@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2351",
+  "pattern": "- **注意**: 不需要在这里定义 api 返回值的 interface，hono 会自动推导。",
+  "example": "- **注意**: 不需要在这里定义 API 返回值的 interface，Hono 会自动推导。",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2352",
+  "pattern": "tracking workflows.",
+  "example": "tracking workflows.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2353",
+  "pattern": "- ✅ dockerfile optimizado para node.js <n> lts",
+  "example": "- ✅ Dockerfile optimizado para Node.js 22 LTS",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2354",
+  "pattern": "- listing past maintainers is good for attribution, and kind.",
+  "example": "- Listing past maintainers is good for attribution, and kind.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2355",
+  "pattern": "int options = mqgmo_no_wait;",
+  "example": "int options = MQGMO_NO_WAIT;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2356",
+  "pattern": "**in:**",
+  "example": "**In:**",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2357",
+  "pattern": "**font sizes:**",
+  "example": "**Font Sizes:**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2358",
+  "pattern": "## 主要エンティティ",
+  "example": "## 主要エンティティ",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2359",
+  "pattern": "\"scope\": <x>,",
+  "example": "\"scope\": [\"bench-summary\", \"agent-trace-summary\", \"metrics-rollup\"],",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2360",
+  "pattern": "### <n>.<n> repository structure",
+  "example": "### 4.1 Repository Structure",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2361",
+  "pattern": "(<x>).",
+  "example": "(`9bfea48ce1214cc4470f6f6f8a4e30352cef84e7`).",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2362",
+  "pattern": "**why this priority**: essential for any multi-user system - without authentication, no other features are possible.",
+  "example": "**Why this priority**: Essential for any multi-user system - without authentication, no other features are possible.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2363",
+  "pattern": "\"earliest\": \"<n>-<n>-<n>t<n>:<n>:<n>z\",",
+  "example": "\"earliest\": \"2020-01-02T14:30:00Z\",",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2364",
+  "pattern": "<n>. configure workspace",
+  "example": "3. Configure workspace",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2365",
+  "pattern": "# specification: user authentication with username",
+  "example": "# Specification: User Authentication with Username",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t2366",
+  "pattern": "contents.",
+  "example": "contents.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2367",
+  "pattern": "### requirement: matchstatejparepository has version query",
+  "example": "### Requirement: MatchStateJpaRepository has version query",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2368",
+  "pattern": "max_tokens: int = <n>",
+  "example": "max_tokens: int = 4096",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2369",
+  "pattern": "#### scenario: disk space error",
+  "example": "#### Scenario: Disk space error",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2370",
+  "pattern": "- 使用例",
+  "example": "- 使用例",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2371",
+  "pattern": "#### scenario: json output format",
+  "example": "#### Scenario: JSON output format",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2372",
+  "pattern": "### integration phase summary",
+  "example": "### Integration Phase Summary",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2373",
+  "pattern": "- zip: <x>",
+  "example": "- ZIP: `{absolute_zip_path}::{filename}`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2374",
+  "pattern": "### requirement: 認証済みアプリは accountsetting.locale で shall 表示される",
+  "example": "### Requirement: 認証済みアプリは AccountSetting.locale で SHALL 表示される",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2375",
+  "pattern": "### <n>.<n> compilation targets",
+  "example": "### 4.1 Compilation Targets",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2351","label":"not","reason":"project-specific note about Hono API types"},
+{"id":"t2352","label":"not","reason":"sentence fragment, project content"},
+{"id":"t2353","label":"not","reason":"project-specific Dockerfile/Node.js statement"},
+{"id":"t2354","label":"not","reason":"project-specific prose sentence"},
+{"id":"t2355","label":"not","reason":"code"},
+{"id":"t2356","label":"template","reason":"generic scope label"},
+{"id":"t2357","label":"not","reason":"project-specific design content label"},
+{"id":"t2358","label":"template","reason":"generic heading: key entities"},
+{"id":"t2359","label":"not","reason":"JSON code"},
+{"id":"t2360","label":"template","reason":"generic section heading"},
+{"id":"t2361","label":"not","reason":"mostly hidden content, commit hash"},
+{"id":"t2362","label":"template","reason":"speckit field label with filled value"},
+{"id":"t2363","label":"not","reason":"JSON code"},
+{"id":"t2364","label":"not","reason":"project-specific step"},
+{"id":"t2365","label":"not","reason":"project-specific spec title"},
+{"id":"t2366","label":"not","reason":"sentence fragment, project content"},
+{"id":"t2367","label":"not","reason":"requirement title naming specific component"},
+{"id":"t2368","label":"not","reason":"code"},
+{"id":"t2369","label":"not","reason":"scenario title"},
+{"id":"t2370","label":"template","reason":"generic label: usage examples"},
+{"id":"t2371","label":"not","reason":"scenario title"},
+{"id":"t2372","label":"not","reason":"project-specific phase summary heading"},
+{"id":"t2373","label":"not","reason":"project-specific field with placeholder"},
+{"id":"t2374","label":"not","reason":"requirement title with specific content"},
+{"id":"t2375","label":"not","reason":"project-specific compilation heading"}]

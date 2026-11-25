@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t776",
+  "pattern": "├── handlers/",
+  "example": "├── handlers/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t777",
+  "pattern": "## <n>. 接口契约",
+  "example": "## 8. 接口契约",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t778",
+  "pattern": "- **enhanced comment operations with username integration:**",
+  "example": "- **Enhanced comment operations with username integration:**",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t779",
+  "pattern": "### integration requirements",
+  "example": "### Integration Requirements",
+  "tool": "speckit"
+ },
+ {
+  "id": "t780",
+  "pattern": "- **then** its <x> shall be <x>",
+  "example": "- **THEN** its `entity_id` SHALL be `sensor.electricity_price_import`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t781",
+  "pattern": "the api allows reading and managing comments on maps, enabling collaboration among map viewers and editors.",
+  "example": "The API allows reading and managing comments on maps, enabling collaboration among map viewers and editors.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t782",
+  "pattern": "this starts:",
+  "example": "This starts:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t783",
+  "pattern": "### high risks",
+  "example": "### High Risks",
+  "tool": "speckit"
+ },
+ {
+  "id": "t784",
+  "pattern": "> **status:** draft v<n>.<n> — qa-hardened (<n> consistency fixes: diagram, ports, interfaces, numbering)",
+  "example": "> **Status:** Draft v2.2 — QA-hardened (8 consistency fixes: diagram, ports, interfaces, numbering)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t785",
+  "pattern": "dev: code_*, git_*, build, test, lint, lrm_*",
+  "example": "Dev:       code_*, git_*, build, test, lint, lrm_*",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t786",
+  "pattern": "# ... existing code ...",
+  "example": "# ... existing code ...",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t787",
+  "pattern": "- risk metrics",
+  "example": "- risk metrics",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t788",
+  "pattern": "- colored circular avatars for members",
+  "example": "- Colored circular avatars for members",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t789",
+  "pattern": "|---------|---------|----------|",
+  "example": "|---------|---------|----------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t790",
+  "pattern": "### requirement: about section",
+  "example": "### Requirement: About Section",
+  "tool": "openspec"
+ },
+ {
+  "id": "t791",
+  "pattern": "- <x> - list alerts",
+  "example": "- `GET /alerts` - list alerts",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t792",
+  "pattern": "#### scenario: page background",
+  "example": "#### Scenario: Page background",
+  "tool": "openspec"
+ },
+ {
+  "id": "t793",
+  "pattern": "**step <n> — cascade downstream.**",
+  "example": "**Step 2 — Cascade downstream.**",
+  "tool": "speckit"
+ },
+ {
+  "id": "t794",
+  "pattern": "### triage",
+  "example": "### Triage",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t795",
+  "pattern": "complete, other",
+  "example": "Complete, Other",
+  "tool": "speckit"
+ },
+ {
+  "id": "t796",
+  "pattern": "### key storage",
+  "example": "### Key Storage",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t797",
+  "pattern": "fold_to_raise: number;",
+  "example": "fold_to_raise: number;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t798",
+  "pattern": "backend",
+  "example": "backend",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t799",
+  "pattern": "### requirement: cardinality limits — student_pseudonym forbidden as label",
+  "example": "### Requirement: Cardinality limits — student_pseudonym FORBIDDEN as label",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t800",
+  "pattern": "- **when** compaction runs",
+  "example": "- **WHEN** compaction runs",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t776","label":"not","reason":"directory tree formatting, project-specific"},
+{"id":"t777","label":"template","reason":"generic numbered heading: interface contract"},
+{"id":"t778","label":"not","reason":"project-specific feature content"},
+{"id":"t779","label":"template","reason":"generic section heading"},
+{"id":"t780","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t781","label":"not","reason":"project-specific sentence"},
+{"id":"t782","label":"template","reason":"generic short lead-in line"},
+{"id":"t783","label":"template","reason":"generic risk heading"},
+{"id":"t784","label":"template","reason":"field label with filled-in value"},
+{"id":"t785","label":"not","reason":"project-specific tool listing"},
+{"id":"t786","label":"not","reason":"code comment"},
+{"id":"t787","label":"not","reason":"project-specific list item"},
+{"id":"t788","label":"not","reason":"project-specific UI content"},
+{"id":"t789","label":"not","reason":"table formatting"},
+{"id":"t790","label":"not","reason":"requirement title"},
+{"id":"t791","label":"not","reason":"specific API endpoint"},
+{"id":"t792","label":"not","reason":"scenario title"},
+{"id":"t793","label":"not","reason":"project-specific step content"},
+{"id":"t794","label":"template","reason":"generic section heading"},
+{"id":"t795","label":"not","reason":"fragment of project content"},
+{"id":"t796","label":"not","reason":"heading naming specific component"},
+{"id":"t797","label":"not","reason":"code"},
+{"id":"t798","label":"not","reason":"bare word, project content"},
+{"id":"t799","label":"not","reason":"requirement title with specifics"},
+{"id":"t800","label":"not","reason":"scenario line with project content"}]

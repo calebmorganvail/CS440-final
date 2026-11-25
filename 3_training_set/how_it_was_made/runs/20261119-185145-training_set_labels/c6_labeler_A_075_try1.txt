@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t1276",
+  "pattern": "\"checkpoint\": {",
+  "example": "\"checkpoint\": {",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1277",
+  "pattern": "**reason**: same as above.",
+  "example": "**Reason**: Same as above.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1278",
+  "pattern": "- standard powershell error suppression techniques (erroractionpreference, warningaction, silentlycontinue) are acceptable for non-fatal import warnings",
+  "example": "- Standard PowerShell error suppression techniques (ErrorActionPreference, WarningAction, SilentlyContinue) are acceptable for non-fatal import warnings",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1279",
+  "pattern": "\"id\": \"<n>e<n>-e<n>b-<n>d<n>-a<n>-<n>\",",
+  "example": "\"id\": \"550e8400-e29b-41d4-a716-446655440000\",",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1280",
+  "pattern": "data = response.json()",
+  "example": "data = response.json()",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1281",
+  "pattern": "### <n>.<n> 데이터 모델",
+  "example": "### 3.4 데이터 모델",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1282",
+  "pattern": "- successful logins never count against the limit",
+  "example": "- Successful logins never count against the limit",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1283",
+  "pattern": "- order timestamp",
+  "example": "- Order timestamp",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1284",
+  "pattern": "### shadows & effects",
+  "example": "### Shadows & Effects",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1285",
+  "pattern": "profile.",
+  "example": "profile.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1286",
+  "pattern": "- section footer with description + docs link.",
+  "example": "- Section footer with description + docs link.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1287",
+  "pattern": "| fr-<n> | honour <x> (default <n> internally) by slicing the role set, bounded by a probe cap. | must |",
+  "example": "| FR-7  | Honour `resultsWanted` (default 100 internally) by slicing the role set, bounded by a probe cap. | must |",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1288",
+  "pattern": "category:",
+  "example": "category:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1289",
+  "pattern": "<n>. **multiple queue joins by same user**: session token ensures only one position per user per tatkal window",
+  "example": "4. **Multiple queue joins by same user**: Session token ensures only one position per user per Tatkal window",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1290",
+  "pattern": "\"duration_minutes\": <n>,",
+  "example": "\"duration_minutes\": 45,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1291",
+  "pattern": "max: <n>,",
+  "example": "max: 1,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1292",
+  "pattern": "- add <x> flag parsing",
+  "example": "- Add `--db` flag parsing",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1293",
+  "pattern": "- toc",
+  "example": "- TOC",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1294",
+  "pattern": "### <n>.<n> dashboard (<x>)",
+  "example": "### 3.2 Dashboard (`/`)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1295",
+  "pattern": "- <x> **documentation:**",
+  "example": "- [x] **Documentation:**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1296",
+  "pattern": "### standards",
+  "example": "### Standards",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1297",
+  "pattern": "\"variables\": {",
+  "example": "\"variables\": {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1298",
+  "pattern": "- <x> (jsonb, nullable)",
+  "example": "- `actions_taken_json` (jsonb, nullable)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1299",
+  "pattern": "\"recipients\": [",
+  "example": "\"recipients\": [",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1300",
+  "pattern": "# accessibility",
+  "example": "# Accessibility",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1276","label":"not","reason":"JSON code line"},
+{"id":"t1277","label":"template","reason":"Field label with generic value"},
+{"id":"t1278","label":"not","reason":"Project-specific sentence"},
+{"id":"t1279","label":"not","reason":"JSON code"},
+{"id":"t1280","label":"not","reason":"Code"},
+{"id":"t1281","label":"template","reason":"Generic heading 'data model' in Korean"},
+{"id":"t1282","label":"not","reason":"Project-specific sentence"},
+{"id":"t1283","label":"not","reason":"Project-specific list item"},
+{"id":"t1284","label":"not","reason":"Design-specific heading, project content"},
+{"id":"t1285","label":"not","reason":"Sentence fragment, project content"},
+{"id":"t1286","label":"not","reason":"Project-specific content"},
+{"id":"t1287","label":"not","reason":"Numbered requirement item"},
+{"id":"t1288","label":"template","reason":"Generic field label"},
+{"id":"t1289","label":"not","reason":"Project-specific numbered edge case"},
+{"id":"t1290","label":"not","reason":"JSON code"},
+{"id":"t1291","label":"not","reason":"Code"},
+{"id":"t1292","label":"not","reason":"Project-specific task item"},
+{"id":"t1293","label":"not","reason":"Project-specific list item"},
+{"id":"t1294","label":"not","reason":"Heading naming specific page/route"},
+{"id":"t1295","label":"template","reason":"Generic checklist label"},
+{"id":"t1296","label":"template","reason":"Generic section heading"},
+{"id":"t1297","label":"not","reason":"JSON code"},
+{"id":"t1298","label":"not","reason":"Specific field name, mostly hidden"},
+{"id":"t1299","label":"not","reason":"JSON code"},
+{"id":"t1300","label":"template","reason":"Generic section heading"}
+]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t501",
+  "pattern": "<n>. <x>(#<n>-tech-stack-recommendation)",
+  "example": "15. [Tech Stack Recommendation](#15-tech-stack-recommendation)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t502",
+  "pattern": "page_url text,",
+  "example": "page_url TEXT,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t503",
+  "pattern": "single-reviewer / doc-sweep / emergency exceptions working. the github-side",
+  "example": "single-reviewer / doc-sweep / emergency exceptions working. The GitHub-side",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t504",
+  "pattern": "### requirement: node.js version compatibility",
+  "example": "### Requirement: Node.js version compatibility",
+  "tool": "openspec"
+ },
+ {
+  "id": "t505",
+  "pattern": "changes (step #<n>).",
+  "example": "changes (step #7).",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t506",
+  "pattern": "- format:",
+  "example": "- Format:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t507",
+  "pattern": "#### scenario: refresh action",
+  "example": "#### Scenario: Refresh action",
+  "tool": "openspec"
+ },
+ {
+  "id": "t508",
+  "pattern": "</dropdownmenuitem>",
+  "example": "</DropdownMenuItem>",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t509",
+  "pattern": "config/ # path configuration",
+  "example": "config/               # Path configuration",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t510",
+  "pattern": "### script execution",
+  "example": "### Script Execution",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t511",
+  "pattern": "|------|--------|---------|",
+  "example": "|------|--------|---------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t512",
+  "pattern": "fix: bug fix",
+  "example": "fix: Bug fix",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t513",
+  "pattern": "## <n>. traceability matrix",
+  "example": "## 16. Traceability Matrix",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t514",
+  "pattern": "- bulk add items from activity suggestions",
+  "example": "- Bulk add items from activity suggestions",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t515",
+  "pattern": "**platform:** ios <n>.<n>+",
+  "example": "**Platform:** iOS 18.0+",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t516",
+  "pattern": "- **fr-<n>**: system must allow users to mark tasks as incomplete by id",
+  "example": "- **FR-007**: System MUST allow users to mark tasks as incomplete by ID",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t517",
+  "pattern": "fr-<n>).",
+  "example": "FR-011).",
+  "tool": "speckit"
+ },
+ {
+  "id": "t518",
+  "pattern": "### audit surface",
+  "example": "### Audit Surface",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t519",
+  "pattern": "## api design",
+  "example": "## API Design",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t520",
+  "pattern": "#### scenario: 預設行為",
+  "example": "#### Scenario: 預設行為",
+  "tool": "openspec"
+ },
+ {
+  "id": "t521",
+  "pattern": "| set | members |",
+  "example": "| Set | Members |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t522",
+  "pattern": "├── .env.example # environment template",
+  "example": "├── .env.example                         # Environment template",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t523",
+  "pattern": "active",
+  "example": "active",
+  "tool": "openspec"
+ },
+ {
+  "id": "t524",
+  "pattern": "- **when** the jsonl contains turns with <x> which is absent from the price table",
+  "example": "- **WHEN** the JSONL contains turns with `model: \"claude-opus-5-0\"` which is absent from the price table",
+  "tool": "openspec"
+ },
+ {
+  "id": "t525",
+  "pattern": "- **then** type assertions confirm the primitive type is returned unchanged",
+  "example": "- **THEN** type assertions confirm the primitive type is returned unchanged",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t501","label":"not","reason":"TOC link naming specific section; mostly link markup"},
+{"id":"t502","label":"not","reason":"Code, SQL column definition"},
+{"id":"t503","label":"not","reason":"Project-specific prose sentence fragment"},
+{"id":"t504","label":"not","reason":"Requirement title specific to Node.js"},
+{"id":"t505","label":"not","reason":"Project-specific sentence fragment"},
+{"id":"t506","label":"template","reason":"Generic field label"},
+{"id":"t507","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t508","label":"not","reason":"Code/JSX closing tag"},
+{"id":"t509","label":"not","reason":"Directory tree line with project path comment"},
+{"id":"t510","label":"not","reason":"Heading about specific script execution feature"},
+{"id":"t511","label":"not","reason":"Table formatting, no words"},
+{"id":"t512","label":"not","reason":"Commit type convention line, content-like"},
+{"id":"t513","label":"template","reason":"Generic numbered section heading"},
+{"id":"t514","label":"not","reason":"Project-specific feature bullet"},
+{"id":"t515","label":"template","reason":"Field label with filled-in value"},
+{"id":"t516","label":"not","reason":"Numbered requirement item"},
+{"id":"t517","label":"not","reason":"Fragment with requirement ID"},
+{"id":"t518","label":"not","reason":"Project-specific heading about audit surface"},
+{"id":"t519","label":"template","reason":"Generic section heading"},
+{"id":"t520","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t521","label":"not","reason":"Project-specific table header"},
+{"id":"t522","label":"not","reason":"Directory tree line with comment"},
+{"id":"t523","label":"not","reason":"Single project value word"},
+{"id":"t524","label":"not","reason":"Scenario line with project content"},
+{"id":"t525","label":"not","reason":"Scenario line with project content"}]

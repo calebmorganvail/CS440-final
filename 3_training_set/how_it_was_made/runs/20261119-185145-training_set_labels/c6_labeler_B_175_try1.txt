@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t1376",
+  "pattern": "- test validation errors",
+  "example": "- Test validation errors",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1377",
+  "pattern": "### user story <n> - dry run with --whatif (priority: p<n>)",
+  "example": "### User Story 5 - Dry Run with --whatif (Priority: P2)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1378",
+  "pattern": "│ └── utilities/",
+  "example": "│       └── utilities/",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1379",
+  "pattern": "- on-premise option",
+  "example": "- On-premise option",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1380",
+  "pattern": "- type mismatches",
+  "example": "- Type mismatches",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1381",
+  "pattern": "<n>. **unilateral-empty dust clearance (long empty)**",
+  "example": "2. **Unilateral-empty dust clearance (long empty)**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1382",
+  "pattern": "│ │ │ └── page.tsx",
+  "example": "│   │   │   └── page.tsx",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1383",
+  "pattern": "**response (<n> created):**",
+  "example": "**Response (201 Created):**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1384",
+  "pattern": "## <n>. out of scope (v<n>)",
+  "example": "## 9. Out of Scope (v1)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1385",
+  "pattern": "- adding new handoff ui or ux changes",
+  "example": "- Adding new handoff UI or UX changes",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1386",
+  "pattern": "- works in all modern web browsers",
+  "example": "- Works in all modern web browsers",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1387",
+  "pattern": "- showing the develop menu first reads <x>; if the read",
+  "example": "- Showing the Develop menu first reads `GET /api/app-config`; if the read",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1388",
+  "pattern": "<n>. <x> — tags: <x>, no auth",
+  "example": "1. `GET /api/v1/agents/{agent_id}/tendencies` — Tags: `[\"Agents\"]`, no auth",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1389",
+  "pattern": "- lastloginat",
+  "example": "- lastLoginAt",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1390",
+  "pattern": "- <x> **orphan component analysis**: identify dead code or unused files in both backend services and frontend components.",
+  "example": "- [ ] **Orphan Component Analysis**: Identify dead code or unused files in both backend services and frontend components.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1391",
+  "pattern": "connect(): promise<void>;",
+  "example": "connect(): Promise<void>;",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1392",
+  "pattern": "- birthday (🎂)",
+  "example": "- Birthday (🎂)",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1393",
+  "pattern": "- **given** a <x> with no <x>",
+  "example": "- **GIVEN** a `.openlore/config.json` with no `enforcement.policy`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1394",
+  "pattern": "#### record tool call",
+  "example": "#### Record Tool Call",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1395",
+  "pattern": "scope",
+  "example": "scope",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1396",
+  "pattern": "┌────────▼────────┐",
+  "example": "┌────────▼────────┐",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1397",
+  "pattern": "| <n> | wasm<n> | c | <n>k | lightweight |",
+  "example": "| 19 | wasm3 | C | 6K | Lightweight |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1398",
+  "pattern": "### <n>.<n> shopping list",
+  "example": "### 13.12 Shopping List",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1399",
+  "pattern": "**data integrity**:",
+  "example": "**Data Integrity**:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1400",
+  "pattern": "- **when** the tray menu is displayed",
+  "example": "- **WHEN** the tray menu is displayed",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1376","label":"not","reason":"project-specific test item"},
+{"id":"t1377","label":"not","reason":"specific user story title"},
+{"id":"t1378","label":"not","reason":"directory tree formatting"},
+{"id":"t1379","label":"not","reason":"project-specific content"},
+{"id":"t1380","label":"not","reason":"project-specific content"},
+{"id":"t1381","label":"not","reason":"project-specific numbered item"},
+{"id":"t1382","label":"not","reason":"directory tree formatting"},
+{"id":"t1383","label":"template","reason":"generic response label"},
+{"id":"t1384","label":"template","reason":"generic out-of-scope heading"},
+{"id":"t1385","label":"not","reason":"project-specific content"},
+{"id":"t1386","label":"not","reason":"project-specific content"},
+{"id":"t1387","label":"not","reason":"project-specific sentence"},
+{"id":"t1388","label":"not","reason":"specific API endpoint"},
+{"id":"t1389","label":"not","reason":"project field name"},
+{"id":"t1390","label":"not","reason":"project-specific task item"},
+{"id":"t1391","label":"not","reason":"code"},
+{"id":"t1392","label":"not","reason":"project-specific content"},
+{"id":"t1393","label":"not","reason":"scenario line"},
+{"id":"t1394","label":"not","reason":"specific tool heading"},
+{"id":"t1395","label":"template","reason":"generic section heading"},
+{"id":"t1396","label":"not","reason":"diagram formatting"},
+{"id":"t1397","label":"not","reason":"table row content"},
+{"id":"t1398","label":"not","reason":"project-specific numbered heading"},
+{"id":"t1399","label":"template","reason":"generic label"},
+{"id":"t1400","label":"not","reason":"scenario line"}
+]

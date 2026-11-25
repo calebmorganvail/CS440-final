@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t976",
+  "pattern": "**priority**: medium",
+  "example": "**Priority**: Medium",
+  "tool": "openspec"
+ },
+ {
+  "id": "t977",
+  "pattern": "- **language:** python <n>.<n>+",
+  "example": "- **Language:** Python 3.10+",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t978",
+  "pattern": "## analytics",
+  "example": "## Analytics",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t979",
+  "pattern": "#### scenario:动态插件升级保留 mock-data 可见性",
+  "example": "#### Scenario:动态插件升级保留 mock-data 可见性",
+  "tool": "openspec"
+ },
+ {
+  "id": "t980",
+  "pattern": "vite_firebase_app_id=",
+  "example": "VITE_FIREBASE_APP_ID=",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t981",
+  "pattern": "- **then** connection is rejected",
+  "example": "- **THEN** connection is rejected",
+  "tool": "openspec"
+ },
+ {
+  "id": "t982",
+  "pattern": "hackathon/",
+  "example": "hackathon/",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t983",
+  "pattern": "- **user statistics:**",
+  "example": "- **User Statistics:**",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t984",
+  "pattern": "a null pair-pointer (<n>xffffffff, <n>xffffffff) indicates the end of the list.",
+  "example": "A null pair-pointer (0xffffffff, 0xffffffff) indicates the end of the list.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t985",
+  "pattern": "#### type aliases",
+  "example": "#### Type Aliases",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t986",
+  "pattern": "- command <x> opens the singleton editor.",
+  "example": "- Command `aiCustomization.openManagementEditor` opens the singleton editor.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t987",
+  "pattern": "### <n>.<n> rwd",
+  "example": "### 6.19 RWD",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t988",
+  "pattern": "### other",
+  "example": "### Other",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t989",
+  "pattern": "interface searchquery {",
+  "example": "interface SearchQuery {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t990",
+  "pattern": "#### scenario: 错误处理和重试",
+  "example": "#### Scenario: 错误处理和重试",
+  "tool": "openspec"
+ },
+ {
+  "id": "t991",
+  "pattern": "- passwords hashed with bcrypt",
+  "example": "- Passwords hashed with bcrypt",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t992",
+  "pattern": "filter:",
+  "example": "filter:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t993",
+  "pattern": "- invalid yaml front matter returns typed error",
+  "example": "- Invalid YAML front matter returns typed error",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t994",
+  "pattern": "## documentation updates",
+  "example": "## Documentation Updates",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t995",
+  "pattern": "types: functional (<x>), non-functional (<x>), interface",
+  "example": "types: Functional (`REQ-NNN`), Non-Functional (`REQ-NF-NNN`), Interface",
+  "tool": "speckit"
+ },
+ {
+  "id": "t996",
+  "pattern": "- **when** the extension receives <x>",
+  "example": "- **WHEN** the extension receives `abort`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t997",
+  "pattern": "- **then** the account must remain excluded from total balance until the user turns the setting off",
+  "example": "- **THEN** the account MUST remain excluded from Total Balance until the user turns the setting off",
+  "tool": "openspec"
+ },
+ {
+  "id": "t998",
+  "pattern": "- _who logs in, how (provider vs. self-rolled), what they can see/do,",
+  "example": "- _Who logs in, how (provider vs. self-rolled), what they can see/do,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t999",
+  "pattern": "the provider does not support events. campayn's api does not offer webhooks or any built-in event subscription mechanism. third-party platforms like pipedream implement polling-based triggers (e.g., checking for new contacts or new emails) but these are not native to the campayn api.",
+  "example": "The provider does not support events. Campayn's API does not offer webhooks or any built-in event subscription mechanism. Third-party platforms like Pipedream implement polling-based triggers (e.g., checking for new contacts or new emails) but these are not native to the Campayn API.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1000",
+  "pattern": "### main screens",
+  "example": "### Main Screens",
+  "tool": "caffeine"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t976","label":"template","reason":"field label with generic value"},{"id":"t977","label":"not","reason":"project-specific tech choice"},{"id":"t978","label":"template","reason":"generic section heading"},{"id":"t979","label":"not","reason":"scenario title, project-specific"},{"id":"t980","label":"not","reason":"env variable, code-like config"},{"id":"t981","label":"not","reason":"scenario line with project content"},{"id":"t982","label":"not","reason":"directory name, project-specific"},{"id":"t983","label":"not","reason":"project-specific label"},{"id":"t984","label":"not","reason":"project-specific sentence"},{"id":"t985","label":"template","reason":"generic documentation heading"},{"id":"t986","label":"not","reason":"project-specific sentence"},{"id":"t987","label":"not","reason":"numbered heading naming specific topic"},{"id":"t988","label":"template","reason":"generic section heading"},{"id":"t989","label":"not","reason":"code"},{"id":"t990","label":"not","reason":"scenario title, project-specific"},{"id":"t991","label":"not","reason":"project-specific requirement"},{"id":"t992","label":"not","reason":"code/config key"},{"id":"t993","label":"not","reason":"project-specific requirement"},{"id":"t994","label":"template","reason":"generic section heading"},{"id":"t995","label":"template","reason":"generic requirement types instruction"},{"id":"t996","label":"not","reason":"scenario line with project content"},{"id":"t997","label":"not","reason":"scenario line with project content"},{"id":"t998","label":"template","reason":"generic template guidance prompt"},{"id":"t999","label":"not","reason":"project-specific sentence"},{"id":"t1000","label":"template","reason":"generic section heading"}]

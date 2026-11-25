@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t651",
+  "pattern": "- **sr-<n>**: system must rely on backend jwt validation for all authorization decisions",
+  "example": "- **SR-004**: System MUST rely on backend JWT validation for all authorization decisions",
+  "tool": "speckit"
+ },
+ {
+  "id": "t652",
+  "pattern": "- step <n>: booking summary with terms acceptance checkbox",
+  "example": "- Step 5: Booking summary with terms acceptance checkbox",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t653",
+  "pattern": "- **extensibility:**",
+  "example": "- **Extensibility:**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t654",
+  "pattern": "#### manifest lists",
+  "example": "#### Manifest Lists",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t655",
+  "pattern": "leave most entries stale until a detached post-merge pr, defeating the",
+  "example": "leave most entries stale until a detached post-merge PR, defeating the",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t656",
+  "pattern": "## when to use each operation",
+  "example": "## When to Use Each Operation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t657",
+  "pattern": "### nice-to-have",
+  "example": "### Nice-to-Have",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t658",
+  "pattern": "stable precedence order rather than leaving them implicit in assembled prompt",
+  "example": "stable precedence order rather than leaving them implicit in assembled prompt",
+  "tool": "openspec"
+ },
+ {
+  "id": "t659",
+  "pattern": "- show loading state during submission",
+  "example": "- Show loading state during submission",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t660",
+  "pattern": "\"bonbon\".index(\"on\", <n>, <n>) # error: substring not found (in \"nbo\")",
+  "example": "\"bonbon\".index(\"on\", 2, 5)       # error: substring not found  (in \"nbo\")",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t661",
+  "pattern": "### <n>.<n> rule engine (<x>)",
+  "example": "### 3.7 Rule engine (`replace.{c,h}`)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t662",
+  "pattern": "max_iterations: <n>",
+  "example": "max_iterations: 3",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t663",
+  "pattern": "creation:",
+  "example": "Creation:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t664",
+  "pattern": "- <x> (iso) → <x>; fallback <x>.",
+  "example": "- `jsonld.datePosted` (ISO) → `datePosted`; fallback `republished_at`.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t665",
+  "pattern": "super(props);",
+  "example": "super(props);",
+  "tool": "trae"
+ },
+ {
+  "id": "t666",
+  "pattern": "\"timeout_seconds\": <n>,",
+  "example": "\"timeout_seconds\": 5,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t667",
+  "pattern": "if x > <n>:",
+  "example": "if x > 0:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t668",
+  "pattern": "settings: {",
+  "example": "settings: {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t669",
+  "pattern": "a **<x>** is a tuple of typed values. each field in the tuple is named and has an integer id that is unique in the table schema. each field can be either optional or required, meaning that values can (or cannot) be null. fields may be any type. fields may have an optional comment or doc string. fields can have <x>(#default-values).",
+  "example": "A **`struct`** is a tuple of typed values. Each field in the tuple is named and has an integer id that is unique in the table schema. Each field can be either optional or required, meaning that values can (or cannot) be null. Fields may be any type. Fields may have an optional comment or doc string. Fields can have [default values](#default-values).",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t670",
+  "pattern": "- **fr-<n>**: system must maintain sessions across browser refreshes",
+  "example": "- **FR-012**: System MUST maintain sessions across browser refreshes",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t671",
+  "pattern": "- <x> declarations",
+  "example": "- `[DllImport]` declarations",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t672",
+  "pattern": "- **then** 系统 must 返回脱敏且可理解的失败摘要",
+  "example": "- **THEN** 系统 MUST 返回脱敏且可理解的失败摘要",
+  "tool": "openspec"
+ },
+ {
+  "id": "t673",
+  "pattern": "the system shall provide a <x> function that combines content with adapter.",
+  "example": "The system SHALL provide a `generateCommand` function that combines content with adapter.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t674",
+  "pattern": "� if any <x>: warn \"spec has uncertainties\"",
+  "example": "� If any [NEEDS CLARIFICATION]: WARN \"Spec has uncertainties\"",
+  "tool": "speckit"
+ },
+ {
+  "id": "t675",
+  "pattern": "| **ambiguity** | <n>.<n> | ≤<n>.<n>| ✓ | |",
+  "example": "| **Ambiguity**      | 0.12  | ≤0.20| ✓      |                                  |",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t651","label":"not","reason":"numbered requirement item with project content"},
+{"id":"t652","label":"not","reason":"project-specific step content"},
+{"id":"t653","label":"template","reason":"generic label, no project content"},
+{"id":"t654","label":"not","reason":"heading naming specific technology concept"},
+{"id":"t655","label":"not","reason":"project prose sentence fragment"},
+{"id":"t656","label":"template","reason":"generic section heading"},
+{"id":"t657","label":"template","reason":"generic section heading"},
+{"id":"t658","label":"not","reason":"project prose sentence fragment"},
+{"id":"t659","label":"not","reason":"project-specific sentence"},
+{"id":"t660","label":"not","reason":"code"},
+{"id":"t661","label":"not","reason":"heading naming specific component"},
+{"id":"t662","label":"not","reason":"code/config"},
+{"id":"t663","label":"template","reason":"generic label"},
+{"id":"t664","label":"not","reason":"mostly project-specific content"},
+{"id":"t665","label":"not","reason":"code"},
+{"id":"t666","label":"not","reason":"code/config"},
+{"id":"t667","label":"not","reason":"code"},
+{"id":"t668","label":"not","reason":"code"},
+{"id":"t669","label":"not","reason":"project documentation prose"},
+{"id":"t670","label":"not","reason":"numbered requirement item"},
+{"id":"t671","label":"not","reason":"mostly hidden content, technology-specific"},
+{"id":"t672","label":"not","reason":"scenario line with project content"},
+{"id":"t673","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t674","label":"not","reason":"garbled line, mostly hidden content"},
+{"id":"t675","label":"not","reason":"table row with project values"}]

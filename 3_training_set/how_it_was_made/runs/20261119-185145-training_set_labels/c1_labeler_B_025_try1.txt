@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t226",
+  "pattern": "| <x> | <x> | iso <n> timestamp |",
+  "example": "| `ts`         | `string`                | ISO 8601 timestamp                   |",
+  "tool": "openspec"
+ },
+ {
+  "id": "t227",
+  "pattern": "| ----- | ------------- |",
+  "example": "| ----- | ------------- |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t228",
+  "pattern": "**ステータス**: draft",
+  "example": "**ステータス**: Draft",
+  "tool": "speckit"
+ },
+ {
+  "id": "t229",
+  "pattern": "- add member button in header",
+  "example": "- Add Member button in header",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t230",
+  "pattern": "an implementation without writing an abstract syntax tree renderer.",
+  "example": "an implementation without writing an abstract syntax tree renderer.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t231",
+  "pattern": "async fn spawn_task(&self, set: &mut joinset<(taskid, taskresult)>, task: taskid) {",
+  "example": "async fn spawn_task(&self, set: &mut JoinSet<(TaskId, TaskResult)>, task: TaskId) {",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t232",
+  "pattern": "lowercase <x> not uppercase). launchdarkly is the **second",
+  "example": "lowercase `x` not uppercase). LaunchDarkly is the **second",
+  "tool": "speckit"
+ },
+ {
+  "id": "t233",
+  "pattern": "# api/main.py",
+  "example": "# api/main.py",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t234",
+  "pattern": "- **and** it must run <x>",
+  "example": "- **AND** it MUST run `bun run openspec:validate`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t235",
+  "pattern": "## host interface (saihostintf.h)",
+  "example": "## Host interface (saihostintf.h)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t236",
+  "pattern": "; => ({:user/id #uuid \"...\" :user/name \"fy\" ...} ...)",
+  "example": "; => ({:user/id #uuid \"...\" :user/name \"Fy\" ...} ...)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t237",
+  "pattern": "- <x> (default: <x>)",
+  "example": "- `immediate` (default: `NULL`)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t238",
+  "pattern": "│ │ whatsapp │────────────────────▶│ sqlite database │ │",
+  "example": "│  │  WhatsApp    │────────────────────▶│   SQLite Database  │        │",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t239",
+  "pattern": "### standard",
+  "example": "### Standard",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t240",
+  "pattern": "<a id='string·rsplit'></a>",
+  "example": "<a id='string·rsplit'></a>",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t241",
+  "pattern": "- **domain module split**: split the executable resolver, env, mcp, prompt budget, registry, models, and per-adapter defs into independent modules, following the target structure listed in the report. source: <x>",
+  "example": "- **Domain module split**: Split the executable resolver, env, MCP, prompt budget, registry, models, and per-adapter defs into independent modules, following the target structure listed in the report. Source: `specs/change/20260509-agents-ts-split/agents-merge-conflict-report.md:177-206`",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t242",
+  "pattern": "- **then** the system shall display an error message",
+  "example": "- **THEN** the system SHALL display an error message",
+  "tool": "openspec"
+ },
+ {
+  "id": "t243",
+  "pattern": "this brings strict function tool schema handling into parity with <x>. without it, an invalid strict tool schema reaches the upstream codex backend, which closes the websocket with <x> and surfaces as a generic <x>. real openai returns <x> for the identical payload. a <n>xx on a deterministically-broken request also triggers retry / failover loops in well-behaved clients.",
+  "example": "This brings strict function tool schema handling into parity with `text.format.json_schema`. Without it, an invalid strict tool schema reaches the upstream Codex backend, which closes the WebSocket with `close_code=1000` and surfaces as a generic `502 server_error / upstream_rejected_input`. Real OpenAI returns `400 invalid_function_parameters` for the identical payload. A 5xx on a deterministically-broken request also triggers retry / failover loops in well-behaved clients.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t244",
+  "pattern": "port = <n>",
+  "example": "port = 8080",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t245",
+  "pattern": "- resume does not move player until input.",
+  "example": "- Resume does not move player until input.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t246",
+  "pattern": "from langchain_core.prompts import chatprompttemplate",
+  "example": "from langchain_core.prompts import ChatPromptTemplate",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t247",
+  "pattern": "<x> block.",
+  "example": "`livespec-impl-beads.compat` block.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t248",
+  "pattern": "# stop service",
+  "example": "# Stop service",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t249",
+  "pattern": "- eslint must pass with standard configuration",
+  "example": "- ESLint must pass with standard configuration",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t250",
+  "pattern": "## product shape",
+  "example": "## Product Shape",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t226","label":"not","reason":"Table row with project-specific field details"},
+{"id":"t227","label":"not","reason":"Table formatting separator, no words"},
+{"id":"t228","label":"template","reason":"Field label with filled value (Japanese status)"},
+{"id":"t229","label":"not","reason":"Project-specific UI requirement"},
+{"id":"t230","label":"not","reason":"Project-specific prose fragment"},
+{"id":"t231","label":"not","reason":"Code"},
+{"id":"t232","label":"not","reason":"Project-specific prose fragment"},
+{"id":"t233","label":"not","reason":"Code file path comment"},
+{"id":"t234","label":"not","reason":"Scenario line, project-specific content"},
+{"id":"t235","label":"not","reason":"Heading naming specific component/interface"},
+{"id":"t236","label":"not","reason":"Code"},
+{"id":"t237","label":"not","reason":"Mostly hidden content, project-specific parameter"},
+{"id":"t238","label":"not","reason":"Diagram box formatting with product names"},
+{"id":"t239","label":"template","reason":"Generic section heading"},
+{"id":"t240","label":"not","reason":"HTML anchor formatting"},
+{"id":"t241","label":"not","reason":"Project-specific content"},
+{"id":"t242","label":"not","reason":"Scenario line with project content"},
+{"id":"t243","label":"not","reason":"Project-specific prose"},
+{"id":"t244","label":"not","reason":"Config code"},
+{"id":"t245","label":"not","reason":"Project-specific requirement"},
+{"id":"t246","label":"not","reason":"Code"},
+{"id":"t247","label":"not","reason":"Mostly hidden, project-specific"},
+{"id":"t248","label":"not","reason":"Shell comment in project docs"},
+{"id":"t249","label":"not","reason":"Project-specific requirement"},
+{"id":"t250","label":"not","reason":"Project-specific heading"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1026",
+  "pattern": "│ └── products.js",
+  "example": "│   └── products.js",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1027",
+  "pattern": "| <x> | tight spacing | <x> |",
+  "example": "| `--sov-gap-xs` | Tight spacing | `4px` |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1028",
+  "pattern": "- line breaks are preserved",
+  "example": "- Line breaks are preserved",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1029",
+  "pattern": "# top-level",
+  "example": "# Top-level",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1030",
+  "pattern": "- xunit",
+  "example": "- xUnit",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1031",
+  "pattern": "- **fr-<n>**: tests must wait for navigation to complete before asserting url changes",
+  "example": "- **FR-001**: Tests MUST wait for navigation to complete before asserting URL changes",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1032",
+  "pattern": "- **then** the call returns without error",
+  "example": "- **THEN** the call returns without error",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1033",
+  "pattern": "|-------|------|--------|-------------|",
+  "example": "|-------|------|--------|-------------|",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1034",
+  "pattern": "downloads",
+  "example": "Downloads",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1035",
+  "pattern": "| default upload | <n> × <n> px | <n> × <n> px |",
+  "example": "| Default upload | 2400 × 3200 px | 7632 × 6480 px |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1036",
+  "pattern": "stats = {",
+  "example": "stats = {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1037",
+  "pattern": "- **when** a client sends <x> without an <x> header",
+  "example": "- **WHEN** a client sends `GET /api/themes` without an `X-Passphrase` header",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1038",
+  "pattern": "### user story <n> - building basic ros <n> packages (priority: p<n>)",
+  "example": "### User Story 2 - Building Basic ROS 2 Packages (Priority: P2)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1039",
+  "pattern": "\"obs\": {",
+  "example": "\"obs\": {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1040",
+  "pattern": "#### scenario: save draft",
+  "example": "#### Scenario: Save draft",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1041",
+  "pattern": "capture_output=true,",
+  "example": "capture_output=True,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1042",
+  "pattern": "│ ├── occams-razor/skill.md",
+  "example": "│   ├── occams-razor/SKILL.md",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1043",
+  "pattern": "**backend logic:**",
+  "example": "**Backend Logic:**",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1044",
+  "pattern": "### <n>.<n> <x> hook",
+  "example": "### 13.4 `useMentions` hook",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1045",
+  "pattern": "| <x> | boolean |",
+  "example": "| `bool` | Boolean |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1046",
+  "pattern": "renderers.",
+  "example": "renderers.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1047",
+  "pattern": "### <n>.<n> default behavior",
+  "example": "### 10.1 Default Behavior",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1048",
+  "pattern": "status: \"in progress\"",
+  "example": "status: \"In Progress\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1049",
+  "pattern": "│ ├── controller plugins (joint_trajectory_controller, position_controller, velocity_controller)",
+  "example": "│   ├── Controller Plugins (joint_trajectory_controller, position_controller, velocity_controller)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1050",
+  "pattern": "registration",
+  "example": "registration",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1026","label":"not","reason":"file tree formatting with project filename"},
+{"id":"t1027","label":"not","reason":"table row with project-specific token"},
+{"id":"t1028","label":"not","reason":"project-specific sentence"},
+{"id":"t1029","label":"not","reason":"project-specific heading"},
+{"id":"t1030","label":"not","reason":"names a specific technology"},
+{"id":"t1031","label":"not","reason":"numbered requirement item"},
+{"id":"t1032","label":"not","reason":"scenario line with project content"},
+{"id":"t1033","label":"not","reason":"table separator formatting"},
+{"id":"t1034","label":"not","reason":"project-specific heading, single word"},
+{"id":"t1035","label":"not","reason":"table row with project data"},
+{"id":"t1036","label":"not","reason":"code"},
+{"id":"t1037","label":"not","reason":"scenario line with project content"},
+{"id":"t1038","label":"not","reason":"specific user story title"},
+{"id":"t1039","label":"not","reason":"code/JSON"},
+{"id":"t1040","label":"not","reason":"scenario title"},
+{"id":"t1041","label":"not","reason":"code"},
+{"id":"t1042","label":"not","reason":"file tree with project filename"},
+{"id":"t1043","label":"not","reason":"project-specific label"},
+{"id":"t1044","label":"not","reason":"heading naming specific component"},
+{"id":"t1045","label":"not","reason":"table row with specific content"},
+{"id":"t1046","label":"not","reason":"sentence fragment of project content"},
+{"id":"t1047","label":"template","reason":"generic numbered section heading"},
+{"id":"t1048","label":"template","reason":"generic field with filled-in value"},
+{"id":"t1049","label":"not","reason":"file tree with project content"},
+{"id":"t1050","label":"not","reason":"project-specific term"}]

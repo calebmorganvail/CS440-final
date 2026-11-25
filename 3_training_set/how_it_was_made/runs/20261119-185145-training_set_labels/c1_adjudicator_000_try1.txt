@@ -1,0 +1,67 @@
+Label these lines:
+
+[
+ {
+  "id": "t250",
+  "pattern": "## product shape",
+  "example": "## Product Shape",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "Generic section heading",
+  "label_B": "not",
+  "reason_B": "Project-specific heading"
+ },
+ {
+  "id": "t325",
+  "pattern": "specs:",
+  "example": "specs:",
+  "tool": "specs_generic",
+  "label_A": "not",
+  "reason_A": "code/yaml key",
+  "label_B": "template",
+  "reason_B": "generic structural label"
+ },
+ {
+  "id": "t369",
+  "pattern": "### dashboard",
+  "example": "### Dashboard",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "product-specific component heading",
+  "label_B": "template",
+  "reason_B": "generic section heading"
+ },
+ {
+  "id": "t386",
+  "pattern": "### 核心算法",
+  "example": "### 核心算法",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic heading meaning 'core algorithm'",
+  "label_B": "not",
+  "reason_B": "specific heading naming core algorithm"
+ },
+ {
+  "id": "t395",
+  "pattern": "# <n>. advanced features",
+  "example": "# 23. Advanced Features",
+  "tool": "docs_embedded",
+  "label_A": "template",
+  "reason_A": "generic numbered section heading",
+  "label_B": "not",
+  "reason_B": "numbered heading naming specific feature area"
+ },
+ {
+  "id": "t397",
+  "pattern": "- cumulative layout shift (cls)",
+  "example": "- Cumulative Layout Shift (CLS)",
+  "tool": "docs_embedded",
+  "label_A": "template",
+  "reason_A": "generic web-vitals term, any spec",
+  "label_B": "not",
+  "reason_B": "specific metric list item"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t250","label":"template","reason":"Generic section heading that fits any spec (rule 1)"},{"id":"t325","label":"template","reason":"Generic structural label, not project-specific content"},{"id":"t369","label":"not","reason":"Names a specific product component (rule 7)"},{"id":"t386","label":"not","reason":"Heading naming a specific algorithm component (rule 7)"},{"id":"t395","label":"not","reason":"Numbered heading naming a specific feature area (rule 6)"},{"id":"t397","label":"not","reason":"Specific named technology metric, project content (rule 7)"}]

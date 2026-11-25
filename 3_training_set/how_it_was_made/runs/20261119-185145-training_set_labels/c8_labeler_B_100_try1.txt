@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1701",
+  "pattern": "#### scenario: footer renders",
+  "example": "#### Scenario: Footer renders",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1702",
+  "pattern": "### requirement: error handling and retries",
+  "example": "### Requirement: Error Handling and Retries",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1703",
+  "pattern": "│ │ <n> <n> │ │",
+  "example": "│  │ 1                          16   │   │",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1704",
+  "pattern": "**note:** initial implementation is python-only. this scenario documents future extensibility.",
+  "example": "**Note:** Initial implementation is Python-only. This scenario documents future extensibility.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1705",
+  "pattern": "- polling loop, issue eligibility, concurrency, retries, reconciliation.",
+  "example": "- Polling loop, issue eligibility, concurrency, retries, reconciliation.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1706",
+  "pattern": "stats: |",
+  "example": "stats: |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1707",
+  "pattern": "full_link: /zh-cn/docs/concepts/overview/working-with-objects/#object-spec-and-status",
+  "example": "full_link: /zh-cn/docs/concepts/overview/working-with-objects/#object-spec-and-status",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1708",
+  "pattern": "## filesystem structure",
+  "example": "## Filesystem Structure",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1709",
+  "pattern": "values have the same hash, in other words, <x>.",
+  "example": "values have the same hash, in other words, `x == y => hash(x) == hash(y)`.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1710",
+  "pattern": "f<n> --> f<n><x>",
+  "example": "F1 --> F2[Buscar imagem do File API]",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1711",
+  "pattern": "# feature specification: mcp tools for todo operations",
+  "example": "# Feature Specification: MCP Tools for Todo Operations",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1712",
+  "pattern": "// ... existing fields",
+  "example": "// ... existing fields",
+  "tool": "zenflow"
+ },
+ {
+  "id": "t1713",
+  "pattern": "│ ┌────────────────────────────────────────────────────┐ │",
+  "example": "│  ┌────────────────────────────────────────────────────┐  │",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1714",
+  "pattern": "- **when** <x> is rendered",
+  "example": "- **WHEN** `TemplateFieldsForm` is rendered",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1715",
+  "pattern": "-- users",
+  "example": "-- Users",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1716",
+  "pattern": "| get | <x> | get heartbeat history |",
+  "example": "| GET | `/api/monitors/:id/heartbeats` | Get heartbeat history |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1717",
+  "pattern": "- **when** the test job completes successfully",
+  "example": "- **WHEN** the test job completes successfully",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1718",
+  "pattern": "- **profile system linked to user's internet identity principal**",
+  "example": "- **Profile system linked to user's Internet Identity Principal**",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1719",
+  "pattern": "<n>. **given** a reader with locomotion capabilities, **when** they follow chapter <n>, **then** they can run the vla pipeline locally without openai api required after week <n>.",
+  "example": "3.  **Given** a reader with locomotion capabilities, **When** they follow Chapter 09, **Then** they can run the VLA pipeline locally without OpenAI API required after Week 9.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1720",
+  "pattern": "- **fr-<n>**: data export must include all locally stored user data",
+  "example": "- **FR-018**: Data export MUST include all locally stored user data",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1721",
+  "pattern": "- **when** confirmed",
+  "example": "- **WHEN** confirmed",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1722",
+  "pattern": "- **when** <x> is called with a <x> instance",
+  "example": "- **WHEN** `(make-3d-text \"Hello\" :plane some-frame)` is called with a `frame` instance",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1723",
+  "pattern": "- **performance-critical animations**: may skip <x> for essential ui feedback",
+  "example": "- **Performance-critical animations**: May skip `prefers-reduced-motion` for essential UI feedback",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1724",
+  "pattern": "implementation_language: python",
+  "example": "implementation_language: python",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1725",
+  "pattern": "<div class=\"messages\">",
+  "example": "<div class=\"messages\">",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1701","label":"not","reason":"scenario title, project-specific"},
+{"id":"t1702","label":"not","reason":"requirement title per rule 6"},
+{"id":"t1703","label":"not","reason":"box-drawing formatting with numbers"},
+{"id":"t1704","label":"not","reason":"project-specific note sentence"},
+{"id":"t1705","label":"not","reason":"project-specific content"},
+{"id":"t1706","label":"not","reason":"yaml/code fragment"},
+{"id":"t1707","label":"not","reason":"frontmatter value, project-specific"},
+{"id":"t1708","label":"template","reason":"generic section heading"},
+{"id":"t1709","label":"not","reason":"normal sentence with code"},
+{"id":"t1710","label":"not","reason":"diagram code"},
+{"id":"t1711","label":"template","reason":"speckit title with field filled in"},
+{"id":"t1712","label":"not","reason":"code comment"},
+{"id":"t1713","label":"not","reason":"box-drawing formatting"},
+{"id":"t1714","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1715","label":"not","reason":"SQL comment, code"},
+{"id":"t1716","label":"not","reason":"API table row, project-specific"},
+{"id":"t1717","label":"not","reason":"scenario line"},
+{"id":"t1718","label":"not","reason":"project-specific content"},
+{"id":"t1719","label":"not","reason":"project-specific acceptance scenario"},
+{"id":"t1720","label":"not","reason":"ID'd requirement item"},
+{"id":"t1721","label":"not","reason":"scenario line"},
+{"id":"t1722","label":"not","reason":"scenario line"},
+{"id":"t1723","label":"not","reason":"project-specific content"},
+{"id":"t1724","label":"not","reason":"project-specific config value"},
+{"id":"t1725","label":"not","reason":"HTML code"}]

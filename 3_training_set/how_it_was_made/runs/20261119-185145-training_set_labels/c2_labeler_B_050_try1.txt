@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t451",
+  "pattern": "<n>. toggle row",
+  "example": "3. Toggle Row",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t452",
+  "pattern": "- multiple webhook urls can be specified.",
+  "example": "- Multiple webhook URLs can be specified.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t453",
+  "pattern": "// commands",
+  "example": "// Commands",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t454",
+  "pattern": "## timestamp generation",
+  "example": "## Timestamp Generation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t455",
+  "pattern": "- **且** 当前插件页面随后以新 generation 资产重新挂载并更新相关标签页元数据",
+  "example": "- **且** 当前插件页面随后以新 generation 资产重新挂载并更新相关标签页元数据",
+  "tool": "openspec"
+ },
+ {
+  "id": "t456",
+  "pattern": "- what happens when the vault storage is full or inaccessible?",
+  "example": "- What happens when the vault storage is full or inaccessible?",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t457",
+  "pattern": "\"actions\": <x>,",
+  "example": "\"actions\": [],",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t458",
+  "pattern": "### compatibility",
+  "example": "### Compatibility",
+  "tool": "speckit"
+ },
+ {
+  "id": "t459",
+  "pattern": "- **when** un usuario con permiso <x> envía post <x> con <x> y <x> válidos",
+  "example": "- **WHEN** un usuario con permiso `estructura:crear` envía POST `/api/v1/estructura/carreras` con `codigo` y `nombre` válidos",
+  "tool": "openspec"
+ },
+ {
+  "id": "t460",
+  "pattern": "**product**: categorical contract composer",
+  "example": "**Product**: Categorical Contract Composer",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t461",
+  "pattern": "## platform considerations",
+  "example": "## Platform Considerations",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t462",
+  "pattern": "### endpoints",
+  "example": "### Endpoints",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t463",
+  "pattern": "# problem statement",
+  "example": "# Problem Statement",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t464",
+  "pattern": "**mitigation:**",
+  "example": "**Mitigation:**",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t465",
+  "pattern": "#### scenario: display progress bar",
+  "example": "#### Scenario: Display progress bar",
+  "tool": "openspec"
+ },
+ {
+  "id": "t466",
+  "pattern": "## honest limits",
+  "example": "## Honest limits",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t467",
+  "pattern": "b --> c{选择类型}",
+  "example": "B --> C{选择类型}",
+  "tool": "openspec"
+ },
+ {
+  "id": "t468",
+  "pattern": "unit string <x>",
+  "example": "Unit                    string  `json:\"unit\"`",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t469",
+  "pattern": "where <x> is one of:",
+  "example": "Where `icon` is one of:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t470",
+  "pattern": "#### scenario: create recipe with minimal fields",
+  "example": "#### Scenario: Create recipe with minimal fields",
+  "tool": "openspec"
+ },
+ {
+  "id": "t471",
+  "pattern": "### <n>.<n> escalation rules",
+  "example": "### 6.4 Escalation Rules",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t472",
+  "pattern": "user<x>",
+  "example": "user[\"name\"]",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t473",
+  "pattern": "the first commit, this includes the revision count for the metadata block.",
+  "example": "the first commit, this includes the revision count for the metadata block.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t474",
+  "pattern": "### <n>.<n> human review queues",
+  "example": "### 3.2 Human Review Queues",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t475",
+  "pattern": "session_file?: string; // absolute path to session.jsonl (if any)",
+  "example": "session_file?: string;      // absolute path to session.jsonl (if any)",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t451","label":"not","reason":"Specific step in project's own list"},
+{"id":"t452","label":"not","reason":"Project-specific sentence about webhooks"},
+{"id":"t453","label":"not","reason":"Code comment"},
+{"id":"t454","label":"not","reason":"Specific topic heading, project content"},
+{"id":"t455","label":"not","reason":"Scenario line with project-specific content"},
+{"id":"t456","label":"not","reason":"Project-specific edge case question about vault"},
+{"id":"t457","label":"not","reason":"Code/JSON"},
+{"id":"t458","label":"template","reason":"Generic section heading"},
+{"id":"t459","label":"not","reason":"Scenario line with project-specific content"},
+{"id":"t460","label":"template","reason":"Field label with filled-in value"},
+{"id":"t461","label":"template","reason":"Generic section heading"},
+{"id":"t462","label":"template","reason":"Generic section heading"},
+{"id":"t463","label":"template","reason":"Generic section heading"},
+{"id":"t464","label":"template","reason":"Generic label"},
+{"id":"t465","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t466","label":"template","reason":"Generic section heading"},
+{"id":"t467","label":"not","reason":"Diagram code"},
+{"id":"t468","label":"not","reason":"Code"},
+{"id":"t469","label":"not","reason":"Project-specific sentence referencing icon"},
+{"id":"t470","label":"not","reason":"Scenario title, project-specific"},
+{"id":"t471","label":"template","reason":"Generic numbered section heading"},
+{"id":"t472","label":"not","reason":"Code"},
+{"id":"t473","label":"not","reason":"Project-specific sentence fragment"},
+{"id":"t474","label":"not","reason":"Specific heading about human review queues"},
+{"id":"t475","label":"not","reason":"Code"}]

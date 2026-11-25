@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t1576",
+  "pattern": "broker: 'ibkr' | 'alpaca';",
+  "example": "broker: 'ibkr' | 'alpaca';",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1577",
+  "pattern": "## 🚫 non-goals",
+  "example": "## 🚫 Non-Goals",
+  "tool": "conductor"
+ },
+ {
+  "id": "t1578",
+  "pattern": "timestamp=signal.timestamp,",
+  "example": "timestamp=signal.timestamp,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1579",
+  "pattern": "offset.",
+  "example": "offset.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1580",
+  "pattern": "page",
+  "example": "page",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1581",
+  "pattern": "<n>. **interface view (strict api / interface contracts)**: every <x> has an explicitly defined contract: inputs accepted (types, formats, ranges), outputs produced (types, guarantees), exceptions thrown (error codes, failure modes). these contracts directly drive interface contract testing.",
+  "example": "3. **Interface View (Strict API / Interface Contracts)**: Every `ARCH-NNN` has an explicitly defined contract: inputs accepted (types, formats, ranges), outputs produced (types, guarantees), exceptions thrown (error codes, failure modes). These contracts directly drive Interface Contract Testing.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1582",
+  "pattern": "- **when** a clause node is matched",
+  "example": "- **WHEN** a Clause node is matched",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1583",
+  "pattern": "- concatenate: <x>",
+  "example": "- Concatenate: `CLIENT-1234:API-KEY-4567`",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1584",
+  "pattern": "#### scenario: status lifecycle",
+  "example": "#### Scenario: Status lifecycle",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1585",
+  "pattern": "#### scenario: list all cards",
+  "example": "#### Scenario: List all cards",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1586",
+  "pattern": "action: <x>",
+  "example": "Action: [What needs to happen]",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1587",
+  "pattern": "- **each contact's username and profile picture**",
+  "example": "- **Each contact's username and profile picture**",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1588",
+  "pattern": "for ticker in tickers:",
+  "example": "for ticker in tickers:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1589",
+  "pattern": "time-consuming tasks in network operations. being able to trace a packet",
+  "example": "time-consuming tasks in network operations. Being able to trace a packet",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1590",
+  "pattern": "### len",
+  "example": "### len",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1591",
+  "pattern": "|----|---------|-------|-----------------|",
+  "example": "|----|---------|-------|-----------------|",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1592",
+  "pattern": "scroll: {",
+  "example": "scroll: {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1593",
+  "pattern": "- if the issue is still in an active state, the worker should start another turn on the same live",
+  "example": "- If the issue is still in an active state, the worker should start another turn on the same live",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1594",
+  "pattern": "- **then** an empty state message is shown",
+  "example": "- **THEN** an empty state message is shown",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1595",
+  "pattern": "transfers the lp leg **caller→pair directly** (granting the router kyc fails <x>",
+  "example": "transfers the LP leg **caller→pair directly** (granting the router KYC fails `TOKEN_NOT_ASSOCIATED`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1596",
+  "pattern": "- **fr-<n>**: rack dimensions must be used for: (a) calculating total capacity,",
+  "example": "- **FR-018**: Rack dimensions MUST be used for: (a) calculating total capacity,",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1597",
+  "pattern": "- **when** <x> returns <x> with a <x>",
+  "example": "- **WHEN** `GET /api/runtime/version` returns `updateAvailable: true` with a `latestVersion`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1598",
+  "pattern": "preserved).",
+  "example": "preserved).",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1599",
+  "pattern": "**us-<n>: user registration**",
+  "example": "**US-1: User Registration**",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1600",
+  "pattern": "source/target sections and warning note, (<n>) delete analyzer modal with exact",
+  "example": "source/target sections and warning note, (6) Delete Analyzer modal with exact",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1576","label":"not","reason":"code"},
+{"id":"t1577","label":"template","reason":"generic non-goals heading"},
+{"id":"t1578","label":"not","reason":"code"},
+{"id":"t1579","label":"not","reason":"project sentence fragment"},
+{"id":"t1580","label":"not","reason":"single word, project content"},
+{"id":"t1581","label":"template","reason":"generic spec methodology description"},
+{"id":"t1582","label":"not","reason":"scenario line, project-specific"},
+{"id":"t1583","label":"not","reason":"project-specific content"},
+{"id":"t1584","label":"not","reason":"scenario title"},
+{"id":"t1585","label":"not","reason":"scenario title"},
+{"id":"t1586","label":"template","reason":"generic template field label"},
+{"id":"t1587","label":"not","reason":"project content"},
+{"id":"t1588","label":"not","reason":"code"},
+{"id":"t1589","label":"not","reason":"project prose"},
+{"id":"t1590","label":"not","reason":"specific identifier heading"},
+{"id":"t1591","label":"not","reason":"table formatting"},
+{"id":"t1592","label":"not","reason":"code"},
+{"id":"t1593","label":"not","reason":"project prose"},
+{"id":"t1594","label":"not","reason":"scenario line"},
+{"id":"t1595","label":"not","reason":"project prose"},
+{"id":"t1596","label":"not","reason":"numbered requirement item"},
+{"id":"t1597","label":"not","reason":"scenario line"},
+{"id":"t1598","label":"not","reason":"project prose fragment"},
+{"id":"t1599","label":"not","reason":"numbered user story title"},
+{"id":"t1600","label":"not","reason":"project prose"}
+]

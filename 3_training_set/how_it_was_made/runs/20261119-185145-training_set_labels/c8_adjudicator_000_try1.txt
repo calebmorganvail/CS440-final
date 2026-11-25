@@ -1,0 +1,118 @@
+Label these lines:
+
+[
+ {
+  "id": "t1666",
+  "pattern": "that must be met for the body expression to be evaluated.",
+  "example": "that must be met for the body expression to be evaluated.",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "generic spec definition sentence",
+  "label_B": "not",
+  "reason_B": "project-specific sentence fragment"
+ },
+ {
+  "id": "t1668",
+  "pattern": "| <x> | requires an api key, typically sent as a header or query parameter. |",
+  "example": "| `api-key`   | Requires an API key, typically sent as a header or query parameter. |",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "generic API key auth description",
+  "label_B": "not",
+  "reason_B": "table row with specific content"
+ },
+ {
+  "id": "t1673",
+  "pattern": "## máquina de estados",
+  "example": "## Máquina de Estados",
+  "tool": "openspec",
+  "label_A": "template",
+  "reason_A": "generic heading: state machine",
+  "label_B": "not",
+  "reason_B": "state machine heading, project-specific component"
+ },
+ {
+  "id": "t1679",
+  "pattern": "- task type",
+  "example": "- Task type",
+  "tool": "openspec",
+  "label_A": "not",
+  "reason_A": "project-specific list item",
+  "label_B": "template",
+  "reason_B": "generic label 'Task type'"
+ },
+ {
+  "id": "t1681",
+  "pattern": "(constitution principle iv).",
+  "example": "(Constitution Principle IV).",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "project-specific sentence fragment",
+  "label_B": "template",
+  "reason_B": "generic constitution reference from speckit"
+ },
+ {
+  "id": "t1711",
+  "pattern": "# feature specification: mcp tools for todo operations",
+  "example": "# Feature Specification: MCP Tools for Todo Operations",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "title names specific feature",
+  "label_B": "template",
+  "reason_B": "speckit title with field filled in"
+ },
+ {
+  "id": "t1724",
+  "pattern": "implementation_language: python",
+  "example": "implementation_language: python",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "field label with filled-in value",
+  "label_B": "not",
+  "reason_B": "project-specific config value"
+ },
+ {
+  "id": "t1750",
+  "pattern": "- gate: <x>",
+  "example": "- Gate: `./gradlew buildIntegrity`",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "field label with filled-in value",
+  "label_B": "not",
+  "reason_B": "project-specific command value"
+ },
+ {
+  "id": "t1759",
+  "pattern": "**independent test**: test by running the full test suite and verifying all tests pass.",
+  "example": "**Independent Test**: Test by running the full test suite and verifying all tests pass.",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "Project-written sentence under template label",
+  "label_B": "template",
+  "reason_B": "Spec-kit template label with generic text"
+ },
+ {
+  "id": "t1773",
+  "pattern": "#### summaries",
+  "example": "#### Summaries",
+  "tool": "docs_embedded",
+  "label_A": "not",
+  "reason_A": "Heading tied to project content",
+  "label_B": "template",
+  "reason_B": "Generic section heading"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1666","label":"not","reason":"mid-sentence fragment of project's own prose, not a template line"},
+{"id":"t1668","label":"not","reason":"table row naming specific api-key parameter; project content"},
+{"id":"t1673","label":"template","reason":"generic section name, non-English heading judged by meaning (rule 4)"},
+{"id":"t1679","label":"template","reason":"generic label 'Task type' fits any spec"},
+{"id":"t1681","label":"not","reason":"sentence fragment referencing project's own constitution principle"},
+{"id":"t1711","label":"not","reason":"title names specific feature, project content"},
+{"id":"t1724","label":"not","reason":"project-specific config value, not template field"},
+{"id":"t1750","label":"not","reason":"filled with project-specific command; mostly hidden value"},
+{"id":"t1759","label":"not","reason":"project-written sentence after the label; specific to the project's test flow"},
+{"id":"t1773","label":"template","reason":"generic section heading"}
+]

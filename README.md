@@ -15,8 +15,9 @@ Patterns found in only one repo are never template, so they are left out of the 
 
 1. **Gold set** (done): two people labeled 200 lines by hand. The 140 lines whose pattern is in 2+ repos are the ground truth.
 2. **Agents vs. humans** (done): a small team of agents labels the gold set, and we compare its labels with the human labels.
-3. **Label the training set** (next): once `3_training_set/training_set.csv` is in the repo, the same agents label it with `agents/label_subset.py`. The training set is a sample of patterns from the full SpecMine v1.0, with repo counts taken from the full dataset. It leaves out the 200 gold-set patterns and contains only patterns in 2+ repos. How to build it: [3_training_set/README.md](3_training_set/README.md).
-4. **Later:** train a classifier on the agent-labeled training set and apply it to the whole dataset.
+3. **Training set** (done): `3_training_set/how_it_was_made/make_training_set.py` cleans every line of the full SpecMine v1.0 (470,795 specs, 39.7M lines) the same way as the gold set and counts repos per pattern: of the 24.1M patterns, 1,023,203 are in 2+ repos and not in the gold set. From these it draws 3,000 at random, 750 from each repo band (2, 3-4, 5-19, 20+ repos), with no tool above a third of a band. The same agents then labeled them with `agents/label_subset.py`: 486 template, 2,514 not (20 min, $15.06; labeler A and B agreed on 96.7%, kappa 0.88, and the adjudicator decided 99 lines).
+4. **Full dataset** (ready for the classifier): `4_full_dataset/` holds every pattern in 2+ repos of the full SpecMine (1,023,351), cleaned the same way, plus each spec's line counts and authors. About 24% of all lines belong to these patterns; the rest are in one repo only and are never template. See [4_full_dataset/README.md](4_full_dataset/README.md).
+5. **Later:** train a classifier on `3_training_set/labeled_training_set.csv`, label `4_full_dataset/patterns.parquet`, and run `4_full_dataset/apply_labels.py`.
 
 ## Setup (once)
 
@@ -26,7 +27,7 @@ Needs Python 3.9 or newer.
 cd CS440-final
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install pandas pyarrow
+pip install pandas pyarrow duckdb
 git clone --depth 1 https://github.com/shyamagarwal13/specmine-official data/specmine_500
 ```
 
@@ -64,11 +65,27 @@ agents/                      the agents themselves
   run_agents.py              agent team on the gold set -> 2_agents_vs_humans/
   label_subset.py            same agents on any input file -> next to that file
 
-3_training_set/              step 3: the training set (next)
-  README.md                  how to build training_set.csv
-  training_set.csv           unlabeled patterns sampled from the full SpecMine
-  training_set_labels.csv    the agents' labels (what the classifier trains on)
-  runs/                      every prompt, answer and cost of the training-set run
+3_training_set/              step 3: the training set (done)
+  labeled_training_set.csv   READY FOR THE CLASSIFIER: id, pattern, example, tool, repos, band, lines, label
+  README.md                  what's in labeled_training_set.csv (one example row)
+  how_it_was_made/           everything that produced it:
+    make_training_set.py       full SpecMine -> candidates (2+ repos) -> stratified sample of 3,000
+    training_set.csv           the sample (unlabeled)
+    sampling_summary.csv       candidates and sampled patterns per repo band
+    training_set_labels.csv    the agents' labels, with each labeler's label and reason
+    runs/                      every prompt, answer and cost of the labeling run
+    join_labels.py             training_set.csv + labels -> ../labeled_training_set.csv
+    sampling_rules.md          the rules the sample follows
+
+4_full_dataset/              step 4: the full dataset, ready for the classifier
+  patterns.parquet           CLASSIFIER INPUT: every pattern in 2+ repos
+  specs.parquet              every spec: repo, tool, author, line count
+  spec_patterns.parquet      how often each pattern occurs in each spec
+  apply_labels.py            classifier labels -> template share per spec, by tool and author
+  README.md                  what's in each file (one example row each)
+  how_it_was_made/           everything that produced it:
+    prepare_full_dataset.py    builds the three parquet files from the cleaned lines of step 3
+    classifier_handoff_notes.md  what the classifier must output
 ```
 
 ## How to run
@@ -83,12 +100,13 @@ python 2_agents_vs_humans/baselines.py         # repo-count baselines
 python 2_agents_vs_humans/evaluate.py          # score every method -> results.csv
 python 2_agents_vs_humans/stability.py         # agreement between the three agent runs
 
-# Step 3 (once 3_training_set/training_set.csv is in the repo)
-python agents/label_subset.py --input 3_training_set/training_set.csv --mock          # test first: fake agents, free
-python agents/label_subset.py --input 3_training_set/training_set.csv --backend cli   # the real run
+# Step 3: build the training set (~10 min, resumable), then label it (done)
+python 3_training_set/how_it_was_made/make_training_set.py --specs <full SpecMine>/specs.jsonl.gz
+python agents/label_subset.py --input 3_training_set/how_it_was_made/training_set.csv --mock          # test first: fake agents, free
+python agents/label_subset.py --input 3_training_set/how_it_was_made/training_set.csv --backend cli   # the real run
 ```
 
-`label_subset.py` first checks the input: columns `id, pattern, example, tool` (plus `repos` if there), unique ids, no gold-set pattern and, if there is a `repos` column, every pattern in 2+ repos. It writes `3_training_set/training_set_labels.csv` with the team's final `label` plus each labeler's label and reason, and logs to `3_training_set/runs/`. Progress is saved every 200 lines; if a run stops, run the same command again to continue.
+`label_subset.py` first checks the input: columns `id, pattern, example, tool` (plus `repos` if there), unique ids, no gold-set pattern and, if there is a `repos` column, every pattern in 2+ repos. It writes `3_training_set/how_it_was_made/training_set_labels.csv` with the team's final `label` plus each labeler's label and reason, and logs to `3_training_set/how_it_was_made/runs/`. Then `python 3_training_set/how_it_was_made/join_labels.py` writes `3_training_set/labeled_training_set.csv`. Progress is saved every 200 lines; if a run stops, run the same command again to continue.
 
 ## Results so far
 

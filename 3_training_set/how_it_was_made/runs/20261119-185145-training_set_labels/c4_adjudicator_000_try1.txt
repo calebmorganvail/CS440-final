@@ -1,0 +1,67 @@
+Label these lines:
+
+[
+ {
+  "id": "t823",
+  "pattern": "### input model",
+  "example": "### Input model",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "Project-specific component heading",
+  "label_B": "template",
+  "reason_B": "generic section heading"
+ },
+ {
+  "id": "t825",
+  "pattern": "### page titles",
+  "example": "### Page titles",
+  "tool": "adhoc_other",
+  "label_A": "not",
+  "reason_A": "Project-specific heading",
+  "label_B": "template",
+  "reason_B": "generic section heading"
+ },
+ {
+  "id": "t899",
+  "pattern": "### memory",
+  "example": "### Memory",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic section heading",
+  "label_B": "not",
+  "reason_B": "names a specific component"
+ },
+ {
+  "id": "t920",
+  "pattern": "- mobile-responsive",
+  "example": "- Mobile-responsive",
+  "tool": "docs_embedded",
+  "label_A": "template",
+  "reason_A": "generic requirement phrase",
+  "label_B": "not",
+  "reason_B": "project-specific requirement item"
+ },
+ {
+  "id": "t957",
+  "pattern": "- missing dependencies",
+  "example": "- Missing dependencies",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "generic edge case item",
+  "label_B": "not",
+  "reason_B": "project-specific edge case item"
+ },
+ {
+  "id": "t973",
+  "pattern": "| feature | type | source | description |",
+  "example": "| Feature | Type | Source | Description |",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic table header",
+  "label_B": "not",
+  "reason_B": "table header, project-specific"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t823","label":"not","reason":"Names a specific component of the project (rule 7)"},{"id":"t825","label":"not","reason":"Project-specific heading about page titles (rule 7)"},{"id":"t899","label":"not","reason":"Names a specific component, memory (rule 7)"},{"id":"t920","label":"not","reason":"Project-specific requirement item, not generic structure"},{"id":"t957","label":"template","reason":"Generic edge case item that fits any spec"},{"id":"t973","label":"not","reason":"Table header with project-specific columns like source and feature type"}]

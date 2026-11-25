@@ -1,0 +1,47 @@
+Label these lines:
+
+[
+ {
+  "id": "t2254",
+  "pattern": "### <n>.<n> refresh",
+  "example": "### 2.7 Refresh",
+  "tool": "root_bare",
+  "label_A": "not",
+  "reason_A": "Numbered heading for specific component",
+  "label_B": "template",
+  "reason_B": "generic section heading 'Refresh'"
+ },
+ {
+  "id": "t2271",
+  "pattern": "line <n>:",
+  "example": "Line 103:",
+  "tool": "docs_embedded",
+  "label_A": "template",
+  "reason_A": "Generic label with no project content",
+  "label_B": "not",
+  "reason_B": "line reference, project-specific"
+ },
+ {
+  "id": "t2325",
+  "pattern": "**input**: user description: \"crear un crud de empleados con los campos clave, nombre, direccion y telefono. donde clave sea el primary key y los demas campos sean de <n> espacios.\"",
+  "example": "**Input**: User description: \"Crear un crud de empleados con los campos clave, nombre, direccion y telefono. Donde clave sea el primary key y los demas campos sean de 100 espacios.\"",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "Field label with project-specific description",
+  "label_B": "template",
+  "reason_B": "field label with filled-in value"
+ },
+ {
+  "id": "t2385",
+  "pattern": "- **then**:",
+  "example": "- **Then**:",
+  "tool": "specs_generic",
+  "label_A": "template",
+  "reason_A": "bare generic scenario keyword label",
+  "label_B": "not",
+  "reason_B": "scenario keyword line"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2254","label":"not","reason":"Numbered heading for a specific component; project-specific content (rule 7)"},{"id":"t2271","label":"not","reason":"Line reference number is project-specific, not spec structure"},{"id":"t2325","label":"not","reason":"Project-specific user description text in Spanish (rule 11)"},{"id":"t2385","label":"not","reason":"Scenario keyword line (rule 5)"}]

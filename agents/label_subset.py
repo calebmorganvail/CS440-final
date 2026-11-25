@@ -18,8 +18,8 @@ Progress is saved every CHUNK lines; if a run stops, run the same command again 
 Every prompt and raw answer is saved in runs/<timestamp>-<name>/ next to the input file.
 
 Run from the repo folder:
-  python agents/label_subset.py --input 3_training_set/training_set.csv --mock          # fake agents, free
-  python agents/label_subset.py --input 3_training_set/training_set.csv --backend cli   # the real run
+  python agents/label_subset.py --input 3_training_set/how_it_was_made/training_set.csv --mock          # fake agents, free
+  python agents/label_subset.py --input 3_training_set/how_it_was_made/training_set.csv --backend cli   # the real run
 """
 
 import argparse

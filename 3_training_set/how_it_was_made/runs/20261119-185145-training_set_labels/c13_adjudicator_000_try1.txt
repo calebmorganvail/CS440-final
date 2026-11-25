@@ -1,0 +1,85 @@
+Label these lines:
+
+[
+ {
+  "id": "t2656",
+  "pattern": "| command | action |",
+  "example": "| Command | Action |",
+  "tool": "adhoc_other",
+  "label_A": "not",
+  "reason_A": "table header specific to project commands",
+  "label_B": "template",
+  "reason_B": "generic table header"
+ },
+ {
+  "id": "t2660",
+  "pattern": "## don't fight the template",
+  "example": "## Don't fight the template",
+  "tool": "adhoc_other",
+  "label_A": "not",
+  "reason_A": "project-written guidance sentence heading",
+  "label_B": "template",
+  "reason_B": "generic advice heading"
+ },
+ {
+  "id": "t2685",
+  "pattern": "date: \"<n>-<n>-<n>\"",
+  "example": "date: \"2026-02-07\"",
+  "tool": "specs_generic",
+  "label_A": "template",
+  "reason_A": "field label with filled-in value",
+  "label_B": "not",
+  "reason_B": "front matter value, code-like"
+ },
+ {
+  "id": "t2701",
+  "pattern": "<checklist>",
+  "example": "<checklist>",
+  "tool": "openspec",
+  "label_A": "template",
+  "reason_A": "generic template placeholder tag",
+  "label_B": "not",
+  "reason_B": "Tag-like placeholder, mostly hidden content"
+ },
+ {
+  "id": "t2774",
+  "pattern": "- <x> update changelog.md",
+  "example": "- [ ] Update CHANGELOG.md",
+  "tool": "speckit",
+  "label_A": "not",
+  "reason_A": "task naming specific file",
+  "label_B": "template",
+  "reason_B": "generic checklist task from template"
+ },
+ {
+  "id": "t2784",
+  "pattern": "- keep changes minimal and focused",
+  "example": "- Keep changes minimal and focused",
+  "tool": "adhoc_other",
+  "label_A": "not",
+  "reason_A": "project-written guideline sentence",
+  "label_B": "template",
+  "reason_B": "generic guideline, fits any spec"
+ },
+ {
+  "id": "t2791",
+  "pattern": "print version.",
+  "example": "Print version.",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic CLI option description",
+  "label_B": "not",
+  "reason_B": "CLI option description, project-specific"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t2656","label":"template","reason":"generic table header that fits any spec"},
+{"id":"t2660","label":"template","reason":"generic advice heading, fits any spec word for word"},
+{"id":"t2685","label":"template","reason":"front matter field with filled-in value (rule 2)"},
+{"id":"t2701","label":"template","reason":"generic placeholder tag from the tool's template"},
+{"id":"t2774","label":"not","reason":"task names a specific file, CHANGELOG.md"},
+{"id":"t2784","label":"template","reason":"generic guideline that fits any spec word for word"},
+{"id":"t2791","label":"template","reason":"generic CLI option description, fits any spec"}
+]

@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t26",
+  "pattern": "- content-type: <x>",
+  "example": "- Content-Type: `application/json`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t27",
+  "pattern": "#### scenario: slow query detection",
+  "example": "#### Scenario: Slow query detection",
+  "tool": "openspec"
+ },
+ {
+  "id": "t28",
+  "pattern": "- **format:** markdown",
+  "example": "- **Format:** Markdown",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t29",
+  "pattern": "- **when** a <x> with <x> is rendered",
+  "example": "- **WHEN** a `Confirm` with `open={true}` is rendered",
+  "tool": "openspec"
+ },
+ {
+  "id": "t30",
+  "pattern": "_parsing_ such json has some additional constraints not beyond what is normally",
+  "example": "_Parsing_ such JSON has some additional constraints not beyond what is normally",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t31",
+  "pattern": "- raw provider payloads",
+  "example": "- raw provider payloads",
+  "tool": "openspec"
+ },
+ {
+  "id": "t32",
+  "pattern": "file_extensions: <x>",
+  "example": "file_extensions: [\".md\", \".mdx\"]",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t33",
+  "pattern": "* **arguments:**",
+  "example": "*   **Arguments:**",
+  "tool": "conductor"
+ },
+ {
+  "id": "t34",
+  "pattern": "| { ok: true; data: t }",
+  "example": "| { ok: true; data: T }",
+  "tool": "openspec"
+ },
+ {
+  "id": "t35",
+  "pattern": "discovery.",
+  "example": "discovery.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t36",
+  "pattern": "updatebyid(id: string, patch: partial<toutput>): promise<toutput | null>;",
+  "example": "updateById(id: string, patch: Partial<TOutput>): Promise<TOutput | null>;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t37",
+  "pattern": "#### scenario: permission check",
+  "example": "#### Scenario: Permission check",
+  "tool": "openspec"
+ },
+ {
+  "id": "t38",
+  "pattern": "### crash recovery: manual, not automatic",
+  "example": "### Crash Recovery: Manual, Not Automatic",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t39",
+  "pattern": "<n>. **plugin authors** — clear contracts for extension points",
+  "example": "4. **Plugin authors** — Clear contracts for extension points",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t40",
+  "pattern": "- tapping a video item opens it in the youtube app (platform-specific deep links) or falls back to browser via <x>",
+  "example": "- Tapping a video item opens it in the YouTube app (platform-specific deep links) or falls back to browser via `Linking`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t41",
+  "pattern": "### requirement: automated testing",
+  "example": "### Requirement: Automated Testing",
+  "tool": "openspec"
+ },
+ {
+  "id": "t42",
+  "pattern": "- **when** <x> é chamado",
+  "example": "- **WHEN** `load` é chamado",
+  "tool": "openspec"
+ },
+ {
+  "id": "t43",
+  "pattern": "#### scenario: heading gets an id",
+  "example": "#### Scenario: Heading gets an ID",
+  "tool": "openspec"
+ },
+ {
+  "id": "t44",
+  "pattern": "functional after the addition (backwards compatibility verified).",
+  "example": "functional after the addition (backwards compatibility verified).",
+  "tool": "speckit"
+ },
+ {
+  "id": "t45",
+  "pattern": "- **and** the <x> shall be set to the user's <x> (e.g., <x>)",
+  "example": "- **AND** the `SpeechSynthesisUtterance.Lang` SHALL be set to the user's `PreferredLanguage` (e.g., `\"es-ES\"`)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t46",
+  "pattern": "which are all immutable, are hashable.",
+  "example": "which are all immutable, are hashable.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t47",
+  "pattern": "forbidonly: !!process.env.ci,",
+  "example": "forbidOnly: !!process.env.CI,",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t48",
+  "pattern": "<n>. **given** an error occurs, **when** the error state appears, **then** it uses sophisticated error visual treatment with clear, actionable messaging",
+  "example": "3. **Given** an error occurs, **When** the error state appears, **Then** it uses sophisticated error visual treatment with clear, actionable messaging",
+  "tool": "speckit"
+ },
+ {
+  "id": "t49",
+  "pattern": "#### scenario: unauthenticated request rejected",
+  "example": "#### Scenario: Unauthenticated request rejected",
+  "tool": "openspec"
+ },
+ {
+  "id": "t50",
+  "pattern": "begin immediate;",
+  "example": "BEGIN IMMEDIATE;",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t26","label":"not","reason":"HTTP header with project-specific value"},
+{"id":"t27","label":"not","reason":"Specific scenario title"},
+{"id":"t28","label":"template","reason":"Field label with generic value"},
+{"id":"t29","label":"not","reason":"Scenario line with project-specific content"},
+{"id":"t30","label":"not","reason":"Normal prose sentence from a document"},
+{"id":"t31","label":"not","reason":"Project-specific list item"},
+{"id":"t32","label":"not","reason":"Config key with value"},
+{"id":"t33","label":"template","reason":"Generic label"},
+{"id":"t34","label":"not","reason":"Code"},
+{"id":"t35","label":"template","reason":"Generic single word fragment"},
+{"id":"t36","label":"not","reason":"Code"},
+{"id":"t37","label":"not","reason":"Specific scenario title"},
+{"id":"t38","label":"not","reason":"Project-specific heading"},
+{"id":"t39","label":"not","reason":"Project-specific content item"},
+{"id":"t40","label":"not","reason":"Project-specific sentence"},
+{"id":"t41","label":"not","reason":"Requirement title"},
+{"id":"t42","label":"not","reason":"Scenario line with project content"},
+{"id":"t43","label":"not","reason":"Specific scenario title"},
+{"id":"t44","label":"not","reason":"Project-specific sentence fragment"},
+{"id":"t45","label":"not","reason":"Scenario line with project content"},
+{"id":"t46","label":"not","reason":"Prose fragment"},
+{"id":"t47","label":"not","reason":"Code"},
+{"id":"t48","label":"not","reason":"Scenario line with project content"},
+{"id":"t49","label":"not","reason":"Specific scenario title"},
+{"id":"t50","label":"not","reason":"Code"}
+]

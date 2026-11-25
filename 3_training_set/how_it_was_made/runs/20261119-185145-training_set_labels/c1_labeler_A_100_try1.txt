@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t301",
+  "pattern": "host=<n>.<n>.<n>.<n>",
+  "example": "HOST=0.0.0.0",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t302",
+  "pattern": "## <n>) acceptance criteria checklist",
+  "example": "## 19) Acceptance Criteria Checklist",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t303",
+  "pattern": "- **cancellable**: investor can revoke pending authwit before issuer settles.",
+  "example": "- **Cancellable**: Investor can revoke pending authwit before issuer settles.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t304",
+  "pattern": "# persistence",
+  "example": "# Persistence",
+  "tool": "openspec"
+ },
+ {
+  "id": "t305",
+  "pattern": "### <n>.<n> sessions",
+  "example": "### 2.1 Sessions",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t306",
+  "pattern": "- **when** se llama <x> con <x>",
+  "example": "- **WHEN** se llama `changeStatus` con `nuevoEstado = 'ANULADO'`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t307",
+  "pattern": "### requirement: reference documentation",
+  "example": "### Requirement: Reference Documentation",
+  "tool": "openspec"
+ },
+ {
+  "id": "t308",
+  "pattern": "### dict·popitem",
+  "example": "### dict·popitem",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t309",
+  "pattern": "- at this stage, enemies can overlap with each other and the player.",
+  "example": "- At this stage, enemies can overlap with each other and the player.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t310",
+  "pattern": "|----|-----------|------------|",
+  "example": "|----|-----------|------------|",
+  "tool": "openspec"
+ },
+ {
+  "id": "t311",
+  "pattern": "|. '-----.------------------ type (type<n>)",
+  "example": "|.     '-----.------------------ type (type3)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t312",
+  "pattern": "- how does system handle messages without signatures (e.g., system messages)?",
+  "example": "- How does system handle messages without signatures (e.g., system messages)?",
+  "tool": "speckit"
+ },
+ {
+  "id": "t313",
+  "pattern": "code: \"validation_error\",",
+  "example": "code: \"VALIDATION_ERROR\",",
+  "tool": "openspec"
+ },
+ {
+  "id": "t314",
+  "pattern": "- <x> stays concise and routes to focused references.",
+  "example": "- `SKILL.md` stays concise and routes to focused references.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t315",
+  "pattern": "- <x> - normalized data with scores",
+  "example": "- `report.json` - Normalized data with scores",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t316",
+  "pattern": "├─ optimize latency to backend (not user) → smart-placement/",
+  "example": "├─ Optimize latency to backend (not user) → smart-placement/",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t317",
+  "pattern": "# kernel size check",
+  "example": "# Kernel Size Check",
+  "tool": "openspec"
+ },
+ {
+  "id": "t318",
+  "pattern": "│ ├── run e<n>e tests │",
+  "example": "│     ├── Run E2E tests                                           │",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t319",
+  "pattern": "then display success message with archived name and list of updated specs",
+  "example": "THEN display success message with archived name and list of updated specs",
+  "tool": "openspec"
+ },
+ {
+  "id": "t320",
+  "pattern": "model: claude-sonnet-<n>",
+  "example": "model: claude-sonnet-4",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t321",
+  "pattern": "- supports google lens and google reverse image search for visual lookups.",
+  "example": "- Supports Google Lens and Google Reverse Image search for visual lookups.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t322",
+  "pattern": "name: apikeyvalidation",
+  "example": "name: apiKeyValidation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t323",
+  "pattern": "choice).",
+  "example": "choice).",
+  "tool": "openspec"
+ },
+ {
+  "id": "t324",
+  "pattern": "\"initialvalue\": \"=@instance('award').award_amount\"",
+  "example": "\"initialValue\": \"=@instance('award').award_amount\"",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t325",
+  "pattern": "specs:",
+  "example": "specs:",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t301","label":"not","reason":"config code line"},
+{"id":"t302","label":"template","reason":"generic numbered section heading"},
+{"id":"t303","label":"not","reason":"project-specific content"},
+{"id":"t304","label":"template","reason":"generic section heading"},
+{"id":"t305","label":"not","reason":"specific component heading, project content"},
+{"id":"t306","label":"not","reason":"scenario line with project content"},
+{"id":"t307","label":"not","reason":"requirement title"},
+{"id":"t308","label":"not","reason":"specific technical heading"},
+{"id":"t309","label":"not","reason":"project-specific sentence"},
+{"id":"t310","label":"not","reason":"table formatting"},
+{"id":"t311","label":"not","reason":"diagram formatting"},
+{"id":"t312","label":"not","reason":"project-specific question"},
+{"id":"t313","label":"not","reason":"code"},
+{"id":"t314","label":"not","reason":"project-specific sentence"},
+{"id":"t315","label":"not","reason":"project-specific content"},
+{"id":"t316","label":"not","reason":"diagram content"},
+{"id":"t317","label":"not","reason":"specific check heading, project content"},
+{"id":"t318","label":"not","reason":"diagram formatting content"},
+{"id":"t319","label":"not","reason":"scenario line with project content"},
+{"id":"t320","label":"not","reason":"config code"},
+{"id":"t321","label":"not","reason":"project-specific sentence"},
+{"id":"t322","label":"not","reason":"code/config"},
+{"id":"t323","label":"not","reason":"sentence fragment"},
+{"id":"t324","label":"not","reason":"code"},
+{"id":"t325","label":"not","reason":"code/yaml key"}]

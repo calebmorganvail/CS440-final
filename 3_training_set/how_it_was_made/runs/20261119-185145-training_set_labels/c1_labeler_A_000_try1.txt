@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t201",
+  "pattern": "### <n>.<n> gating mechanics",
+  "example": "### 3.4 Gating Mechanics",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t202",
+  "pattern": "### us-<n>: navigate history pages",
+  "example": "### US-003: Navigate History Pages",
+  "tool": "speckit"
+ },
+ {
+  "id": "t203",
+  "pattern": "- **best practice:** include what it does and when to use it",
+  "example": "- **Best Practice:** Include what it does and when to use it",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t204",
+  "pattern": "example (fetching a space's link set):",
+  "example": "Example (fetching a space's link set):",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t205",
+  "pattern": "- <x> and",
+  "example": "- `recordNodeStart(runId, nodeId, iteration, at)` and",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t206",
+  "pattern": "\"authority\": \"aaoifi\", \"version\": \"<n>\",",
+  "example": "\"authority\": \"AAOIFI\", \"version\": \"2017\",",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t207",
+  "pattern": "- for image<n>.jpg: \"a giraffe standing in the savannah\"",
+  "example": "- For image1.jpg: \"A giraffe standing in the savannah\"",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t208",
+  "pattern": "\"fixes\": [",
+  "example": "\"fixes\": [",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t209",
+  "pattern": "\"public\": false",
+  "example": "\"public\": false",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t210",
+  "pattern": "│ └─────────────────────────────────────────────────────────────┘│",
+  "example": "│  └─────────────────────────────────────────────────────────────┘│",
+  "tool": "speckit"
+ },
+ {
+  "id": "t211",
+  "pattern": "- ja: 有効なセッション下で妥当な新パスワードを <x> に post すると、パスワードが更新され <n> と成功メッセージが返る。",
+  "example": "- JA: 有効なセッション下で妥当な新パスワードを `/api/auth/update-password` に POST すると、パスワードが更新され 200 と成功メッセージが返る。",
+  "tool": "openspec"
+ },
+ {
+  "id": "t212",
+  "pattern": "- **given** a store-backed root whose <x> remote differs from the",
+  "example": "- **GIVEN** a store-backed root whose `store.yaml` remote differs from the",
+  "tool": "openspec"
+ },
+ {
+  "id": "t213",
+  "pattern": "- **id**: <n>-template-repo-cleanup",
+  "example": "- **ID**: 018-template-repo-cleanup",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t214",
+  "pattern": "### user story <n> - track order status (priority: p<n>)",
+  "example": "### User Story 5 - Track Order Status (Priority: P2)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t215",
+  "pattern": "## migration notes",
+  "example": "## Migration Notes",
+  "tool": "openspec"
+ },
+ {
+  "id": "t216",
+  "pattern": "### magic",
+  "example": "### magic",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t217",
+  "pattern": "└── vite.config.ts",
+  "example": "└── vite.config.ts",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t218",
+  "pattern": "**token storage**",
+  "example": "**Token Storage**",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t219",
+  "pattern": "- <x>: icon identifier",
+  "example": "- `icon`: icon identifier",
+  "tool": "openspec"
+ },
+ {
+  "id": "t220",
+  "pattern": "- **request body**:",
+  "example": "- **Request Body**:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t221",
+  "pattern": "<n>. **extensible core.** clean boundaries so plugins can add capabilities (adapters, knowledge base, revenue tracking) without modifying core.",
+  "example": "9. **Extensible core.** Clean boundaries so plugins can add capabilities (Adapters, knowledge base, revenue tracking) without modifying core.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t222",
+  "pattern": "### functional success criteria",
+  "example": "### Functional Success Criteria",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t223",
+  "pattern": "| real-usage signal | <!-- populated by harvest-sessions when sessions exist --> | distillery/.eval-data/ia-brainstorming/ (created by harvest-sessions) |",
+  "example": "| Real-usage signal | <!-- populated by harvest-sessions when sessions exist --> | distillery/.eval-data/ia-brainstorming/ (created by harvest-sessions) |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t224",
+  "pattern": "- <x>: the blockhash to use for the transaction batch.",
+  "example": "- `blockhash`: The blockhash to use for the transaction batch.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t225",
+  "pattern": "class planstep(basemodel):",
+  "example": "class PlanStep(BaseModel):",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t201","label":"not","reason":"specific project section about gating mechanics"},
+{"id":"t202","label":"not","reason":"numbered user story with project-specific title"},
+{"id":"t203","label":"template","reason":"generic advice sentence, fits any spec"},
+{"id":"t204","label":"not","reason":"project-specific example introduction"},
+{"id":"t205","label":"not","reason":"code identifier fragment, project-specific"},
+{"id":"t206","label":"not","reason":"JSON code content"},
+{"id":"t207","label":"not","reason":"project-specific example content"},
+{"id":"t208","label":"not","reason":"JSON code"},
+{"id":"t209","label":"not","reason":"JSON code"},
+{"id":"t210","label":"not","reason":"box-drawing formatting"},
+{"id":"t211","label":"not","reason":"project-specific scenario sentence"},
+{"id":"t212","label":"not","reason":"scenario line with project content"},
+{"id":"t213","label":"template","reason":"field label with filled-in value"},
+{"id":"t214","label":"not","reason":"numbered user story with specific title"},
+{"id":"t215","label":"template","reason":"generic section heading"},
+{"id":"t216","label":"not","reason":"project-specific heading"},
+{"id":"t217","label":"not","reason":"file tree entry"},
+{"id":"t218","label":"not","reason":"project-specific topic label"},
+{"id":"t219","label":"not","reason":"project-specific field description"},
+{"id":"t220","label":"template","reason":"generic API field label"},
+{"id":"t221","label":"not","reason":"project-specific principle sentence"},
+{"id":"t222","label":"template","reason":"generic section heading"},
+{"id":"t223","label":"not","reason":"project-specific table row"},
+{"id":"t224","label":"not","reason":"project-specific parameter description"},
+{"id":"t225","label":"not","reason":"code"}]

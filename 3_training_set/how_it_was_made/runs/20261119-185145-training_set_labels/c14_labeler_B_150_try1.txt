@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t2951",
+  "pattern": "redis_host=redis",
+  "example": "REDIS_HOST=redis",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2952",
+  "pattern": "workspace/",
+  "example": "workspace/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2953",
+  "pattern": "import multer from 'multer';",
+  "example": "import multer from 'multer';",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2954",
+  "pattern": "├── calendar/ # new - scheduling",
+  "example": "├── calendar/       # New - Scheduling",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2955",
+  "pattern": "**prompt template**:",
+  "example": "**Prompt Template**:",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2956",
+  "pattern": "**verification**",
+  "example": "**Verification**",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2957",
+  "pattern": "### phase <n>: bundle",
+  "example": "### Phase 9: Bundle",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2958",
+  "pattern": "the key words \"must\", \"must not\", \"required\", \"shall\", \"shall not\", \"should\", \"should not\", \"recommended\", \"may\", and \"optional\" in this document are to be interpreted as described in <x>(https://www.rfc-editor.org/rfc/rfc<n>).",
+  "example": "The key words \"MUST\", \"MUST NOT\", \"REQUIRED\", \"SHALL\", \"SHALL NOT\", \"SHOULD\", \"SHOULD NOT\", \"RECOMMENDED\", \"MAY\", and \"OPTIONAL\" in this document are to be interpreted as described in [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119).",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2959",
+  "pattern": "- **when** 執行 <x>",
+  "example": "- **WHEN** 執行 `001_schema.sql`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2960",
+  "pattern": "evenly sized blocks that are used as the logical unit of storage.",
+  "example": "evenly sized blocks that are used as the logical unit of storage.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2961",
+  "pattern": "isactive={true}",
+  "example": "isActive={true}",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2962",
+  "pattern": "- <x> (string) - configures",
+  "example": "- `fontFeature` (string) - configures",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2963",
+  "pattern": "templates:",
+  "example": "templates:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2964",
+  "pattern": "<n>. default: <x>",
+  "example": "3. Default: `\"${server}_${tool}\"`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2965",
+  "pattern": "|--------------|------|",
+  "example": "|--------------|------|",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2966",
+  "pattern": "**components under test**:",
+  "example": "**Components Under Test**:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2967",
+  "pattern": "│ │ ├── claude.md # main channel memory",
+  "example": "│   │   ├── CLAUDE.md              # Main channel memory",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2968",
+  "pattern": "#### scenario: tooltip appears above bar when space available",
+  "example": "#### Scenario: Tooltip appears above bar when space available",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2969",
+  "pattern": "terraform plan -input=false -var-file=variables.tfvars",
+  "example": "terraform plan -input=false -var-file=variables.tfvars",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2970",
+  "pattern": "for the remaining controls, refer to the migration guide to consume them in v<n>. https://react.fluentui.dev/?path=/docs/concepts-migration-from-v<n>-components-charts-migration--docs",
+  "example": "For the remaining controls, refer to the migration guide to consume them in v9. https://react.fluentui.dev/?path=/docs/concepts-migration-from-v8-components-charts-migration--docs",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2971",
+  "pattern": "# hookscene",
+  "example": "# HookScene",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2972",
+  "pattern": "baseline).",
+  "example": "baseline).",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2973",
+  "pattern": "the <x> should prefer the account’s configured custom check-in url when present, otherwise fall back to the site-type router check-in path for the account’s <x>.",
+  "example": "The `checkInUrl` SHOULD prefer the account’s configured custom check-in URL when present, otherwise fall back to the site-type router check-in path for the account’s `site_url`.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2974",
+  "pattern": "create table projects (",
+  "example": "CREATE TABLE projects (",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2975",
+  "pattern": "| 大字体 | 否 | 无 ui 相关 | n/a |",
+  "example": "| 大字体 | 否 | 无 UI 相关 | N/A |",
+  "tool": "dot_specs"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t2951","label":"not","reason":"config/code line"},
+{"id":"t2952","label":"not","reason":"bare path, project content"},
+{"id":"t2953","label":"not","reason":"code"},
+{"id":"t2954","label":"not","reason":"directory tree with project-specific content"},
+{"id":"t2955","label":"template","reason":"generic field label"},
+{"id":"t2956","label":"template","reason":"generic label"},
+{"id":"t2957","label":"not","reason":"project-specific phase title"},
+{"id":"t2958","label":"template","reason":"standard RFC 2119 boilerplate"},
+{"id":"t2959","label":"not","reason":"scenario line with project content"},
+{"id":"t2960","label":"not","reason":"project-specific prose"},
+{"id":"t2961","label":"not","reason":"code"},
+{"id":"t2962","label":"not","reason":"project-specific parameter description"},
+{"id":"t2963","label":"not","reason":"config key, not generic structure"},
+{"id":"t2964","label":"not","reason":"project-specific default value"},
+{"id":"t2965","label":"not","reason":"table formatting"},
+{"id":"t2966","label":"template","reason":"generic field label"},
+{"id":"t2967","label":"not","reason":"directory tree content"},
+{"id":"t2968","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2969","label":"not","reason":"code/command"},
+{"id":"t2970","label":"not","reason":"project-specific sentence"},
+{"id":"t2971","label":"not","reason":"project name heading"},
+{"id":"t2972","label":"not","reason":"sentence fragment"},
+{"id":"t2973","label":"not","reason":"project-specific requirement sentence"},
+{"id":"t2974","label":"not","reason":"code"},
+{"id":"t2975","label":"not","reason":"table row with project content"}
+]

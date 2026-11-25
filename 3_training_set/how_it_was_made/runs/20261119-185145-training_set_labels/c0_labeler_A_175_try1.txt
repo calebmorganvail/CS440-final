@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t176",
+  "pattern": "shelf exist but rack \"rkr<n>\" does not exist, **when** barcode scan completes,",
+  "example": "Shelf exist but Rack \"RKR1\" does not exist, **When** barcode scan completes,",
+  "tool": "speckit"
+ },
+ {
+  "id": "t177",
+  "pattern": "- **response**: <x>",
+  "example": "- **Response**: `Result<Success>`",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t178",
+  "pattern": "**component architecture**:",
+  "example": "**Component Architecture**:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t179",
+  "pattern": "- **when** a client calls <x> with <x>",
+  "example": "- **WHEN** a client calls `/v1/chat/completions` with `enable_thinking: true`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t180",
+  "pattern": "\"message\": \"success\",",
+  "example": "\"message\": \"success\",",
+  "tool": "openspec"
+ },
+ {
+  "id": "t181",
+  "pattern": "### baseline tokens & specs",
+  "example": "### Baseline tokens & specs",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t182",
+  "pattern": "## <n>. goals & success criteria",
+  "example": "## 2. Goals & Success Criteria",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t183",
+  "pattern": "│ │ └── api/",
+  "example": "│   │   └── api/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t184",
+  "pattern": "## shapes",
+  "example": "## Shapes",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t185",
+  "pattern": "- **when** user runs <x> or <x> without <x> and no changes exist",
+  "example": "- **WHEN** user runs `openspec show` or `openspec instructions` without `--change` and no changes exist",
+  "tool": "openspec"
+ },
+ {
+  "id": "t186",
+  "pattern": "- **and** the operator's manifest is now inconsistent with the runtime state — surfacing the conflict is owned by the controller's reconcile loop, not by ark-api",
+  "example": "- **AND** the operator's manifest is now inconsistent with the runtime state — surfacing the conflict is owned by the controller's reconcile loop, not by ark-api",
+  "tool": "openspec"
+ },
+ {
+  "id": "t187",
+  "pattern": "- voice input",
+  "example": "- Voice input",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t188",
+  "pattern": "create table shares (",
+  "example": "CREATE TABLE shares (",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t189",
+  "pattern": "{ \"name\": \"audience\", \"type\": \"string\", \"required\": true },",
+  "example": "{ \"name\": \"audience\", \"type\": \"string\", \"required\": true },",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t190",
+  "pattern": "create, update, delete, and list groups within the organization. manage group membership (add, remove, update member roles). members can be users, other groups, or service accounts. groups can be searched by name, email, or member.",
+  "example": "Create, update, delete, and list groups within the organization. Manage group membership (add, remove, update member roles). Members can be users, other groups, or service accounts. Groups can be searched by name, email, or member.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t191",
+  "pattern": "│ infrastructure layer │",
+  "example": "│                              Infrastructure Layer                              │",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t192",
+  "pattern": "- **and** preserves the active filters while resetting pagination to the first page",
+  "example": "- **AND** preserves the active filters while resetting pagination to the first page",
+  "tool": "openspec"
+ },
+ {
+  "id": "t193",
+  "pattern": "pagelogic->>ui: render <features />",
+  "example": "PageLogic->>UI: Render <Features />",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t194",
+  "pattern": "updatedat text not null default (datetime('now')),",
+  "example": "updatedAt TEXT NOT NULL DEFAULT (datetime('now')),",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t195",
+  "pattern": "#### single-bit flag",
+  "example": "#### Single-bit flag",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t196",
+  "pattern": "### requirement: user can register with email, password, and display name",
+  "example": "### Requirement: User can register with email, password, and display name",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t197",
+  "pattern": "healthcheck:",
+  "example": "healthcheck:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t198",
+  "pattern": "- **and** usuarios con otro rol activo no ven la seccion configuracion aunque tengan <x> asignado",
+  "example": "- **AND** usuarios con otro rol activo no ven la seccion Configuracion aunque tengan `admin` asignado",
+  "tool": "openspec"
+ },
+ {
+  "id": "t199",
+  "pattern": "- a review-watch and an issue-watch poller mirror the github ones: users can",
+  "example": "- A review-watch and an issue-watch poller mirror the GitHub ones: users can",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t200",
+  "pattern": "<n>. navigation between pages",
+  "example": "3. Navigation between pages",
+  "tool": "caffeine"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t176","label":"not","reason":"project-specific scenario content"},
+{"id":"t177","label":"template","reason":"field label with filled-in value"},
+{"id":"t178","label":"template","reason":"generic label"},
+{"id":"t179","label":"not","reason":"scenario line with project-specific endpoint"},
+{"id":"t180","label":"not","reason":"code/JSON"},
+{"id":"t181","label":"not","reason":"project-specific heading about tokens"},
+{"id":"t182","label":"template","reason":"generic numbered section heading"},
+{"id":"t183","label":"not","reason":"directory tree formatting"},
+{"id":"t184","label":"template","reason":"generic section heading"},
+{"id":"t185","label":"not","reason":"scenario line with project-specific commands"},
+{"id":"t186","label":"not","reason":"project-specific scenario sentence"},
+{"id":"t187","label":"not","reason":"project-specific list item"},
+{"id":"t188","label":"not","reason":"code"},
+{"id":"t189","label":"not","reason":"code/JSON"},
+{"id":"t190","label":"not","reason":"project-specific prose"},
+{"id":"t191","label":"not","reason":"box diagram formatting"},
+{"id":"t192","label":"not","reason":"scenario line with project content"},
+{"id":"t193","label":"not","reason":"sequence diagram code"},
+{"id":"t194","label":"not","reason":"code"},
+{"id":"t195","label":"not","reason":"specific technical heading"},
+{"id":"t196","label":"not","reason":"requirement title"},
+{"id":"t197","label":"not","reason":"config code"},
+{"id":"t198","label":"not","reason":"project-specific scenario line"},
+{"id":"t199","label":"not","reason":"project-specific sentence"},
+{"id":"t200","label":"not","reason":"project-specific numbered item"}]

@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t2551",
+  "pattern": "when the user presses <x> in the worker tui dashboard while a task is running,",
+  "example": "WHEN the user presses `c` in the Worker TUI dashboard while a task is running,",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2552",
+  "pattern": "<n>. **given** heading hierarchy with skipped levels (h<n>→h<n>), **when** validated, **then** issue is identified",
+  "example": "4. **Given** heading hierarchy with skipped levels (H1→H3), **When** validated, **Then** issue is identified",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2553",
+  "pattern": "### r<n> — gemini 룰 <n>개 추가",
+  "example": "### R4 — Gemini 룰 3개 추가",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2554",
+  "pattern": "{ type: 'ping' }",
+  "example": "{ type: 'ping' }",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2555",
+  "pattern": "#### scenario: switching focus updates toolbar state",
+  "example": "#### Scenario: Switching focus updates toolbar state",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2556",
+  "pattern": "* each azure container app has its own service principal",
+  "example": "* Each Azure Container App has its own Service Principal",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2557",
+  "pattern": "# purpose",
+  "example": "# Purpose",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2558",
+  "pattern": "## <n>. ゴール / 非ゴール",
+  "example": "## 2. ゴール / 非ゴール",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2559",
+  "pattern": "**query params:** <x>, <x>, <x>",
+  "example": "**Query params:** `collection_id`, `from`, `to`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2560",
+  "pattern": "- <x>: generate text from single-turn or multi-turn prompts. supports system instructions, json response schema, safety settings, thinking controls, code execution, google search grounding, url context, and cached content references.",
+  "example": "- `generate_text`: Generate text from single-turn or multi-turn prompts. Supports system instructions, JSON response schema, safety settings, thinking controls, code execution, Google Search grounding, URL Context, and cached content references.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2561",
+  "pattern": "<n>: <n>b <n> <n> <n> <n> <n> <n>f <n> <n> <n> <n>e <n> <n> <n> <n>d <n> k<n>\"...........mi",
+  "example": "00000050: 6b 31 22 08 00 05 1f 00 00 00 1e 00 00 00 6d 69  k1\"...........mi",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2562",
+  "pattern": "next_public_app_url=https://yourdomain.com",
+  "example": "NEXT_PUBLIC_APP_URL=https://yourdomain.com",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2563",
+  "pattern": "<n>. mindray ba-<n>a (rs<n>)",
+  "example": "5. Mindray BA-88A (RS232)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2564",
+  "pattern": "the pointer to the next metadata-pair in the directory is stored in a tail tag,",
+  "example": "The pointer to the next metadata-pair in the directory is stored in a tail tag,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2565",
+  "pattern": "- undo/redo functionality",
+  "example": "- Undo/redo functionality",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2566",
+  "pattern": "body,",
+  "example": "body,",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2567",
+  "pattern": "### high-level pipeline",
+  "example": "### High-Level Pipeline",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2568",
+  "pattern": "the avatar is non-interactive.",
+  "example": "The Avatar is non-interactive.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2569",
+  "pattern": "export class allcareersservice implements iscraper {",
+  "example": "export class AllcareersService implements IScraper {",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2570",
+  "pattern": "url: <x>",
+  "example": "URL: `?inject_delay=blue_line`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2571",
+  "pattern": "- if <x> and note has no <x>, generate new slug (<x>)",
+  "example": "- If `isPublic = true` and note has no `public_slug`, generate new slug (`nanoid()`)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2572",
+  "pattern": "project data",
+  "example": "project data",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2573",
+  "pattern": "- **then** the <x> key is ignored (no tag-based narrowing) and the result is the same as if no <x> were supplied",
+  "example": "- **THEN** the `tags` key is ignored (no tag-based narrowing) and the result is the same as if no `tags` were supplied",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2574",
+  "pattern": "| environment / runtime / commands | <n>_environment.md |",
+  "example": "| Environment / runtime / commands | 01_ENVIRONMENT.md |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2575",
+  "pattern": "### page architecture",
+  "example": "### Page Architecture",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t2551","label":"not","reason":"project-specific scenario sentence"},
+{"id":"t2552","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t2553","label":"not","reason":"numbered requirement title, specific content"},
+{"id":"t2554","label":"not","reason":"code"},
+{"id":"t2555","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2556","label":"not","reason":"project-specific Azure statement"},
+{"id":"t2557","label":"template","reason":"generic section heading"},
+{"id":"t2558","label":"template","reason":"generic heading: goals / non-goals"},
+{"id":"t2559","label":"template","reason":"generic field label with placeholder values"},
+{"id":"t2560","label":"not","reason":"describes specific tool, project content"},
+{"id":"t2561","label":"not","reason":"hex dump, not template"},
+{"id":"t2562","label":"not","reason":"env config code"},
+{"id":"t2563","label":"not","reason":"project-specific list item"},
+{"id":"t2564","label":"not","reason":"project-specific sentence"},
+{"id":"t2565","label":"not","reason":"project-specific list item"},
+{"id":"t2566","label":"not","reason":"code fragment"},
+{"id":"t2567","label":"template","reason":"generic section heading"},
+{"id":"t2568","label":"not","reason":"project-specific sentence"},
+{"id":"t2569","label":"not","reason":"code"},
+{"id":"t2570","label":"not","reason":"mostly placeholder, project-specific value"},
+{"id":"t2571","label":"not","reason":"project-specific logic sentence"},
+{"id":"t2572","label":"not","reason":"project-specific content"},
+{"id":"t2573","label":"not","reason":"scenario line, project-specific"},
+{"id":"t2574","label":"not","reason":"project-specific table row"},
+{"id":"t2575","label":"template","reason":"generic section heading"}
+]

@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t2401",
+  "pattern": "integration.",
+  "example": "integration.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2402",
+  "pattern": "## recommended tech stack",
+  "example": "## Recommended Tech Stack",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2403",
+  "pattern": "the following invariants must hold:",
+  "example": "The following invariants MUST hold:",
+  "tool": "moai"
+ },
+ {
+  "id": "t2404",
+  "pattern": "### requirement: security",
+  "example": "### Requirement: Security",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2405",
+  "pattern": "the name input must validate on every keypress. rejected characters (spaces,",
+  "example": "The name input MUST validate on every keypress. Rejected characters (spaces,",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2406",
+  "pattern": "| input | output | notes |",
+  "example": "| Input | Output | Notes |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2407",
+  "pattern": "### health endpoint",
+  "example": "### Health Endpoint",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2408",
+  "pattern": "- ios safari <n>+",
+  "example": "- iOS Safari 14+",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2409",
+  "pattern": "## tables endpoints",
+  "example": "## Tables endpoints",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2410",
+  "pattern": "#### scenario: long response",
+  "example": "#### Scenario: Long response",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2411",
+  "pattern": "workdays: string<x>;",
+  "example": "workDays: string[];",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2412",
+  "pattern": "- pengumuman",
+  "example": "- Pengumuman",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2413",
+  "pattern": "## <n>. 次のステップ",
+  "example": "## 8. 次のステップ",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2414",
+  "pattern": "<x>, <x>, and <x>.",
+  "example": "`slot`, `epoch`, and `program_cache`.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2415",
+  "pattern": "<n> + <n> * <n> + <n> # <n>",
+  "example": "1 + 2 * 3 + 4                   # 11",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2416",
+  "pattern": "requires:",
+  "example": "requires:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2417",
+  "pattern": "- **when** a direct websocket <x> request includes <x>",
+  "example": "- **WHEN** a direct WebSocket `response.create` request includes `previous_response_id`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2418",
+  "pattern": "### <n>.<n> public features",
+  "example": "### 2.2 Public Features",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2419",
+  "pattern": "### <n>.<n> directory structure",
+  "example": "### 2.2 Directory Structure",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2420",
+  "pattern": "raw: collection<document>;",
+  "example": "raw: Collection<Document>;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2421",
+  "pattern": "### technical implementation plan",
+  "example": "### Technical Implementation Plan",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2422",
+  "pattern": "- **and** stdout includes <x>",
+  "example": "- **AND** stdout includes `already initialised`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2423",
+  "pattern": "- soc has full visibility",
+  "example": "- SOC has full visibility",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2424",
+  "pattern": "avatarurl string? @map(\"avatar_url\")",
+  "example": "avatarUrl       String?  @map(\"avatar_url\")",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2425",
+  "pattern": "**created**: november <n>, <n>",
+  "example": "**Created**: November 6, 2025",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t2401","label":"template","reason":"generic label line"},
+{"id":"t2402","label":"template","reason":"generic section heading"},
+{"id":"t2403","label":"template","reason":"generic invariant lead-in sentence"},
+{"id":"t2404","label":"not","reason":"requirement title"},
+{"id":"t2405","label":"not","reason":"project-specific sentence"},
+{"id":"t2406","label":"template","reason":"generic table header"},
+{"id":"t2407","label":"not","reason":"specific component heading"},
+{"id":"t2408","label":"not","reason":"project-specific content"},
+{"id":"t2409","label":"not","reason":"specific endpoints heading"},
+{"id":"t2410","label":"not","reason":"scenario title"},
+{"id":"t2411","label":"not","reason":"code"},
+{"id":"t2412","label":"not","reason":"project-specific content"},
+{"id":"t2413","label":"template","reason":"generic next steps heading"},
+{"id":"t2414","label":"not","reason":"mostly hidden project content"},
+{"id":"t2415","label":"not","reason":"code"},
+{"id":"t2416","label":"template","reason":"generic label"},
+{"id":"t2417","label":"not","reason":"scenario line, project-specific"},
+{"id":"t2418","label":"not","reason":"project-specific heading"},
+{"id":"t2419","label":"template","reason":"generic section heading"},
+{"id":"t2420","label":"not","reason":"code"},
+{"id":"t2421","label":"template","reason":"generic template heading"},
+{"id":"t2422","label":"not","reason":"scenario line, project-specific"},
+{"id":"t2423","label":"not","reason":"project-specific content"},
+{"id":"t2424","label":"not","reason":"code"},
+{"id":"t2425","label":"template","reason":"field label with value"}
+]

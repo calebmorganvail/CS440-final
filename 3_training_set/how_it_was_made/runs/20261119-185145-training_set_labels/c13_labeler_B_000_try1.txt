@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2601",
+  "pattern": "### regulatory constraints",
+  "example": "### Regulatory Constraints",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2602",
+  "pattern": "- **when** an error occurs",
+  "example": "- **WHEN** an error occurs",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2603",
+  "pattern": "- the parent account sets up separate api keys for each sub-account and uses the sub-account specific api key for transactions associated with that sub-account.",
+  "example": "- The parent account sets up separate API keys for each sub-account and uses the sub-account specific API key for transactions associated with that sub-account.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2604",
+  "pattern": "runtime.go",
+  "example": "runtime.go",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2605",
+  "pattern": "workflow_dispatch:",
+  "example": "workflow_dispatch:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2606",
+  "pattern": "region = \"us-east-<n>\"",
+  "example": "region = \"us-east-1\"",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2607",
+  "pattern": "| fix <x> test logger to capture <x> | assertions verify rendered messages with correct ids |",
+  "example": "| Fix `DispatchFailure` test logger to capture `fmt.Sprintf(format, args...)` | Assertions verify rendered messages with correct IDs |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2608",
+  "pattern": "vitest testing framework setup with configuration file, test directory structure, and a sample passing test to verify the setup works.",
+  "example": "Vitest testing framework setup with configuration file, test directory structure, and a sample passing test to verify the setup works.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2609",
+  "pattern": "flatted.stringify({a: 'a', n: <n>, b: 'b'}); // <x>",
+  "example": "flatted.stringify({a: 'a', n: 1, b: 'b'});  // [{\"a\":\"1\",\"n\":1,\"b\":\"2\"},\"a\",\"b\"]",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2610",
+  "pattern": "|------|---------|--------|-------------|",
+  "example": "|------|---------|--------|-------------|",
+  "tool": "moai"
+ },
+ {
+  "id": "t2611",
+  "pattern": "├── tsconfig.node.json",
+  "example": "├── tsconfig.node.json",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2612",
+  "pattern": "#### scenario: modal closes on backdrop click",
+  "example": "#### Scenario: Modal closes on backdrop click",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2613",
+  "pattern": "- when the page is rendered",
+  "example": "- WHEN the page is rendered",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2614",
+  "pattern": "| false positive rate | < <n>% | fp / total alerts |",
+  "example": "| False Positive Rate | < 5% | FP / Total alerts |",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2615",
+  "pattern": "also permitted, and has no effect.",
+  "example": "also permitted, and has no effect.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2616",
+  "pattern": "f(**dict(a=<n>)) # error: f takes at least <n> arguments (<n> given)",
+  "example": "f(**dict(a=2))                  # error: f takes at least 2 arguments (1 given)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2617",
+  "pattern": "% none literal percent sign",
+  "example": "%       none            literal percent sign",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2618",
+  "pattern": "┌─────────────────────────┐",
+  "example": "┌─────────────────────────┐",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2619",
+  "pattern": "- <x>: the hash of the transaction message encrypted using",
+  "example": "- `signatures`: the hash of the transaction message encrypted using",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2620",
+  "pattern": "- **then** persisted run history marks <x>",
+  "example": "- **THEN** persisted run history marks `trigger: \"scheduled\"`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2621",
+  "pattern": "│ └───────────────────────────────────────────────────────────────────┘ │",
+  "example": "│   └───────────────────────────────────────────────────────────────────┘    │",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2622",
+  "pattern": "const <x> = usestate<string | null>(null);",
+  "example": "const [error, setError] = useState<string | null>(null);",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2623",
+  "pattern": "│ ├── tasks.py",
+  "example": "│   ├── tasks.py",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2624",
+  "pattern": "- **when** a user specifies <x>",
+  "example": "- **WHEN** a user specifies `--assignee \"user1\"`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2625",
+  "pattern": "- plugin-registrable ui components (future)",
+  "example": "- Plugin-registrable UI components (future)",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2601","label":"template","reason":"generic section heading"},
+{"id":"t2602","label":"not","reason":"scenario line, only keyword from tool"},
+{"id":"t2603","label":"not","reason":"project-specific sentence"},
+{"id":"t2604","label":"not","reason":"filename, project content"},
+{"id":"t2605","label":"not","reason":"code/YAML key"},
+{"id":"t2606","label":"not","reason":"code configuration"},
+{"id":"t2607","label":"not","reason":"project-specific table row"},
+{"id":"t2608","label":"not","reason":"project-specific sentence"},
+{"id":"t2609","label":"not","reason":"code"},
+{"id":"t2610","label":"not","reason":"table formatting, no words"},
+{"id":"t2611","label":"not","reason":"directory tree file entry"},
+{"id":"t2612","label":"not","reason":"scenario title, project-specific"},
+{"id":"t2613","label":"not","reason":"scenario line, project-specific"},
+{"id":"t2614","label":"not","reason":"project-specific metric table row"},
+{"id":"t2615","label":"not","reason":"project prose fragment"},
+{"id":"t2616","label":"not","reason":"code"},
+{"id":"t2617","label":"not","reason":"project reference table row"},
+{"id":"t2618","label":"not","reason":"box-drawing formatting"},
+{"id":"t2619","label":"not","reason":"project-specific field description"},
+{"id":"t2620","label":"not","reason":"scenario line, project-specific"},
+{"id":"t2621","label":"not","reason":"box-drawing formatting"},
+{"id":"t2622","label":"not","reason":"code"},
+{"id":"t2623","label":"not","reason":"directory tree entry"},
+{"id":"t2624","label":"not","reason":"scenario line, project-specific"},
+{"id":"t2625","label":"not","reason":"project-specific list item"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1051",
+  "pattern": "- anonymous principals rejected for admin operations via <x> trap",
+  "example": "- Anonymous principals rejected for admin operations via `requireAdmin()` trap",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1052",
+  "pattern": "| **cluster owner** | <x> in cluster key | <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x>, <x> |",
+  "example": "| **Cluster Owner** | `msg.sender == owner` in cluster key | `reactivate`, `withdraw`, `migrateClusterToETH`, `registerValidator`, `bulkRegisterValidator`, `removeValidator`, `bulkRemoveValidator`, `exitValidator`, `bulkExitValidator` |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1053",
+  "pattern": "- global search across file names, descriptions, and tag names",
+  "example": "- Global search across file names, descriptions, and tag names",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1054",
+  "pattern": "│ └── cargo.toml",
+  "example": "│   └── Cargo.toml",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1055",
+  "pattern": "jsonl<x>",
+  "example": "JSONL[\"traces.jsonl\"]",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1056",
+  "pattern": "### search implementation",
+  "example": "### Search Implementation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1057",
+  "pattern": "#### scenario: status badge",
+  "example": "#### Scenario: Status badge",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1058",
+  "pattern": "## <n>. evaluation pipeline",
+  "example": "## 4. Evaluation Pipeline",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1059",
+  "pattern": "#### scenario: 内存指标",
+  "example": "#### Scenario: 内存指标",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1060",
+  "pattern": "- <x> environment variable",
+  "example": "- `BLACKBOARD_DB` environment variable",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1061",
+  "pattern": "status varchar(<n>) not null,",
+  "example": "status VARCHAR(20) NOT NULL,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1062",
+  "pattern": "# feature specification: smart submission forms",
+  "example": "# Feature Specification: Smart Submission Forms",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1063",
+  "pattern": "### requirement: source and dynamic plugins share mock mechanism",
+  "example": "### Requirement: Source and Dynamic Plugins Share Mock Mechanism",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1064",
+  "pattern": "- text (text)",
+  "example": "- text (TEXT)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1065",
+  "pattern": "| 필드 | 타입 | 설명 |",
+  "example": "| 필드 | 타입 | 설명 |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1066",
+  "pattern": "### requirement: diff mode",
+  "example": "### Requirement: Diff mode",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1067",
+  "pattern": "|-------|------|---------|-------------|",
+  "example": "|-------|------|---------|-------------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1068",
+  "pattern": "│ ├── page.tsx",
+  "example": "│   ├── page.tsx",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1069",
+  "pattern": "\"info\": {",
+  "example": "\"info\": {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1070",
+  "pattern": "- react hook form",
+  "example": "- React Hook Form",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1071",
+  "pattern": "### price",
+  "example": "### Price",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1072",
+  "pattern": "// domain/period/accounting_period.go",
+  "example": "// domain/period/accounting_period.go",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1073",
+  "pattern": "├── application",
+  "example": "├── application",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1074",
+  "pattern": "│ ┌─────────┐ │",
+  "example": "│    ┌─────────┐    │",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1075",
+  "pattern": "alerts:",
+  "example": "alerts:",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1051","label":"not","reason":"project-specific content sentence"},
+{"id":"t1052","label":"not","reason":"project-specific table row with code"},
+{"id":"t1053","label":"not","reason":"project-specific feature description"},
+{"id":"t1054","label":"not","reason":"directory tree formatting/file name"},
+{"id":"t1055","label":"not","reason":"mostly hidden/diagram content"},
+{"id":"t1056","label":"not","reason":"heading naming specific component"},
+{"id":"t1057","label":"not","reason":"scenario title is project-specific"},
+{"id":"t1058","label":"not","reason":"specific pipeline heading"},
+{"id":"t1059","label":"not","reason":"scenario title project-specific"},
+{"id":"t1060","label":"not","reason":"project-specific environment variable"},
+{"id":"t1061","label":"not","reason":"code"},
+{"id":"t1062","label":"not","reason":"feature-specific title"},
+{"id":"t1063","label":"not","reason":"requirement title project-specific"},
+{"id":"t1064","label":"not","reason":"project-specific list item"},
+{"id":"t1065","label":"template","reason":"generic field/type/description table header"},
+{"id":"t1066","label":"not","reason":"requirement title"},
+{"id":"t1067","label":"not","reason":"table formatting only"},
+{"id":"t1068","label":"not","reason":"directory tree file name"},
+{"id":"t1069","label":"not","reason":"code"},
+{"id":"t1070","label":"not","reason":"names specific technology"},
+{"id":"t1071","label":"not","reason":"project-specific field heading"},
+{"id":"t1072","label":"not","reason":"code comment with path"},
+{"id":"t1073","label":"not","reason":"directory tree"},
+{"id":"t1074","label":"not","reason":"diagram formatting"},
+{"id":"t1075","label":"not","reason":"config code"}]

@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t901",
+  "pattern": "owner:",
+  "example": "owner:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t902",
+  "pattern": "### パフォーマンス",
+  "example": "### パフォーマンス",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t903",
+  "pattern": "**default (proceeding):** read a brand name from the board envelope when present, falling",
+  "example": "**Default (proceeding):** read a brand name from the board envelope when present, falling",
+  "tool": "speckit"
+ },
+ {
+  "id": "t904",
+  "pattern": "it is also a meta-router: before authoring, it must choose the simplest adequate execution shape for the target skill and only then decide which artifacts are needed.",
+  "example": "It is also a meta-router: before authoring, it must choose the simplest adequate execution shape for the target skill and only then decide which artifacts are needed.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t905",
+  "pattern": "trace: true",
+  "example": "trace: true",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t906",
+  "pattern": "### utility tools",
+  "example": "### Utility Tools",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t907",
+  "pattern": "**migration**: <!-- how users or systems should adapt -->",
+  "example": "**Migration**: <!-- how users or systems should adapt -->",
+  "tool": "openspec"
+ },
+ {
+  "id": "t908",
+  "pattern": "- as a user, i don't see profiles i've already swiped on (like or pass) in my discovery stack.",
+  "example": "- As a user, I don't see profiles I've already swiped on (like or pass) in my discovery stack.",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t909",
+  "pattern": "│ ├───────────┤ ├──────────────────────────────────────┤ │",
+  "example": "│ ├───────────┤ ├──────────────────────────────────────┤                      │",
+  "tool": "speckit"
+ },
+ {
+  "id": "t910",
+  "pattern": "core.py -- atom storage, act-r activation, hybrid retrieval (<n>,<n> lines)",
+  "example": "core.py           -- Atom storage, ACT-R activation, hybrid retrieval (4,153 lines)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t911",
+  "pattern": "updatedat: date.now(),",
+  "example": "updatedAt: Date.now(),",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t912",
+  "pattern": "- verify contrast enforcement matches batch api",
+  "example": "- Verify contrast enforcement matches batch API",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t913",
+  "pattern": "bg: \"#<n>a<n>a<n>f\", // page background",
+  "example": "bg:         \"#0A0A0F\",   // Page background",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t914",
+  "pattern": "- 自動更新資料庫",
+  "example": "- 自動更新資料庫",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t915",
+  "pattern": "#### scenario: cache hit within ttl",
+  "example": "#### Scenario: Cache hit within TTL",
+  "tool": "openspec"
+ },
+ {
+  "id": "t916",
+  "pattern": "- **then** it rejects with <x>",
+  "example": "- **THEN** it rejects with `PromptNotFoundError`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t917",
+  "pattern": "workflow state.",
+  "example": "workflow state.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t918",
+  "pattern": "- **and** 系统不得执行<x>的卸载 sql、菜单清理或状态写入",
+  "example": "- **AND** 系统不得执行`multi-tenant`的卸载 SQL、菜单清理或状态写入",
+  "tool": "openspec"
+ },
+ {
+  "id": "t919",
+  "pattern": "### <n>.<n> threat model",
+  "example": "### 8.1 Threat Model",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t920",
+  "pattern": "- mobile-responsive",
+  "example": "- Mobile-responsive",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t921",
+  "pattern": "|-------|----------|---------|",
+  "example": "|-------|----------|---------|",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t922",
+  "pattern": "example json:",
+  "example": "Example JSON:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t923",
+  "pattern": "- <x>: admin query — returns sender email",
+  "example": "- `getSenderEmail()`: Admin query — returns sender email",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t924",
+  "pattern": "- configuracion de cores/estrategias",
+  "example": "- Configuracion de Cores/Estrategias",
+  "tool": "speckit"
+ },
+ {
+  "id": "t925",
+  "pattern": "\"two\" ] }",
+  "example": "\"two\" ] }",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t901","label":"template","reason":"generic field label"},
+{"id":"t902","label":"template","reason":"generic heading 'Performance' in Japanese"},
+{"id":"t903","label":"not","reason":"project-specific sentence about brand name"},
+{"id":"t904","label":"not","reason":"project-specific prose sentence"},
+{"id":"t905","label":"not","reason":"config/code line"},
+{"id":"t906","label":"template","reason":"generic section heading"},
+{"id":"t907","label":"template","reason":"template field label with placeholder comment"},
+{"id":"t908","label":"not","reason":"project-specific user story"},
+{"id":"t909","label":"not","reason":"box-drawing formatting"},
+{"id":"t910","label":"not","reason":"project-specific file listing"},
+{"id":"t911","label":"not","reason":"code"},
+{"id":"t912","label":"not","reason":"project-specific task item"},
+{"id":"t913","label":"not","reason":"code"},
+{"id":"t914","label":"not","reason":"project-specific item (auto-update database)"},
+{"id":"t915","label":"not","reason":"scenario title"},
+{"id":"t916","label":"not","reason":"scenario line with project content"},
+{"id":"t917","label":"not","reason":"sentence fragment, project content"},
+{"id":"t918","label":"not","reason":"scenario line with project content"},
+{"id":"t919","label":"template","reason":"generic numbered heading"},
+{"id":"t920","label":"template","reason":"generic requirement phrase"},
+{"id":"t921","label":"not","reason":"table formatting"},
+{"id":"t922","label":"template","reason":"generic label"},
+{"id":"t923","label":"not","reason":"project-specific function description"},
+{"id":"t924","label":"not","reason":"project-specific item"},
+{"id":"t925","label":"not","reason":"code/JSON fragment"}]

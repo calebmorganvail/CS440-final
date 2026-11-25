@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2876",
+  "pattern": "<x>, etc.) is a convention, not a requirement.",
+  "example": "`**Deprecation**`, etc.) is a convention, not a requirement.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2877",
+  "pattern": "koan <n> shall cover the ts <n>.<n> feature that allows typescript to narrow types based on the condition in each <x> clause within <x>.",
+  "example": "Koan 045 SHALL cover the TS 5.3 feature that allows TypeScript to narrow types based on the condition in each `case` clause within `switch(true)`.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2878",
+  "pattern": "## security and signing",
+  "example": "## Security and Signing",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2879",
+  "pattern": "#### scenario: empty filter is rejected",
+  "example": "#### Scenario: Empty filter is rejected",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2880",
+  "pattern": "artifacts text, -- json array of files changed, services affected, etc",
+  "example": "artifacts          TEXT,           -- JSON array of files changed, services affected, etc",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2881",
+  "pattern": "const bigblind = bigint(vs.big_blind as string ?? \"<n>\");",
+  "example": "const bigBlind = BigInt(vs.big_blind as string ?? \"0\");",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2882",
+  "pattern": "## propuesta de valor",
+  "example": "## Propuesta de valor",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2883",
+  "pattern": "# spec: dependency management",
+  "example": "# Spec: Dependency Management",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2884",
+  "pattern": "- automated certification generation",
+  "example": "- Automated certification generation",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2885",
+  "pattern": "inputschema: {",
+  "example": "inputSchema: {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2886",
+  "pattern": "\"open_positions\": <n>,",
+  "example": "\"open_positions\": 1,",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2887",
+  "pattern": "providing a backup during erase cycles in case power is lost. these two blocks",
+  "example": "providing a backup during erase cycles in case power is lost. These two blocks",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2888",
+  "pattern": "| <x> | display previous | show previously transmitted image |",
+  "example": "| `a=p` | Display previous | Show previously transmitted image |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2889",
+  "pattern": "- **then** the <x> is closed",
+  "example": "- **THEN** the `EventSource` is closed",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2890",
+  "pattern": "- **metadata**: retrieve video metadata for specific videos.",
+  "example": "- **Metadata**: Retrieve video metadata for specific videos.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2891",
+  "pattern": "**created**: october <n>, <n>",
+  "example": "**Created**: October 21, 2025",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2892",
+  "pattern": "- verify tag autocomplete shows only <n> standard categories",
+  "example": "- Verify tag autocomplete shows only 7 standard categories",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2893",
+  "pattern": "as inlines. the first word of the <x> is typically used to",
+  "example": "as inlines.  The first word of the [info string] is typically used to",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2894",
+  "pattern": "the system shall allow the api credential profiles page to launch both direct api verification and cli support verification for a stored profile without requiring a <x>.",
+  "example": "The system SHALL allow the API Credential Profiles page to launch both direct API verification and CLI support verification for a stored profile without requiring a `SiteAccount`.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2895",
+  "pattern": "**why this priority**: accurate organization attribution is important for credibility and community building.",
+  "example": "**Why this priority**: Accurate organization attribution is important for credibility and community building.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2896",
+  "pattern": "| veto manager | <x> | ✅ |",
+  "example": "| Veto Manager             | `platform/a2a/veto.py`               | ✅     |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2897",
+  "pattern": "aggregations can have a custom display name by setting <x> and/or <x> directly in the aggregation clause's options:",
+  "example": "Aggregations can have a custom display name by setting `display-name` and/or `name` directly in the aggregation clause's options:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2898",
+  "pattern": "is_archived integer not null default <n>,",
+  "example": "is_archived INTEGER NOT NULL DEFAULT 0,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2899",
+  "pattern": "#### scenario: default values",
+  "example": "#### Scenario: Default values",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2900",
+  "pattern": "/* spacing */",
+  "example": "/* Spacing */",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2876","label":"not","reason":"Project-specific sentence fragment about a convention"},
+{"id":"t2877","label":"not","reason":"Project-specific requirement about a koan"},
+{"id":"t2878","label":"template","reason":"Generic section heading"},
+{"id":"t2879","label":"not","reason":"Specific scenario title"},
+{"id":"t2880","label":"not","reason":"SQL code"},
+{"id":"t2881","label":"not","reason":"Code"},
+{"id":"t2882","label":"template","reason":"Generic non-English heading: value proposition"},
+{"id":"t2883","label":"not","reason":"Spec title naming specific project topic"},
+{"id":"t2884","label":"not","reason":"Project-specific bullet content"},
+{"id":"t2885","label":"not","reason":"Code"},
+{"id":"t2886","label":"not","reason":"JSON code"},
+{"id":"t2887","label":"not","reason":"Prose from project content"},
+{"id":"t2888","label":"not","reason":"Table row with project content"},
+{"id":"t2889","label":"not","reason":"Scenario line"},
+{"id":"t2890","label":"not","reason":"Project-specific bullet content"},
+{"id":"t2891","label":"template","reason":"Field label with filled-in value"},
+{"id":"t2892","label":"not","reason":"Project-specific test step"},
+{"id":"t2893","label":"not","reason":"Prose from a specific document"},
+{"id":"t2894","label":"not","reason":"Project-specific requirement sentence"},
+{"id":"t2895","label":"template","reason":"Template field label with sentence value"},
+{"id":"t2896","label":"not","reason":"Table row with project content"},
+{"id":"t2897","label":"not","reason":"Project-specific prose"},
+{"id":"t2898","label":"not","reason":"SQL code"},
+{"id":"t2899","label":"not","reason":"Specific scenario title"},
+{"id":"t2900","label":"not","reason":"Code comment"}]

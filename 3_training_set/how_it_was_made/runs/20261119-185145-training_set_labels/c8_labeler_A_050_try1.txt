@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t1651",
+  "pattern": "<n>. <x>(#project-overview)",
+  "example": "1. [Project Overview](#project-overview)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1652",
+  "pattern": "- <x> (bool)",
+  "example": "- `IsActive` (bool)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1653",
+  "pattern": "### スレッドセーフティ",
+  "example": "### スレッドセーフティ",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1654",
+  "pattern": "| hazards | icewall objects block path — must be burned. slippery floor (reduce friction on ice tiles). | |",
+  "example": "| Hazards | IceWall objects block path — must be burned. Slippery floor (reduce friction on ice tiles). |  |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1655",
+  "pattern": "│ ├── spec.md # this specification document",
+  "example": "│   ├── SPEC.md                    # This specification document",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1656",
+  "pattern": "track:",
+  "example": "Track:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1657",
+  "pattern": "- **when** <x> sets <x> and <x> sets <x>",
+  "example": "- **WHEN** `.env` sets `TELEGRAM_BOT_TOKEN=old` and `config.yaml env:` sets `TELEGRAM_BOT_TOKEN: new`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1658",
+  "pattern": "- **且** linapro 不被描述为单一后台管理系统或偏离框架定位的其他产品定位",
+  "example": "- **且** LinaPro 不被描述为单一后台管理系统或偏离框架定位的其他产品定位",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1659",
+  "pattern": "### <n>.<n> ログイン",
+  "example": "### 4.1 ログイン",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1660",
+  "pattern": "### <n>.<n> firestoreセキュリティルール",
+  "example": "### 8.1 Firestoreセキュリティルール",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1661",
+  "pattern": "<n>. <x>(#<n>-deployment)",
+  "example": "9. [Deployment](#9-deployment)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1662",
+  "pattern": "**审核状态**: 待审核",
+  "example": "**审核状态**: 待审核",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1663",
+  "pattern": "bind expectations on the target environment.",
+  "example": "bind expectations on the target environment.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1664",
+  "pattern": "## data and privacy",
+  "example": "## Data And Privacy",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1665",
+  "pattern": "durationsec: number;",
+  "example": "durationSec: number;",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1666",
+  "pattern": "that must be met for the body expression to be evaluated.",
+  "example": "that must be met for the body expression to be evaluated.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1667",
+  "pattern": "- render tiptap content in read-only mode (or use <x> with <x>)",
+  "example": "- Render TipTap content in read-only mode (or use `EditorContent` with `editable: false`)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1668",
+  "pattern": "| <x> | requires an api key, typically sent as a header or query parameter. |",
+  "example": "| `api-key`   | Requires an API key, typically sent as a header or query parameter. |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1669",
+  "pattern": "brew install ghdl",
+  "example": "brew install ghdl",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1670",
+  "pattern": "- 客户端契约从一开始就**为 org/team 预留字段**（见数据契约），后端长出团队能力时客户端只需展示，不需重构。",
+  "example": "- 客户端契约从一开始就**为 org/team 预留字段**（见数据契约），后端长出团队能力时客户端只需展示，不需重构。",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1671",
+  "pattern": "# run all tests",
+  "example": "# Run all tests",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1672",
+  "pattern": "## core design principles",
+  "example": "## Core Design Principles",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1673",
+  "pattern": "## máquina de estados",
+  "example": "## Máquina de Estados",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1674",
+  "pattern": "|------|--------------|------|",
+  "example": "|------|--------------|------|",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1675",
+  "pattern": "## project intent",
+  "example": "## Project intent",
+  "tool": "adhoc_other"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t1651","label":"template","reason":"generic table of contents entry"},
+{"id":"t1652","label":"not","reason":"project-specific field name"},
+{"id":"t1653","label":"template","reason":"generic heading: thread safety"},
+{"id":"t1654","label":"not","reason":"project-specific game content table row"},
+{"id":"t1655","label":"not","reason":"directory tree formatting line"},
+{"id":"t1656","label":"template","reason":"generic field label"},
+{"id":"t1657","label":"not","reason":"scenario line with project content"},
+{"id":"t1658","label":"not","reason":"scenario line with project-specific content"},
+{"id":"t1659","label":"not","reason":"numbered heading naming login feature"},
+{"id":"t1660","label":"not","reason":"heading names specific technology Firestore"},
+{"id":"t1661","label":"template","reason":"generic deployment TOC entry"},
+{"id":"t1662","label":"template","reason":"field label with filled-in value"},
+{"id":"t1663","label":"not","reason":"sentence fragment of project prose"},
+{"id":"t1664","label":"template","reason":"generic section heading"},
+{"id":"t1665","label":"not","reason":"code"},
+{"id":"t1666","label":"template","reason":"generic spec definition sentence"},
+{"id":"t1667","label":"not","reason":"project-specific technology instruction"},
+{"id":"t1668","label":"template","reason":"generic API key auth description"},
+{"id":"t1669","label":"not","reason":"shell command"},
+{"id":"t1670","label":"not","reason":"project-specific prose"},
+{"id":"t1671","label":"not","reason":"code comment in command block"},
+{"id":"t1672","label":"template","reason":"generic section heading"},
+{"id":"t1673","label":"template","reason":"generic heading: state machine"},
+{"id":"t1674","label":"not","reason":"table formatting only"},
+{"id":"t1675","label":"template","reason":"generic section heading"}
+]

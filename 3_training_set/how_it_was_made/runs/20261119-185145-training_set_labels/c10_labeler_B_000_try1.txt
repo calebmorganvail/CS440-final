@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t2001",
+  "pattern": "<x> and <x>. gpt-<n> decides",
+  "example": "`model: \"gpt-5\"` and `tools: [{ type: \"web_search\" }]`. GPT-5 decides",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2002",
+  "pattern": "│ ┌────────────────────────────────────────┘ │",
+  "example": "│         ┌────────────────────────────────────────┘                   │",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2003",
+  "pattern": "# features",
+  "example": "# Features",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2004",
+  "pattern": "## <n>. user scenarios & testing",
+  "example": "## 2. User Scenarios & Testing",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2005",
+  "pattern": "\"cwd\": \"...\",",
+  "example": "\"cwd\": \"...\",",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2006",
+  "pattern": "- **then** the helper returns <x>",
+  "example": "- **THEN** the helper returns `maxValue`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2007",
+  "pattern": "<n>. **given** a complex logistical challenge for robots, **when** considering a multi-robot solution, **then** the reader can identify the benefits of distributed decision-making and efficient communication networks.",
+  "example": "1.  **Given** a complex logistical challenge for robots, **When** considering a multi-robot solution, **Then** the reader can identify the benefits of distributed decision-making and efficient communication networks.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2008",
+  "pattern": "- rbac",
+  "example": "- RBAC",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2009",
+  "pattern": "os.exit(<n>)",
+  "example": "os.Exit(1)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2010",
+  "pattern": "following the message format above the most basic chat format consists of a <x> message and the beginning of an <x> message.",
+  "example": "Following the message format above the most basic chat format consists of a `user` message and the beginning of an `assistant` message.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2011",
+  "pattern": "- **then** the cli exits with code <n>",
+  "example": "- **THEN** the CLI exits with code 0",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2012",
+  "pattern": "val description: string",
+  "example": "val description: String",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2013",
+  "pattern": "in northstar the radio component is represented by the <x>(https://fluentsite.z<n>.web.core.windows.net/components/radio-group/definition) component.",
+  "example": "In Northstar the Radio component is represented by the [RadioGroup](https://fluentsite.z22.web.core.windows.net/components/radio-group/definition) component.",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2014",
+  "pattern": "padding: <x>,",
+  "example": "padding: [50, 50],",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2015",
+  "pattern": "\"app_version\": \"<n>.<n>.<n>\",",
+  "example": "\"app_version\": \"1.0.0\",",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2016",
+  "pattern": "├── sessiondatamapper.ts — implements sessionrepository",
+  "example": "├── SessionDataMapper.ts     — implements SessionRepository",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2017",
+  "pattern": "#### report",
+  "example": "#### Report",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2018",
+  "pattern": "<n>. **using analytics in your agent (sdk)**: code example showing how to query opponent tendencies from within <x> — fetch in <x>, cache in a map, use during <x>. include infobox (warning): \"fetch tendencies in <x> and cache them, not on every turn.\"",
+  "example": "5. **Using Analytics in Your Agent (SDK)**: Code example showing how to query opponent tendencies from within `decide()` — fetch in `onGameStart()`, cache in a Map, use during `decide()`. Include InfoBox (warning): \"Fetch tendencies in `onGameStart()` and cache them, not on every turn.\"",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2019",
+  "pattern": "- summarizer",
+  "example": "- summarizer",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2020",
+  "pattern": "- **then** 响应不包含平台管理目录",
+  "example": "- **THEN** 响应不包含平台管理目录",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2021",
+  "pattern": "### branded domains",
+  "example": "### Branded Domains",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2022",
+  "pattern": "bytes.",
+  "example": "bytes.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2023",
+  "pattern": "\"payload\": {}",
+  "example": "\"payload\": {}",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2024",
+  "pattern": "### <n>. ai-powered seo agent swarm",
+  "example": "### 3. AI-Powered SEO Agent Swarm",
+  "tool": "conductor"
+ },
+ {
+  "id": "t2025",
+  "pattern": "this prevents:",
+  "example": "This prevents:",
+  "tool": "root_bare"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2001","label":"not","reason":"project-specific prose with code"},
+{"id":"t2002","label":"not","reason":"box-drawing formatting"},
+{"id":"t2003","label":"template","reason":"generic section heading"},
+{"id":"t2004","label":"template","reason":"speckit template heading"},
+{"id":"t2005","label":"not","reason":"code/JSON"},
+{"id":"t2006","label":"not","reason":"scenario line, project content"},
+{"id":"t2007","label":"not","reason":"project-specific scenario"},
+{"id":"t2008","label":"not","reason":"project-specific list item"},
+{"id":"t2009","label":"not","reason":"code"},
+{"id":"t2010","label":"not","reason":"project-written sentence"},
+{"id":"t2011","label":"not","reason":"scenario line, project content"},
+{"id":"t2012","label":"not","reason":"code"},
+{"id":"t2013","label":"not","reason":"project-specific sentence"},
+{"id":"t2014","label":"not","reason":"code"},
+{"id":"t2015","label":"not","reason":"JSON code"},
+{"id":"t2016","label":"not","reason":"file tree with specific names"},
+{"id":"t2017","label":"template","reason":"generic section heading"},
+{"id":"t2018","label":"not","reason":"project-specific content"},
+{"id":"t2019","label":"not","reason":"project-specific list item"},
+{"id":"t2020","label":"not","reason":"scenario line, project content"},
+{"id":"t2021","label":"not","reason":"project-specific heading"},
+{"id":"t2022","label":"not","reason":"sentence fragment, project content"},
+{"id":"t2023","label":"not","reason":"JSON code"},
+{"id":"t2024","label":"not","reason":"numbered project-specific heading"},
+{"id":"t2025","label":"not","reason":"project prose sentence"}]

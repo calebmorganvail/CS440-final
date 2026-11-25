@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t1876",
+  "pattern": "### tier <n>: must have — critical",
+  "example": "### Tier 1: Must Have — Critical",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1877",
+  "pattern": "that omits a required property.",
+  "example": "that omits a REQUIRED property.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1878",
+  "pattern": "- opening a snap marks it as viewed and starts the expiration countdown",
+  "example": "- Opening a snap marks it as viewed and starts the expiration countdown",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1879",
+  "pattern": "**when** the user reloads the page",
+  "example": "**When** the user reloads the page",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1880",
+  "pattern": "| id | criterion |",
+  "example": "| ID | Criterion |",
+  "tool": "kitty_specs"
+ },
+ {
+  "id": "t1881",
+  "pattern": "### payment management",
+  "example": "### Payment Management",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1882",
+  "pattern": "- **and** specifies <x>",
+  "example": "- **AND** specifies `outputs: serviceradar.plugin_result.v1`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1883",
+  "pattern": "│ └────────────────────────────────────────────┘ │",
+  "example": "│  └────────────────────────────────────────────┘  │",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1884",
+  "pattern": "### file locations",
+  "example": "### File Locations",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1885",
+  "pattern": "the stream route currently persists user and assistant messages, attachments, and conversation events, but it does not create lead records or prompt the client to render a structured capture step. <x>",
+  "example": "The stream route currently persists user and assistant messages, attachments, and conversation events, but it does not create lead records or prompt the client to render a structured capture step. `[PCC-021]`",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1886",
+  "pattern": "\"error_message\": null",
+  "example": "\"error_message\": null",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1887",
+  "pattern": "- **fr-<n>**: <x> must require <x>.",
+  "example": "- **FR-003**: `retention-policy` MUST require `--retention-days <days>`.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1888",
+  "pattern": "**best practices**:",
+  "example": "**Best Practices**:",
+  "tool": "claude_code"
+ },
+ {
+  "id": "t1889",
+  "pattern": "- <x> in messages/page.tsx queries <x> table",
+  "example": "- `loadConversationInfo()` in messages/page.tsx queries `user_profiles` table",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1890",
+  "pattern": "dosomething();",
+  "example": "doSomething();",
+  "tool": "trae"
+ },
+ {
+  "id": "t1891",
+  "pattern": "### resume",
+  "example": "### Resume",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1892",
+  "pattern": "const year = parseint(match<x>);",
+  "example": "const year = parseInt(match[1]);",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1893",
+  "pattern": "- **when** <x> is run with no arguments",
+  "example": "- **WHEN** `./build.sh` is run with no arguments",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1894",
+  "pattern": "#### scenario: scan completes",
+  "example": "#### Scenario: Scan completes",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1895",
+  "pattern": "- create calendar events with title, description, and dates",
+  "example": "- Create calendar events with title, description, and dates",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t1896",
+  "pattern": "### progress",
+  "example": "### Progress",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1897",
+  "pattern": "- use delta headers: <x>, <x>, <x>, <x>",
+  "example": "- Use delta headers: `## ADDED Requirements`, `## MODIFIED Requirements`, `## REMOVED Requirements`, `## RENAMED Requirements`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1898",
+  "pattern": "**return:** <x>",
+  "example": "**Return:** `{ \"aps221Pct\": 41.07, \"withinLimit\": true, \"limitAmount\": 7500000 }`",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1899",
+  "pattern": "#### scenario: database unreachable",
+  "example": "#### Scenario: Database unreachable",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1900",
+  "pattern": "- **and** 记录执行日志",
+  "example": "- **AND** 记录执行日志",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1876","label":"template","reason":"generic priority tier heading"},
+{"id":"t1877","label":"template","reason":"generic requirement-style sentence fragment"},
+{"id":"t1878","label":"not","reason":"project-specific behavior statement"},
+{"id":"t1879","label":"not","reason":"scenario line with project content"},
+{"id":"t1880","label":"template","reason":"generic table header"},
+{"id":"t1881","label":"not","reason":"names specific feature area"},
+{"id":"t1882","label":"not","reason":"scenario line, project content"},
+{"id":"t1883","label":"not","reason":"box-drawing formatting"},
+{"id":"t1884","label":"template","reason":"generic section heading"},
+{"id":"t1885","label":"not","reason":"project-specific sentence"},
+{"id":"t1886","label":"not","reason":"code/JSON"},
+{"id":"t1887","label":"not","reason":"numbered requirement item"},
+{"id":"t1888","label":"template","reason":"generic label"},
+{"id":"t1889","label":"not","reason":"project-specific content"},
+{"id":"t1890","label":"not","reason":"code"},
+{"id":"t1891","label":"template","reason":"generic section heading"},
+{"id":"t1892","label":"not","reason":"code"},
+{"id":"t1893","label":"not","reason":"scenario line"},
+{"id":"t1894","label":"not","reason":"scenario title"},
+{"id":"t1895","label":"not","reason":"project-specific feature statement"},
+{"id":"t1896","label":"template","reason":"generic section heading"},
+{"id":"t1897","label":"template","reason":"generic tool instruction"},
+{"id":"t1898","label":"template","reason":"generic label with value"},
+{"id":"t1899","label":"not","reason":"scenario title"},
+{"id":"t1900","label":"not","reason":"scenario line, project content"}]

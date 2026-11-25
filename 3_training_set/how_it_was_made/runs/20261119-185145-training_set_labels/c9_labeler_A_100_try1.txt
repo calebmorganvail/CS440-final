@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t1901",
+  "pattern": "**compensation strategy**:",
+  "example": "**Compensation Strategy**:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1902",
+  "pattern": "pub trait transactionprocessingcallback {",
+  "example": "pub trait TransactionProcessingCallback {",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1903",
+  "pattern": "- then the system exposes a consistent http endpoint with auth and resource semantics",
+  "example": "- THEN the system exposes a consistent HTTP endpoint with auth and resource semantics",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1904",
+  "pattern": "│ ├── dockerfile # container image (runs as 'node' user, includes claude code cli)",
+  "example": "│   ├── Dockerfile                 # Container image (runs as 'node' user, includes Claude Code CLI)",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1905",
+  "pattern": "| mouse wheel | zoom in/out |",
+  "example": "| Mouse wheel | Zoom in/out |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1906",
+  "pattern": "crates.",
+  "example": "crates.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1907",
+  "pattern": "├── spec.md # this doc",
+  "example": "├── SPEC.md                     # this doc",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1908",
+  "pattern": "### requirement: clickoutsidedirective emits on outside click",
+  "example": "### Requirement: ClickOutsideDirective emits on outside click",
+  "tool": "openspec"
+ },
+ {
+  "id": "t1909",
+  "pattern": "state = reconcile_running_issues(state)",
+  "example": "state = reconcile_running_issues(state)",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1910",
+  "pattern": "restart<x>",
+  "example": "RESTART[\"RestartState\\nmesh ids, solution/history,\\nmaterial state, manifest hash\"]",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1911",
+  "pattern": "- **fr-<n>**: system must handle server unavailability gracefully with clear error messages",
+  "example": "- **FR-007**: System MUST handle server unavailability gracefully with clear error messages",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1912",
+  "pattern": "and status 为 pending_payment 或 paid",
+  "example": "And status 为 PENDING_PAYMENT 或 PAID",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1913",
+  "pattern": "| <n> | audio/vnd.wave | <n> | video/h<n> |",
+  "example": "| 26 | audio/vnd.wave | 58 | video/H264 |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1914",
+  "pattern": "notation:",
+  "example": "Notation:",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t1915",
+  "pattern": "### <n>.<n> 状态处理",
+  "example": "### 4.3 状态处理",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1916",
+  "pattern": "- 大量请求时的负载均衡",
+  "example": "- 大量请求时的负载均衡",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1917",
+  "pattern": "### new components required",
+  "example": "### New Components Required",
+  "tool": "agent_os"
+ },
+ {
+  "id": "t1918",
+  "pattern": "| number",
+  "example": "| number",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1919",
+  "pattern": "| method | path | purpose |",
+  "example": "| Method | Path | Purpose |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1920",
+  "pattern": "# spec-adkwire-<n>: adk worker 전체 패키지 wiring 통합",
+  "example": "# SPEC-ADKWIRE-003: ADK Worker 전체 패키지 Wiring 통합",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t1921",
+  "pattern": "<n>. **dado** que se recomendó una estrategia x, **cuando** el usuario pregunta \"¿qué puede hacerme cambiar de opinión?\", **entonces** el chat ia lista <n>-<n> escenarios de mercado explícitos (ej: caída de vol > <n>%, cambio en earnings guidance).",
+  "example": "2. **Dado** que se recomendó una estrategia X, **Cuando** el usuario pregunta \"¿Qué puede hacerme cambiar de opinión?\", **Entonces** el Chat IA lista 3-5 escenarios de mercado explícitos (ej: caída de vol > 50%, cambio en earnings guidance).",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1922",
+  "pattern": "**注意事項**:",
+  "example": "**注意事項**:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t1923",
+  "pattern": "このプロジェクトは...",
+  "example": "このプロジェクトは...",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t1924",
+  "pattern": "- **fr-<n>**: the system must fall back to single-column output when no multi-column layout fits within the terminal width.",
+  "example": "- **FR-006**: The system MUST fall back to single-column output when no multi-column layout fits within the terminal width.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t1925",
+  "pattern": "**document:** <x>",
+  "example": "**Document:** `PENDING → APPROVED | REJECTED`",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1901","label":"template","reason":"generic field label"},{"id":"t1902","label":"not","reason":"code"},{"id":"t1903","label":"not","reason":"scenario line with project content"},{"id":"t1904","label":"not","reason":"directory tree formatting with project content"},{"id":"t1905","label":"not","reason":"project-specific table row"},{"id":"t1906","label":"not","reason":"sentence fragment, project content"},{"id":"t1907","label":"not","reason":"directory tree line"},{"id":"t1908","label":"not","reason":"requirement title naming specific component"},{"id":"t1909","label":"not","reason":"code"},{"id":"t1910","label":"not","reason":"diagram code, mostly hidden"},{"id":"t1911","label":"not","reason":"numbered requirement item"},{"id":"t1912","label":"not","reason":"scenario line with project content"},{"id":"t1913","label":"not","reason":"project data table row"},{"id":"t1914","label":"template","reason":"generic label"},{"id":"t1915","label":"not","reason":"numbered heading with project-specific topic"},{"id":"t1916","label":"not","reason":"project-specific bullet"},{"id":"t1917","label":"template","reason":"generic section heading"},{"id":"t1918","label":"not","reason":"table fragment, project-specific"},{"id":"t1919","label":"template","reason":"generic table header for endpoints"},{"id":"t1920","label":"not","reason":"spec title with project name"},{"id":"t1921","label":"not","reason":"scenario with project content"},{"id":"t1922","label":"template","reason":"generic label meaning 'notes'"},{"id":"t1923","label":"template","reason":"generic placeholder prompt"},{"id":"t1924","label":"not","reason":"numbered requirement item"},{"id":"t1925","label":"template","reason":"field label with filled-in value"}]

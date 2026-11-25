@@ -1,0 +1,181 @@
+Label these lines:
+
+[
+ {
+  "id": "t951",
+  "pattern": "- **then** <x>는 해당 계정에 대해 <x>를 <x>로 설정하지 않아야 한다 (shall)",
+  "example": "- **THEN** `refresh_accounts()`는 해당 계정에 대해 `refreshed`를 `True`로 설정하지 않아야 한다 (SHALL)",
+  "tool": "openspec"
+ },
+ {
+  "id": "t952",
+  "pattern": "**expected results:**",
+  "example": "**Expected Results:**",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t953",
+  "pattern": "<root>",
+  "example": "<Root>",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t954",
+  "pattern": "trail.",
+  "example": "trail.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t955",
+  "pattern": "- how the full system works end-to-end: spec → sprint → implement → local",
+  "example": "- How the full system works end-to-end: spec → sprint → implement → local",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t956",
+  "pattern": "execution rules:",
+  "example": "Execution rules:",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t957",
+  "pattern": "- missing dependencies",
+  "example": "- Missing dependencies",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t958",
+  "pattern": "\"classifications\": <x>,",
+  "example": "\"classifications\": [\"Financial\", \"SOX\"],",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t959",
+  "pattern": "- **then** the system shall write <x> with an empty <x> list or delete the file",
+  "example": "- **THEN** the system SHALL write `dependencies.yaml` with an empty `depends_on` list or delete the file",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t960",
+  "pattern": "### <n>.<n>. mcp endpoint",
+  "example": "### 4.1. MCP Endpoint",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t961",
+  "pattern": "### <n>.<n> header component",
+  "example": "### 2.1 Header Component",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t962",
+  "pattern": "fields, changing reserved filenames).",
+  "example": "fields, changing reserved filenames).",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t963",
+  "pattern": "return nil, err",
+  "example": "return nil, err",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t964",
+  "pattern": "new project. no existing pages or components.",
+  "example": "New project. No existing pages or components.",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t965",
+  "pattern": "- email delivery is handled by an external smtp provider (e.g., sendgrid, ses) — the auth system calls a <x> interface; the provider is injected.",
+  "example": "- Email delivery is handled by an external SMTP provider (e.g., SendGrid, SES) — the auth system calls a `MailService` interface; the provider is injected.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t966",
+  "pattern": "stores: {",
+  "example": "stores: {",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t967",
+  "pattern": "request.",
+  "example": "request.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t968",
+  "pattern": "# type check",
+  "example": "# Type check",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t969",
+  "pattern": "#### scenario: modal closes on escape",
+  "example": "#### Scenario: Modal closes on Escape",
+  "tool": "openspec"
+ },
+ {
+  "id": "t970",
+  "pattern": "- the agent ci kit must keep its dependency and command guidance aligned with this repo's <x> and <x>.",
+  "example": "- The Agent CI kit must keep its dependency and command guidance aligned with this repo's `package.json` and `.codex/skills/agent-ci/SKILL.md`.",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t971",
+  "pattern": "├── master/",
+  "example": "├── master/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t972",
+  "pattern": "- 変更後: <x>",
+  "example": "- 変更後: `Pc`",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t973",
+  "pattern": "| feature | type | source | description |",
+  "example": "| Feature | Type | Source | Description |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t974",
+  "pattern": "address devwalletaddress;",
+  "example": "address devWalletAddress;",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t975",
+  "pattern": "### bgp write (itsm-gated)",
+  "example": "### BGP Write (ITSM-gated)",
+  "tool": "speckit"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t951","label":"not","reason":"Scenario line with project-specific function"},
+{"id":"t952","label":"template","reason":"generic label"},
+{"id":"t953","label":"not","reason":"markup/code tag"},
+{"id":"t954","label":"not","reason":"sentence fragment, project content"},
+{"id":"t955","label":"not","reason":"project-specific prose bullet"},
+{"id":"t956","label":"template","reason":"generic label"},
+{"id":"t957","label":"not","reason":"project-specific edge case item"},
+{"id":"t958","label":"not","reason":"JSON code"},
+{"id":"t959","label":"not","reason":"Scenario line with project-specific content"},
+{"id":"t960","label":"not","reason":"heading naming specific technology"},
+{"id":"t961","label":"not","reason":"heading naming specific component"},
+{"id":"t962","label":"not","reason":"sentence fragment, project content"},
+{"id":"t963","label":"not","reason":"code"},
+{"id":"t964","label":"not","reason":"project-specific sentence"},
+{"id":"t965","label":"not","reason":"project-specific sentence"},
+{"id":"t966","label":"not","reason":"code"},
+{"id":"t967","label":"not","reason":"sentence fragment"},
+{"id":"t968","label":"not","reason":"code comment"},
+{"id":"t969","label":"not","reason":"scenario title"},
+{"id":"t970","label":"not","reason":"project-specific sentence"},
+{"id":"t971","label":"not","reason":"directory tree formatting"},
+{"id":"t972","label":"not","reason":"project-specific content"},
+{"id":"t973","label":"not","reason":"table header, project-specific"},
+{"id":"t974","label":"not","reason":"code"},
+{"id":"t975","label":"not","reason":"heading naming specific technology"}]

@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t2651",
+  "pattern": "## key use cases",
+  "example": "## Key Use Cases",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2652",
+  "pattern": "architecture.md",
+  "example": "architecture.md",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2653",
+  "pattern": "contract is:",
+  "example": "contract is:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2654",
+  "pattern": "authorization: <x>,",
+  "example": "Authorization: `Bearer ${token}`,",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2655",
+  "pattern": "---------------",
+  "example": "---------------",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2656",
+  "pattern": "| command | action |",
+  "example": "| Command | Action |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2657",
+  "pattern": "### <n>.<n> ai services",
+  "example": "### 5.5 AI Services",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2658",
+  "pattern": "### lessons",
+  "example": "### Lessons",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2659",
+  "pattern": "- **profiles**: map of principal to display name",
+  "example": "- **Profiles**: Map of principal to display name",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t2660",
+  "pattern": "## don't fight the template",
+  "example": "## Don't fight the template",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2661",
+  "pattern": "- **when** dark mode is active",
+  "example": "- **WHEN** dark mode is active",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2662",
+  "pattern": "<n>. **pull-to-refresh**: user can refresh the feed manually.",
+  "example": "3. **Pull-to-refresh**: User can refresh the feed manually.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2663",
+  "pattern": "assumptions i'm making:",
+  "example": "ASSUMPTIONS I'M MAKING:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2664",
+  "pattern": "#### scenario: script listing",
+  "example": "#### Scenario: Script listing",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2665",
+  "pattern": "## frontend pages",
+  "example": "## Frontend Pages",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2666",
+  "pattern": "- **when** run interactively",
+  "example": "- **WHEN** run interactively",
+  "tool": "openspec"
+ },
+ {
+  "id": "t2667",
+  "pattern": "**independent test**: can be tested by calling the list endpoint with different query parameters (<x>, <x>) and verifying the returned set of tasks.",
+  "example": "**Independent Test**: Can be tested by calling the list endpoint with different query parameters (`?status=pending`, `?status=completed`) and verifying the returned set of tasks.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2668",
+  "pattern": "### error responses",
+  "example": "### Error Responses",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2669",
+  "pattern": "環境変数:",
+  "example": "環境変数:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t2670",
+  "pattern": "] } }",
+  "example": "] } }",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2671",
+  "pattern": "- the model must include the following sections in the design document:",
+  "example": "- The model MUST include the following sections in the design document:",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t2672",
+  "pattern": "era <n>",
+  "example": "Era 1",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t2673",
+  "pattern": "│ ├── style.css",
+  "example": "│   ├── style.css",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t2674",
+  "pattern": "current status.",
+  "example": "current status.",
+  "tool": "speckit"
+ },
+ {
+  "id": "t2675",
+  "pattern": "| <x> v<n>.<n>.<n>+ | internal | must support <x> in <x> (verified in current types) |",
+  "example": "| `@github/copilot-sdk` v0.1.25+ | Internal | Must support `mcpServers` in `SessionConfig` (verified in current types) |",
+  "tool": "specs_generic"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t2651","label":"template","reason":"generic section heading"},{"id":"t2652","label":"not","reason":"project-specific filename"},{"id":"t2653","label":"not","reason":"project prose fragment"},{"id":"t2654","label":"not","reason":"code"},{"id":"t2655","label":"not","reason":"formatting, no words"},{"id":"t2656","label":"not","reason":"table header specific to project commands"},{"id":"t2657","label":"not","reason":"numbered heading naming specific component"},{"id":"t2658","label":"template","reason":"generic section heading"},{"id":"t2659","label":"not","reason":"project-specific field description"},{"id":"t2660","label":"not","reason":"project-written guidance sentence heading"},{"id":"t2661","label":"not","reason":"scenario line with project content"},{"id":"t2662","label":"not","reason":"numbered requirement item"},{"id":"t2663","label":"template","reason":"generic label that fits any spec"},{"id":"t2664","label":"not","reason":"scenario title"},{"id":"t2665","label":"not","reason":"project-specific heading"},{"id":"t2666","label":"not","reason":"scenario line with project content"},{"id":"t2667","label":"template","reason":"speckit template field label with generic text"},{"id":"t2668","label":"template","reason":"generic section heading"},{"id":"t2669","label":"template","reason":"generic heading meaning environment variables"},{"id":"t2670","label":"not","reason":"code"},{"id":"t2671","label":"not","reason":"sentence written for the project"},{"id":"t2672","label":"not","reason":"project-specific label"},{"id":"t2673","label":"not","reason":"file tree formatting"},{"id":"t2674","label":"template","reason":"generic phrase fits any spec"},{"id":"t2675","label":"not","reason":"table row naming specific technology"}]

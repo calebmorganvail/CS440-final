@@ -1,0 +1,183 @@
+Label these lines:
+
+[
+ {
+  "id": "t126",
+  "pattern": "- <n>% allows for <x> in edge cases (third-party libraries, dynamic data)",
+  "example": "- 85% allows for `any` in edge cases (third-party libraries, dynamic data)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t127",
+  "pattern": "## ci/cd",
+  "example": "## CI/CD",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t128",
+  "pattern": "- **when** orchestrator calls <x>",
+  "example": "- **WHEN** orchestrator calls `session flush`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t129",
+  "pattern": "## design principle",
+  "example": "## Design Principle",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t130",
+  "pattern": "* <x>(#dict·setdefault)",
+  "example": "* [`setdefault`](#dict·setdefault)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t131",
+  "pattern": "- exit code (from test runner)",
+  "example": "- Exit code (from test runner)",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t132",
+  "pattern": "## <n>. environment (환경)",
+  "example": "## 3. Environment (환경)",
+  "tool": "moai"
+ },
+ {
+  "id": "t133",
+  "pattern": "| <x> | no | public read-only note view |",
+  "example": "| `/p/[slug]` | No | Public read-only note view |",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t134",
+  "pattern": "threshold at this run.**",
+  "example": "threshold at this run.**",
+  "tool": "speckit"
+ },
+ {
+  "id": "t135",
+  "pattern": "| <n> | calibration ingestion | outcomes, prior revisions | <x> |",
+  "example": "| 13 | calibration ingestion | outcomes, prior revisions | `CalibrationRecord` |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t136",
+  "pattern": "| parameter | value | notes |",
+  "example": "| Parameter | Value | Notes |",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t137",
+  "pattern": "sequence: peptide sequence",
+  "example": "sequence: Peptide sequence",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t138",
+  "pattern": "# specification",
+  "example": "# Specification",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t139",
+  "pattern": "│ ├── container-runner.ts",
+  "example": "│   ├── container-runner.ts",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t140",
+  "pattern": "<n> synthesized ambient music tracks using oscillator arpeggios with bass drones:",
+  "example": "4 synthesized ambient music tracks using oscillator arpeggios with bass drones:",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t141",
+  "pattern": "- estrategia de fallback/caché ante degradación",
+  "example": "- Estrategia de fallback/caché ante degradación",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t142",
+  "pattern": "- updates to standard api route handlers (which are also a separate item in the improvement list).",
+  "example": "- Updates to standard API Route Handlers (which are also a separate item in the improvement list).",
+  "tool": "conductor"
+ },
+ {
+  "id": "t143",
+  "pattern": "### claude code",
+  "example": "### Claude Code",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t144",
+  "pattern": "### achieving milestones",
+  "example": "### Achieving Milestones",
+  "tool": "caffeine"
+ },
+ {
+  "id": "t145",
+  "pattern": "### user story <n> - physics simulation with gazebo (priority: p<n>)",
+  "example": "### User Story 1 - Physics Simulation with Gazebo (Priority: P1)",
+  "tool": "specs_generic"
+ },
+ {
+  "id": "t146",
+  "pattern": "### performance ranking algorithm",
+  "example": "### Performance Ranking Algorithm",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t147",
+  "pattern": "* stability: a measure of how well the memory is established.",
+  "example": "* stability: A measure of how well the memory is established.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t148",
+  "pattern": "<x>`asm",
+  "example": "```asm",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t149",
+  "pattern": "- only <x> allowed in workspace directory names.",
+  "example": "- Only `[A-Za-z0-9._-]` allowed in workspace directory names.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t150",
+  "pattern": "#### scenario: password verification",
+  "example": "#### Scenario: Password verification",
+  "tool": "openspec"
+ }
+]
+
+=== ANSWER ===
+[
+{"id":"t126","label":"not","reason":"project-specific coverage/typing content"},
+{"id":"t127","label":"template","reason":"generic section heading"},
+{"id":"t128","label":"not","reason":"scenario line with project content"},
+{"id":"t129","label":"template","reason":"generic section heading"},
+{"id":"t130","label":"not","reason":"link to specific function; mostly hidden text"},
+{"id":"t131","label":"not","reason":"project-specific list item"},
+{"id":"t132","label":"template","reason":"generic numbered section heading"},
+{"id":"t133","label":"not","reason":"project-specific route table row"},
+{"id":"t134","label":"not","reason":"sentence fragment from project content"},
+{"id":"t135","label":"not","reason":"project-specific table row"},
+{"id":"t136","label":"template","reason":"generic table header"},
+{"id":"t137","label":"not","reason":"project-specific field description"},
+{"id":"t138","label":"template","reason":"generic section heading"},
+{"id":"t139","label":"not","reason":"file tree formatting/code"},
+{"id":"t140","label":"not","reason":"project-specific sentence"},
+{"id":"t141","label":"not","reason":"project-specific list item"},
+{"id":"t142","label":"not","reason":"project-specific sentence"},
+{"id":"t143","label":"not","reason":"heading naming specific product"},
+{"id":"t144","label":"not","reason":"project-specific heading"},
+{"id":"t145","label":"not","reason":"numbered user story with specific title"},
+{"id":"t146","label":"not","reason":"project-specific algorithm heading"},
+{"id":"t147","label":"not","reason":"project-specific definition"},
+{"id":"t148","label":"not","reason":"code fence opener"},
+{"id":"t149","label":"not","reason":"project-specific rule sentence"},
+{"id":"t150","label":"not","reason":"scenario title"}
+]

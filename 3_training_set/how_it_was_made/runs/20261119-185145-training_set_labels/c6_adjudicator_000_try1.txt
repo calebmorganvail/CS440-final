@@ -1,0 +1,47 @@
+Label these lines:
+
+[
+ {
+  "id": "t1236",
+  "pattern": "utilities:",
+  "example": "Utilities:",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "generic label",
+  "label_B": "not",
+  "reason_B": "project-specific list label"
+ },
+ {
+  "id": "t1252",
+  "pattern": "### <n>.<n> policy rules",
+  "example": "### 4.2 Policy Rules",
+  "tool": "docs_embedded",
+  "label_A": "template",
+  "reason_A": "Generic section heading",
+  "label_B": "not",
+  "reason_B": "policy rules heading is specific to project's numbered section"
+ },
+ {
+  "id": "t1253",
+  "pattern": "### statistical standards",
+  "example": "### Statistical Standards",
+  "tool": "adhoc_other",
+  "label_A": "template",
+  "reason_A": "Generic section heading",
+  "label_B": "not",
+  "reason_B": "domain-specific heading, not generic structure"
+ },
+ {
+  "id": "t1267",
+  "pattern": "**status values:**",
+  "example": "**Status values:**",
+  "tool": "root_bare",
+  "label_A": "template",
+  "reason_A": "Generic label",
+  "label_B": "not",
+  "reason_B": "project-specific label for status values"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t1236","label":"template","reason":"Generic label that fits any spec word for word"},{"id":"t1252","label":"template","reason":"Generic section heading 'policy rules' with number, fits any spec"},{"id":"t1253","label":"template","reason":"Generic section heading, no specific technology or component named"},{"id":"t1267","label":"template","reason":"Generic field label, fits any spec word for word"}]

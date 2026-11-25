@@ -1,0 +1,157 @@
+Label these lines:
+
+[
+ {
+  "id": "t826",
+  "pattern": "the update command shall treat a tool as configured if it has either generated skill files or generated command files.",
+  "example": "The update command SHALL treat a tool as configured if it has either generated skill files or generated command files.",
+  "tool": "openspec"
+ },
+ {
+  "id": "t827",
+  "pattern": "authdomain: process.env.expo_public_firebase_auth_domain,",
+  "example": "authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t828",
+  "pattern": "### controlled example",
+  "example": "### Controlled Example",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t829",
+  "pattern": "should not be part of the svm.",
+  "example": "should not be part of the SVM.",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t830",
+  "pattern": "#### scenario: validate configuration",
+  "example": "#### Scenario: Validate configuration",
+  "tool": "openspec"
+ },
+ {
+  "id": "t831",
+  "pattern": "supported commands:",
+  "example": "Supported commands:",
+  "tool": "openspec"
+ },
+ {
+  "id": "t832",
+  "pattern": "pairs grow every time the root pair is compacted in order to prolong the",
+  "example": "pairs grow every time the root pair is compacted in order to prolong the",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t833",
+  "pattern": "phase <n>b: frontend implementation",
+  "example": "Phase 3b: Frontend implementation",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t834",
+  "pattern": "### user story <n> - clipboard integration (priority: p<n>)",
+  "example": "### User Story 5 - Clipboard Integration (Priority: P3)",
+  "tool": "speckit"
+ },
+ {
+  "id": "t835",
+  "pattern": "class llmconfig:",
+  "example": "class LLMConfig:",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t836",
+  "pattern": "| # | question | decision |",
+  "example": "| # | Question | Decision |",
+  "tool": "docs_embedded"
+ },
+ {
+  "id": "t837",
+  "pattern": "- **and** clicking it shall call <x>",
+  "example": "- **AND** clicking it SHALL call `POST /api/v1/tx/call-cq`",
+  "tool": "openspec"
+ },
+ {
+  "id": "t838",
+  "pattern": "- **when** bootstrap completes",
+  "example": "- **WHEN** bootstrap completes",
+  "tool": "openspec"
+ },
+ {
+  "id": "t839",
+  "pattern": "# webhooks specification",
+  "example": "# Webhooks Specification",
+  "tool": "openspec"
+ },
+ {
+  "id": "t840",
+  "pattern": "- **then** the error is logged",
+  "example": "- **THEN** the error is logged",
+  "tool": "openspec"
+ },
+ {
+  "id": "t841",
+  "pattern": "### 处理逻辑",
+  "example": "### 处理逻辑",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t842",
+  "pattern": "│ │ ├── transcribe/",
+  "example": "│   │           ├── transcribe/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t843",
+  "pattern": "### <n>.<n> máquina de estados",
+  "example": "### 3.3 Máquina de estados",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t844",
+  "pattern": "the agent factory repository should use a flexible directory structure that allows for logical organization while maintaining compatibility with major ai platforms including github copilot, openai chatgpt, google gemini, agent-based ides (opencode.ai), and google colab.",
+  "example": "The Agent Factory repository SHOULD use a flexible directory structure that allows for logical organization while maintaining compatibility with major AI platforms including GitHub Copilot, OpenAI ChatGPT, Google Gemini, agent-based IDEs (OpenCode.ai), and Google Colab.",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t845",
+  "pattern": "#### scenario: filter by query",
+  "example": "#### Scenario: Filter by query",
+  "tool": "openspec"
+ },
+ {
+  "id": "t846",
+  "pattern": "├─ src/",
+  "example": "├─ src/",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t847",
+  "pattern": "span.end();",
+  "example": "span.end();",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t848",
+  "pattern": "│ ▼ ▼",
+  "example": "│               ▼                                                       ▼",
+  "tool": "root_bare"
+ },
+ {
+  "id": "t849",
+  "pattern": "- **release candidate (rc)**: a branch (<x>) created from <x> that undergoes comprehensive testing before promotion to release",
+  "example": "- **Release Candidate (RC)**: A branch (`release-candidate/X.Y.Z-rc.N`) created from `develop` that undergoes comprehensive testing before promotion to release",
+  "tool": "adhoc_other"
+ },
+ {
+  "id": "t850",
+  "pattern": "code: 'internal_error',",
+  "example": "code: 'INTERNAL_ERROR',",
+  "tool": "docs_embedded"
+ }
+]
+
+=== ANSWER ===
+[{"id":"t826","label":"not","reason":"project-specific requirement sentence"},{"id":"t827","label":"not","reason":"code"},{"id":"t828","label":"template","reason":"generic section heading"},{"id":"t829","label":"not","reason":"project-specific prose sentence"},{"id":"t830","label":"not","reason":"scenario title, project-specific"},{"id":"t831","label":"not","reason":"project-specific label naming commands"},{"id":"t832","label":"not","reason":"project prose fragment"},{"id":"t833","label":"not","reason":"project-specific phase title"},{"id":"t834","label":"not","reason":"specific user story title"},{"id":"t835","label":"not","reason":"code"},{"id":"t836","label":"template","reason":"generic decision table header"},{"id":"t837","label":"not","reason":"scenario line with project content"},{"id":"t838","label":"not","reason":"scenario line, project content"},{"id":"t839","label":"not","reason":"names specific component, webhooks"},{"id":"t840","label":"not","reason":"scenario line, project content"},{"id":"t841","label":"template","reason":"generic heading 'processing logic'"},{"id":"t842","label":"not","reason":"directory tree formatting"},{"id":"t843","label":"template","reason":"generic heading 'state machine'"},{"id":"t844","label":"not","reason":"project-specific requirement sentence"},{"id":"t845","label":"not","reason":"scenario title, project-specific"},{"id":"t846","label":"not","reason":"directory tree formatting"},{"id":"t847","label":"not","reason":"code"},{"id":"t848","label":"not","reason":"diagram formatting, no words"},{"id":"t849","label":"not","reason":"project-specific definition"},{"id":"t850","label":"not","reason":"code"}]
