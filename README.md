@@ -224,4 +224,8 @@ These are author **types**, not individual-author comparisons, and are descripti
 - The agents are stable: the three runs agree on 97.5-98.5% of lines (kappa 0.94-0.96, `2_agents_vs_humans/stability.py`).
 - The agent team matches the human labels on 87-89% of the gold lines, about as often as the two humans agree with each other (87.1%).
 
+## Supplementary comparison: static word embeddings
+
+`2_agents_vs_humans/embeddings.py` is a supplementary comparison, not part of the main pipeline. It learns word vectors (word2vec, 100 dimensions) from the distinct lines of the 500-repo sample, then scores the 140-line gold set. The team-rule variant is optimistic, because the rule was written from the same gold set.
+
 **What the agent comparison does and doesn't show:** the gold set was drawn from the curated 500-repo sample, which is not representative of the full corpus, and the 200 lines were stratified by repo count. So these numbers show that the agents apply the labeling guide about as consistently as a human does on these 140 lines. They are **not** an estimate of how accurate the agents' labels are on the training set.
