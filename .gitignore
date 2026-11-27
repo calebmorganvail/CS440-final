@@ -3,3 +3,11 @@ data/
 __pycache__/
 **/runs/*-mock*/
 mock_*
+.DS_Store
+5_predictions_and_conclusions/final_labeled_patterns.csv
+5_predictions_and_conclusions/review_queue/
+*.tmp
+.ipynb_checkpoints/
+5_predictions_and_conclusions/complete_labels.csv
+4_full_dataset/*.parquet
+4_full_dataset/results/final_results/*.parquet

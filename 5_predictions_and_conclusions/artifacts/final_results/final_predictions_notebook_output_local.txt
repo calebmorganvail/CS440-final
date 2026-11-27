@@ -1,0 +1,371 @@
+--- Cell 2 (stream) ---
+python  3.9.6
+pandas  2.3.3
+numpy   2.0.2
+pyarrow 21.0.0
+sklearn 1.6.1
+
+CONFIG:
+  seed: 42
+  train_frac: 0.6
+  val_frac: 0.2
+  test_frac: 0.2
+  cv_folds: 5
+  calibration_method: sigmoid
+  self_training_pool_size: 40000
+  self_training_threshold: 0.98
+  self_training_max_iter: 10
+  review_low_confidence_n: 50
+  review_random_n: 20
+  review_score_sample_size: 5000
+  inference_batch_size: 50000
+  low_confidence_threshold: 0.7
+
+
+--- Cell 3 (stream) ---
+ROOT         /Users/minhle/Downloads/CS440-final-1
+TRAIN_CSV    /Users/minhle/Downloads/CS440-final-1/3_training_set/labeled_training_set.csv
+FULL_PARQUET /Users/minhle/Downloads/CS440-final-1/4_full_dataset/patterns.parquet
+GOLD_CSV     /Users/minhle/Downloads/CS440-final-1/1_gold_set/gold_set_final.csv
+OUT_DIR      /Users/minhle/Downloads/CS440-final-1/5_predictions_and_conclusions
+
+
+--- Cell 5 (stream) ---
+Training rows loaded: 3,000
+Exact-duplicate pattern rows removed (same text, same label): 0
+Training rows after de-duplication: 3,000
+
+Class balance:
+          count  share
+label                 
+not        2514  0.838
+template    486  0.162
+
+
+--- Cell 6 (stream) ---
+patterns.parquet schema:
+pattern_id: int64
+pattern: string
+repos: int64
+example: string
+tool: string
+lines: int64
+in_gold: bool
+in_training: bool
+
+Total full-dataset rows:        1,023,351
+  in_gold:                      148
+  in_training:                  3,000
+  in_gold AND in_training:      0
+  EXCLUDED (in_gold OR in_training): 3,148
+  ELIGIBLE for this model:      1,020,203
+
+Saved ineligible-pattern inventory -> /Users/minhle/Downloads/CS440-final-1/5_predictions_and_conclusions/final_ineligible_patterns.csv (3,148 rows)
+
+
+--- Cell 7 (stream) ---
+Gold set (all 200 rows) loaded: 200 patterns, 200 unique
+Eligible rows: 1,020,203, unique pattern text: 1,020,203
+
+Eligible  (intersect) training text: 0
+Eligible  (intersect) gold text:     0
+Training  (intersect) gold text:     0
+
+No leakage detected: eligible, training, and gold pattern text are mutually exclusive.
+
+
+--- Cell 9 (stream) ---
+Split sizes and class balance:
+train n=1,800  not=1,508 (83.8%)  template=  292 (16.2%)
+val   n=  600  not=  503 (83.8%)  template=   97 (16.2%)
+test  n=  600  not=  503 (83.8%)  template=   97 (16.2%)
+
+
+--- Cell 10 (stream) ---
+Training-only 5-fold CV results (selection metric: average precision):
+              candidate  cv_avg_precision_mean  cv_avg_precision_std  cv_balanced_acc_mean  cv_balanced_acc_std
+  char_3-5gram_balanced                 0.6945                0.0635                0.8174               0.0337
+word_1-2gram_unweighted                 0.4466                0.0357                0.5034               0.0069
+  word_1-2gram_balanced                 0.4413                0.0412                0.6518               0.0189
+    word_1gram_balanced                 0.4370                0.0404                0.6545               0.0221
+
+Selected candidate: char_3-5gram_balanced
+
+
+--- Cell 11 (stream) ---
+Validation class prevalence:
+not         0.8383
+template    0.1617
+
+--- Majority-class baseline (validation) ---
+balanced accuracy: 0.5000
+macro F1:          0.4560
+              precision    recall  f1-score   support
+
+         not      0.838     1.000     0.912       503
+    template      0.000     0.000     0.000        97
+
+    accuracy                          0.838       600
+   macro avg      0.419     0.500     0.456       600
+weighted avg      0.703     0.838     0.765       600
+
+confusion matrix [rows=true not/template, cols=pred not/template]:
+[[503   0]
+ [ 97   0]]
+
+--- Selected candidate: char_3-5gram_balanced (validation) ---
+balanced accuracy: 0.8383
+macro F1:          0.7896
+average precision (template=1): 0.6470
+              precision    recall  f1-score   support
+
+         not      0.957     0.883     0.918       503
+    template      0.566     0.794     0.661        97
+
+    accuracy                          0.868       600
+   macro avg      0.762     0.838     0.790       600
+weighted avg      0.894     0.868     0.877       600
+
+confusion matrix [rows=true not/template, cols=pred not/template]:
+[[444  59]
+ [ 20  77]]
+
+
+
+--- Cell 11 (stream) ---
+/Users/minhle/Downloads/CS440-final-1/.venv/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/Users/minhle/Downloads/CS440-final-1/.venv/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/Users/minhle/Downloads/CS440-final-1/.venv/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+
+--- Cell 11 (display_data) ---
+<Figure size 500x400 with 1 Axes>
+
+--- Cell 13 (stream) ---
+Validation Brier score (calibrated baseline): 0.0841
+--- Calibrated baseline (validation) ---
+balanced accuracy: 0.6968
+macro F1:          0.7224
+average precision (template=1): 0.6395
+              precision    recall  f1-score   support
+
+         not      0.898     0.950     0.924       503
+    template      0.632     0.443     0.521        97
+
+    accuracy                          0.868       600
+   macro avg      0.765     0.697     0.722       600
+weighted avg      0.855     0.868     0.859       600
+
+confusion matrix [rows=true not/template, cols=pred not/template]:
+[[478  25]
+ [ 54  43]]
+
+
+
+--- Cell 13 (display_data) ---
+<Figure size 500x400 with 1 Axes>
+
+--- Cell 13 (stream) ---
+
+Precision (accuracy) vs. coverage by confidence threshold (validation):
+ min_confidence  coverage  accuracy_in_band   n
+           0.50    1.0000            0.8683 600
+           0.55    0.9733            0.8818 584
+           0.60    0.9250            0.9045 555
+           0.65    0.8817            0.9187 529
+           0.70    0.8383            0.9423 503
+           0.75    0.8067            0.9483 484
+           0.80    0.7600            0.9605 456
+           0.85    0.7050            0.9693 423
+           0.90    0.6367            0.9791 382
+           0.95    0.4350            0.9885 261
+
+
+--- Cell 14 (stream) ---
+Self-training fit in 190.1s, 10 iteration(s)
+Pseudo-labeled 24,757 / 40,000 sampled unlabeled rows (threshold=0.98)
+          pseudo_label_count
+not                    21819
+template                2938
+--- Self-training candidate (validation) ---
+balanced accuracy: 0.8657
+macro F1:          0.8244
+average precision (template=1): 0.7225
+              precision    recall  f1-score   support
+
+         not      0.964     0.907     0.934       503
+    template      0.630     0.825     0.714        97
+
+    accuracy                          0.893       600
+   macro avg      0.797     0.866     0.824       600
+weighted avg      0.910     0.893     0.899       600
+
+confusion matrix [rows=true not/template, cols=pred not/template]:
+[[456  47]
+ [ 17  80]]
+
+
+Validation comparison (baseline vs. self-training):
+              model  balanced_accuracy  macro_f1  avg_precision
+calibrated_baseline             0.6968    0.7224         0.6395
+      self_training             0.8657    0.8244         0.7225
+
+
+--- Cell 15 (stream) ---
+Scored 5,000 eligible rows as review candidates.
+Proposed 50 lowest-confidence rows (confidence in [0.500, 0.517]) and 20 random rows for context.
+Wrote review batch -> /Users/minhle/Downloads/CS440-final-1/5_predictions_and_conclusions/review_queue/final_review_batch_003.csv
+Fill in 'reviewed_label' (template/not) for rows you want to confirm or correct, save, then re-run the next cell.
+
+
+--- Cell 16 (stream) ---
+Completed review rows found across batch files: 0
+Persisted human review store -> /Users/minhle/Downloads/CS440-final-1/5_predictions_and_conclusions/final_human_reviews.csv (0 reviewed pattern_id(s) total)
+
+
+--- Cell 17 (stream) ---
+Freeze decision (validation-only evidence):
+              model  balanced_accuracy  macro_f1  avg_precision
+calibrated_baseline             0.6968    0.7224         0.6395
+      self_training             0.8657    0.8244         0.7225
+
+-> use_self_training = True (self-training improved both balanced accuracy and AP)
+-> calibration_method = sigmoid
+-> human reviews available for final refit: 0
+
+
+--- Cell 19 (stream) ---
+Frozen model: self_training
+--- FROZEN PROCEDURE -- held-out TEST set (evaluated once) ---
+balanced accuracy: 0.8068
+macro F1:          0.7885
+average precision (template=1): 0.6988
+              precision    recall  f1-score   support
+
+         not      0.941     0.913     0.926       503
+    template      0.607     0.701     0.651        97
+
+    accuracy                          0.878       600
+   macro avg      0.774     0.807     0.789       600
+weighted avg      0.887     0.878     0.882       600
+
+confusion matrix [rows=true not/template, cols=pred not/template]:
+[[459  44]
+ [ 29  68]]
+
+Test Brier score: 0.1051
+
+High-confidence (>=0.9) coverage on test: 76.2% (457/600), error rate in that band: 0.0875
+Note: this is an estimate of agreement with agent labels under this split, on a limited sample -- not a guarantee that every high-confidence prediction is correct, especially if the full corpus differs from the training sample's distribution.
+
+
+--- Cell 20 (stream) ---
+No approved human reviews available yet; final refit uses labeled CSV data only.
+
+Final model refit on 3,000 labeled examples (+ self-training pool).
+The test-set result above estimates this frozen PROCEDURE before this final refit, not an independent test of the refitted model itself.
+
+
+--- Cell 21 (stream) ---
+  processed 1,020,203 / 1,020,203 eligible rows...
+Inference over all eligible rows complete in 36.8s.
+
+Predicted class distribution:
+           count  share
+label                  
+not       861017  0.844
+template  159186  0.156
+
+Confidence distribution:
+count    1.020203e+06
+mean     9.041000e-01
+std      1.334000e-01
+min      5.000000e-01
+25%      8.601000e-01
+50%      9.768000e-01
+75%      9.976000e-01
+max      1.000000e+00
+
+Rows below low_confidence_threshold (0.7): 132,260 (12.96%)
+
+
+--- Cell 22 (stream) ---
+No human reviews to apply yet; predictions are model-only for this run.
+
+Every eligible row (1,020,203) has a label -- output is not gated on confidence.
+Low confidence does not block publication; it is reported above and in the final summary so low-confidence predictions can be prioritized for a future review batch.
+
+
+--- Cell 24 (stream) ---
+Validated and published -> /Users/minhle/Downloads/CS440-final-1/5_predictions_and_conclusions/final_labeled_patterns.csv
+Rows: 1,020,203 (= eligible rows exactly)
+
+
+--- Cell 25 (stream) ---
+========================================================================
+RUN SUMMARY
+========================================================================
+Timestamp (UTC):            2026-11-25T02:46:20+00:00
+Seed:                       42
+pandas / numpy / sklearn:   2.3.3 / 2.0.2 / 1.6.1
+Training CSV rows (raw):    3,000
+Full-dataset rows:          1,023,351
+  excluded (gold/training): 3,148  (gold=148, training=3,000, both=0)
+  eligible:                 1,020,203
+Train / val / test sizes:   1,800 / 600 / 600
+Selected candidate:         char_3-5gram_balanced
+Self-training adopted:      True
+Human reviews applied:      0
+Test balanced accuracy:     0.8068
+Test average precision:     0.6988
+Output rows below confidence 0.7: 132,260
+Output file:                /Users/minhle/Downloads/CS440-final-1/5_predictions_and_conclusions/final_labeled_patterns.csv
+Ineligible inventory:       /Users/minhle/Downloads/CS440-final-1/5_predictions_and_conclusions/final_ineligible_patterns.csv
+Human review store:         /Users/minhle/Downloads/CS440-final-1/5_predictions_and_conclusions/final_human_reviews.csv
+
+Limitations: validation/test scores estimate agreement with imperfect agent labels
+under this split on a curated training sample; they are not a guaranteed accuracy
+estimate for the full, differently-distributed corpus. A high confidence score is
+not proof of correctness. Gold-set data was never used for fitting or evaluation.
+
+
+--- Cell 27 (stream) ---
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+Exception ignored in: 'gensim.models.word2vec_inner.our_dot_float'
+
+
+--- Cell 27 (stream) ---
+word2vec: 69,153 words, fit in 106s
+
+
+--- Cell 28 (stream) ---
+--- embedding classifier (validation) ---
+balanced accuracy: 0.8055
+macro F1:          0.7295
+average precision (template=1): 0.6604
+
+Validation comparison with the models above (same split):
+              model  balanced_accuracy  macro_f1  avg_precision
+calibrated_baseline             0.6968    0.7224         0.6395
+      self_training             0.8657    0.8244         0.7225
+

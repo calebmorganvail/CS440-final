@@ -46,7 +46,14 @@ def main():
     patterns = pd.read_parquet(FOLDER / "patterns.parquet", columns=["pattern_id"])
     missing = set(patterns.pattern_id) - set(labels.pattern_id)
     bad = set(labels.label) - {"template", "not"}
-    patterns = patterns[~patterns['pattern_id'].isin(missing)]
+    if not labels.pattern_id.is_unique:
+        raise SystemExit("The labels file has duplicate pattern_id values. Fix it before running.")
+    if bad:
+        raise SystemExit(f"The labels file has invalid label values: {sorted(bad)}. Only 'template' and 'not' are allowed.")
+    if missing:
+        raise SystemExit(f"{len(missing):,} pattern(s) in patterns.parquet have no label "
+                         f"(first IDs: {sorted(missing)[:5]}). Run build_complete_labels.py first, "
+                         "so every pattern is labeled before the shares are computed.")
 
     db = duckdb.connect()
     db.register("labels", labels)
