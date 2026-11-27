@@ -1,0 +1,24 @@
+# Python 3.13 recommended; the saved classifier run used Python 3.13.7.
+# Install with: python -m pip install -r requirements.txt
+#
+# Non-pip prerequisites and datasets:
+# Git: https://git-scm.com/downloads
+# Claude Code CLI (alternative to the Anthropic API): https://code.claude.com/docs/en/setup
+# SpecMine 500-repo sample v1.1: https://github.com/shyamagarwal13/specmine-official
+# Full SpecMine v1.0: https://zenodo.org/records/22102780
+# The full release must include specs.jsonl.gz and data/spec_files.parquet.
+# Dataset downloads, credentials, and the CLI are not installed by pip.
+#
+# Direct dependencies. Transitive dependencies are resolved by pip.
+duckdb==2.0.1
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+matplotlib==3.11.2
+ipykernel==7.4.0
+jupyterlab==4.6.6
+
+# Used only for agent runs with --backend api.
+anthropic==2.14.0
