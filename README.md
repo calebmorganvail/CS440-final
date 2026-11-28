@@ -1,5 +1,5 @@
 # SpecMine: Boilerplate vs. Project-Specific Content in Specs
-
+### Repository Link: [https://github.com/calebmorganvail/CS440-final](https://github.com/calebmorganvail/CS440-final)
 CS440 final project, MSR 2027 Mining Challenge. Dataset: [SpecMine sample](https://github.com/shyamagarwal13/specmine-official) (500-repo sample, v1.1) and [Full SpecMine Dataset](https://zenodo.org/records/22102780).
 
 **Question:** how much of a spec is reused template boilerplate versus project-specific content, and does that ratio differ by tool or author?
